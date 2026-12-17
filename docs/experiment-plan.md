@@ -1,0 +1,13 @@
+# Higher-dimensional study plan
+
+Written on December 19, 2026, before running the natural-text experiments. This is a local plan, with no external preregistration. Some Git author dates in this repository were assigned for calendar display. The committer timestamps record when changes were actually committed.
+
+## Question
+
+Does a basis fitted to reduce local interaction predict simultaneous activation edits on unseen natural language, both inside the edited block and through the rest of the model? Can the test distinguish irreducible mixing from a change in output gain?
+
+- Use 96 natural prefixes from 48 WikiText-2 validation articles for fitting. Hold out 48 separate WikiText test articles and 48 excerpts across eight English-language Project Gutenberg books. Group uncertainty by article or book. Each model sees the final 32 tokens ending at a shared word boundary. Exclude raw text and token sequences from public artifacts.
+- Use Qwen2.5 base models at 0.5B, 1.5B and 3B and SmolLM2-1.7B, subject to checkpoint availability. Take the normalized MLP inputs at about one quarter, one half, three quarters and full depth. Use the first 2, 4 and 8 PCA directions from fitting data. Hold other inputs constant while editing the last position.
+- Fit orthogonal rotations by minimizing squared off-diagonal energy in the output curvature normal to the baseline residual and its first derivatives. Separately measure the incompatibility that remains when all directions share a single positive scalar rescaling. Compare PCA, first-derivative axes and a uniform-rotation reference. Report positive lower bounds and avoid asserting global optimality from iterative optimization.
+- Primary empirical test in 4D. At each site, project the difference to another passage into the fitted plane. Split this same edit into four coordinates for every basis. Predict the post-edit state by adding the individually measured differences. Compare to one simultaneous intervention at the source block and after the remaining layers. Use true final normalization, full-vocabulary KL and argmax disagreement. Include displacement-only and simpler curvature comparisons when feasible. Natural donors supply differences, but the projected edits can leave the training manifold.
+- Primary comparisons are paired, against PCA and a first-derivative baseline. Use paired resampling conditional on the fitted basis and on the donors. No task-accuracy or semantic-identifiability claim follows from lower interaction. Distinguish descriptive evidence from decisive improvements, report failed tests, and label follow-ups.
