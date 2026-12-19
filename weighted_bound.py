@@ -5,7 +5,6 @@ import sys
 import numpy as np
 
 from geometry import symmetric
-from weighted import diagonal, risk
 
 
 def basis(d):
@@ -40,7 +39,8 @@ def matrices(K, z, independent):
 def lift(C, U):
     E, F, H = basis(len(U))
     n = E.shape[1]
-    Q = np.eye(n) - E.T @ diagonal(U) @ E
+    V0 = E.T @ (U[:, None] * U[None, :]).reshape(U.size, len(U))
+    Q = np.eye(n) - V0 @ V0.T
     V = np.concatenate([H, Q[None]])
     Y = V.reshape(len(V), -1)
     M = Y @ C @ Y.T
@@ -124,6 +124,7 @@ def run(name):
 
     from corpus import ROOT
     from study import OUT, csvout
+    from weighted import diagonal, risk
 
     rows = []
     proof = {}

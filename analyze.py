@@ -2,7 +2,9 @@
 
 import csv
 import sys
+
 import numpy as np
+
 from study import ALL, OUT, csvout
 
 METHODS = ["pca", "jac", "motion", "raw", "normal", "paired", "factor"]
