@@ -33,7 +33,7 @@ def csvout(name,rows):
             writer.writerow({k:('%.10g'%v if isinstance(v,(float,np.floating)) else v) for k,v in row.items()})
 
 
-def axes_and_edits(x,y,w,name,depth,geom,obs,axes):
+def axes_and_edits(x,y,w,name,depth,geom,obs,axes,followup):
     center=x[:96].astype('d')
     center-=center.mean(0)
     _,singular,V=np.linalg.svd(center,full_matrices=False)
@@ -49,7 +49,12 @@ def axes_and_edits(x,y,w,name,depth,geom,obs,axes):
         X=(Q[:,:,None]*Q[:,None,:]).reshape(96,-1)
         U['motion']=jacobi(X.T@X/96,d)
         if d==4:
+            if followup:
+                from weighted import fit
+                U=fit(g,Z[:,:4],U)
             fitted=U
+        elif followup:
+            continue
         for method,B in U.items():
             axes.append(dict(model=name,block=depth,d=d,method=method,
                              columns=' '.join('%.12g'%v for v in B.T.ravel())))
@@ -65,7 +70,7 @@ def axes_and_edits(x,y,w,name,depth,geom,obs,axes):
                 for r in range(96,192):
                     obs.append(dict(model=name,block=depth,id=r,method=method,**{k:v[r] for k,v in raw.items()}))
         # Optional small local cache for follow-up diagnostics. No passages or activations in git.
-        np.savez(ROOT/f'{name}-block{depth}-d{d}.npz',Z=Z[:,:d],**g,**{'axis_'+k:v for k,v in U.items()})
+        if not followup: np.savez(ROOT/f'{name}-block{depth}-d{d}.npz',Z=Z[:,:d],**g,**{'axis_'+k:v for k,v in U.items()})
     pos=Z[96:,:4]
     basis=P[:,:4]
     joint=pos@basis.T
@@ -118,7 +123,7 @@ def performance(f,values,labels):
     return kl,top!=top[1],nll
 
 
-def run(name):
+def run(name,followup=False):
     start=time.monotonic()
     ids,labels=tokens(name)
     n,t=ids.shape
@@ -142,7 +147,7 @@ def run(name):
             r=z[:n*t].reshape(n,t,m)
             arms=z[n*t:].reshape(-1,b,m)
             if depth in blocks:
-                delta,methods,ratio,pos=axes_and_edits(source,r[:,-1],w,name,depth,geom,obs,axes)
+                delta,methods,ratio,pos=axes_and_edits(source,r[:,-1],w,name,depth,geom,obs,axes,followup)
                 e=np.broadcast_to(pre,delta.shape).copy()
                 apply(e.reshape(-1,m),(source[-b:]+delta).reshape(-1,m),w)
                 lo=len(arms)
@@ -170,9 +175,10 @@ def run(name):
                     finite.append(row)
             print(name,'scored',block,'elapsed',round(time.monotonic()-start,1),flush=True)
     for tag,rows in [('geometry',geom),('prompts',obs),('axes',axes),('transfer',finite)]:
-        csvout(name+'-'+tag,rows)
+        csvout(name+('-followup-' if followup else '-')+tag,rows)
 
 
 if __name__=='__main__':
-    for name in sys.argv[1:] or ALL: run(name)
+    follow='--followup' in sys.argv
+    for name in [x for x in sys.argv[1:] if x!='--followup'] or ALL: run(name,follow)
 
