@@ -1,12 +1,14 @@
 """A finite version of the shared-scale test, and its small-step limit."""
 
 import sys
+
 import numpy as np
 from scipy.optimize import nnls
-from engine import Weights, attention, apply, mlp
+
+from corpus import ROOT, tokens
+from engine import Weights, apply, attention, mlp
 from geometry import components
 from study import ALL, csvout
-from corpus import tokens, ROOT
 
 
 def project(q, x):

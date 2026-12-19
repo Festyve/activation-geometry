@@ -16,3 +16,5 @@ corpora/
 cache/
 data/
 *.zip
+
+!results/*-proofs.npz

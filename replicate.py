@@ -1,11 +1,17 @@
 """A frozen-frame replication on unseen documents with disjoint reciprocal donor pairs."""
 
-import csv, sys, json, time, hashlib
+import csv
+import hashlib
+import json
+import sys
+import time
+
 import numpy as np
 from tokenizers import Tokenizer
-from corpus import DATA, ROOT, wiki, digest, tokens, WT
-from study import ALL, OUT, donors, diagnostics, predictions, performance, csvout
-from engine import Weights, attention, apply
+
+from corpus import DATA, ROOT, WT, digest, tokens, wiki
+from engine import Weights, apply, attention
+from study import ALL, OUT, csvout, diagnostics, donors, performance, predictions
 
 
 def sample():
