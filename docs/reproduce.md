@@ -12,6 +12,7 @@ source .venv/bin/activate
 python -m pip install numpy scipy
 python verify_weighted.py
 python verify.py
+python verify_shared.py
 python test_geometry.py
 python weighted.py
 ```
@@ -39,11 +40,13 @@ do
     python corners.py "$model"
     python certify.py "$model"
     python weighted_bound.py "$model"
+    python shared.py "$model"
     python stability.py "$model"
     python replicate.py "$model"
 done
 python verify.py
 python verify_weighted.py
+python verify_shared.py
 python audit.py
 python analyze.py
 python sensitivity.py

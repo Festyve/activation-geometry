@@ -26,3 +26,8 @@ The useful package is a comparison of three distinct losses under gain, a finite
 
 Search terms included “joint diagonalization Hessian additive basis transforms”, “SAE activation coalition rotation compositionality”, “projective translation hypersurface”, “multidimensional conjugate nets Laplace Darboux”, “orthogonal frame fourth moment semidefinite”, “steering Hessian activation”, “displacement weighted feature interactions” and adjacent terms for projective lifts and stability. [The earlier review](../planar/REPORT.md) records more background and the original overreach.
 
+
+## Direct shared-scale follow-up
+
+The final targeted search also covered variable projection, joint diagonalization with unknown gains, semidefinite lower bounds for separable least squares, and projective mixed-derivative tests. Eliminating linear variables at each step is [classical variable projection](https://www.global-sci.com/JCM/article/view/11889). Joint optimization of higher moments has a long history in independent component analysis, including [CuBICA](https://www.ini.rub.de/PEOPLE/wiskott/Reprints/BlaschkeWiskott-2004a-IEEE-SP-CuBICA-Preprint.pdf). The combination of a uniform gain-system lower bound with context-dependent quadratic bounds in Section 9 is a candidate method. Its practical value here is checking whether the simpler projected fit loses much on the strict objective. This diagnostic was added after inspecting the first three models.
+

@@ -200,3 +200,37 @@ Small gaps show that a bad empirical prediction cannot be blamed on a substantia
 
 **Cross-check for normal curvature.** After the spectral check left nonzero gaps in Qwen 3B, we also applied the quadratic bound in 4D to the same frozen normal fits. Let $A_0$ be the normal Gram compressed to the traceless subspace. For a projector $Q$, $\operatorname{tr}(Q A_0 Q)/2=\operatorname{tr}(A_0 Q)/2$ by cyclicity. Taking $C=A_0\otimes I_n/2$ in the quadratic certificate therefore bounds the normal objective. Both the original spectral bounds and the subsequent quadratic checks are retained. This cross-check does not refit the tested frames.
 
+
+## 9. Fitting the shared-scale objective directly
+
+This post hoc diagnostic uses the original 4D local derivatives. It was added after seeing three models. It leaves all finite-intervention fits and held-out predictions unchanged. The question is whether the simpler normal fit leaves much avoidable **shared** interaction on the table.
+
+Use canonical PCA coordinates throughout and write $P=P_U$ for the diagonal projector on symmetric matrices. For one context, let $L$ be the Gram of $T$, and use $P(L)$ to denote the matrix obtained by retaining only its diagonal in the frame. For the first-order gain derivatives in canonical coordinates, the normal matrix from Section 1 is
+
+$$
+W(P;L)=\operatorname{tr}(L)I+L-2P(L).
+$$
+
+This follows by rotating the diagonal and off-diagonal entries of the normal matrix back to canonical coordinates. Eliminate the gain at every objective evaluation by solving this system. For the orientation derivative, hold the optimizing gain fixed. Its derivative drops out by first-order optimality. This is variable projection. We optimize exponential rotations from the original five baseline frames.
+
+**A quadratic function below the shared loss.** Fix a fitted projector $P_0$ and compute its optimizing gain $h$ in each context. Use the corrected tensor $B'_{ij}=\widetilde B_{ij}+h_i T_j+h_j T_i$, Gram $K'$ and cross Gram $D'_{ij,k}=\langle B'_{ij},T_k\rangle$. For any candidate projector $P$, keep $h$ fixed and write $Q=I-P$ in the full symmetric space. If $r_i(Q)=\sum_j(QD')_{ij,j}$, completing the square in the **additional** gain gives exactly
+
+$$
+E_{\rm shared}(P)=\tfrac12\operatorname{tr}(QK'Q)-r(Q)^\top W(P;L)^{-1}r(Q).
+$$
+
+In the first term we used idempotence. The contraction for $r$ follows by differentiating the first term with respect to the additional gain. It is linear in $Q$ and zero at $Q_0$. Any positive definite lower bound $M\preceq W(P;L)$ uniform in $P$ therefore supplies a quadratic **lower** bound by replacing the inverse with $M^{-1}$. The inequality is an equality at $P_0$. We use full-rank tangents here.
+
+**Uniform bound.** Write the eigensystem of $L$ as $(\lambda_j,v_j)$. For a unit vector $v$, $P(vv^\top)\succeq vv^\top/d$ by Cauchy-Schwarz in the rotated frame. Thus $W(P;vv^\top)\preceq I+(1-2/d)vv^\top$. Also $W(P;L)$ is positive semidefinite whenever $L$ is, by the original least-squares construction. For each eigenvalue $a$ set $\beta_j=(a-\lambda_j)_+$. By linearity,
+
+$$
+W(P;L)\succeq \left[(d-1)a-\sum_j\beta_j\right] I
+ -(1-2/d)\sum_j\beta_j v_jv_j^\top.
+$$
+
+The smallest eigenvalue choice gives $(d-1)\lambda_{\min}I$. Select the displayed matrix whose smallest eigenvalue is largest. This choice is made separately for each context and is fixed across frames.
+
+**Tightening.** Average the resulting quadratics and apply Section 8. The first bound can be weak, even though its underlying quadratic touches at the trial frame. As a second bound, convexly combine each context’s quadratic with its simpler normal loss. This is still a lower bound. The mixture coefficients enter the semidefinite constraint linearly when the denominator is kept fixed. Search for coefficients in $[0,1]$ and multipliers jointly, clip numerical deviations, and recertify the resulting fixed mixture. Also check the all-normal choice. Use the strongest verified bound. A mixture no longer needs to touch the fitted shared loss, so the final relative gap is computed against the actual shared fit, with no alignment claim.
+
+The [implementation](../shared.py) and [verifier](../verify_shared.py) include the small fitting Grams needed to recompute the bound. The CSV records the first uniform-bound gap and the best verified gap. The reported held-out ratio compares the shared loss at the directly fitted axes to the shared loss at the normal axes. This diagnostic has no independent downstream KL endpoint.
+

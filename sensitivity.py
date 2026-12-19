@@ -135,6 +135,7 @@ def transmission(names):
                     group="replication" if replica else "original",
                     method=m,
                 )
+                prev, previous = None, None
                 for label, key in [
                     ("source", "local_err"),
                     ("last", "tail_err"),
@@ -144,7 +145,7 @@ def transmission(names):
                     ratio = v[1].sum() / v[0].sum()
                     if np.any(v[0] <= 0):
                         raise ValueError("PCA reference must be positive")
-                    if label != "source":
+                    if prev is not None:
                         # Ratio if each passage retained its PCA change of loss per squared error.
                         frozen = np.dot(v[0], prev[1] / prev[0]) / v[0].sum()
                         row[label + "_composition"] = frozen / previous
