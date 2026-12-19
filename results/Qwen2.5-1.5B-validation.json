@@ -1,0 +1,9 @@
+{
+  "model": "Qwen2.5-1.5B",
+  "clean_rel_max": 7.011034085735446e-06,
+  "edited_rel_max": 7.899036972958129e-06,
+  "top_matches": 8,
+  "examples": 8,
+  "jac_rel": 1.6749232191301886e-06,
+  "cross_rel": 1.9169104914757118e-06
+}
