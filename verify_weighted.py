@@ -15,7 +15,7 @@ def check(name):
     dat = np.load(Path("results") / (name + "-weighted-proofs.npz"), allow_pickle=False)
     with open(Path("results") / (name + "-weighted-certificates.csv")) as fd:
         rows = list(csv.DictReader(fd))
-    assert len(rows) == 8 and len(dat.files) == 24
+    assert len(rows) == 12 and len(dat.files) == 36
     E, F, H = basis(4)
     S = symmetric(4)[:, 1:]
     np.testing.assert_allclose(E, S)
@@ -35,6 +35,10 @@ def check(name):
         C, U, x = [dat[prefix + k] for k in ("C", "U", "x")]
         np.testing.assert_allclose(U.T @ U, np.eye(4), atol=1e-10)
         assert np.linalg.eigvalsh(C)[0] >= -1e-10 * np.linalg.norm(C)
+        if row["method"] == "normal":
+            refs = np.load(Path("results") / (name + "-proofs.npz"), allow_pickle=False)
+            A = refs["b" + row["block"] + "d4train_C"][1:, 1:]
+            np.testing.assert_allclose(C, np.kron(A, np.eye(9)) / 2, atol=1e-12)
         report = inspect(C, U, x)
         for k, a in report.items():
             np.testing.assert_allclose(a, float(row[k]), atol=1e-10, rtol=1e-6)
@@ -52,7 +56,7 @@ def check(name):
                 v @ B @ v - x[-1], Q.ravel() @ C @ Q.ravel() / fit - 1, atol=1e-10
             )
             assert Q.ravel() @ C @ Q.ravel() >= report["lower"] - fit * 1e-9
-    print(name, len(rows), "weighted certificates checked")
+    print(name, len(rows), "quadratic certificates checked")
 
 
 if __name__ == "__main__":

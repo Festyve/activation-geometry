@@ -197,3 +197,6 @@ To see this, evaluate the quadratic form on $(t,1)$ and use $\|t\|^2=\|P_U-P_{U_
 
 Small gaps show that a bad empirical prediction cannot be blamed on a substantially suboptimal **training surrogate**. They provide no guarantee that another rotation could not do better on true held-out KL.
 
+
+**Cross-check for normal curvature.** After the spectral check left nonzero gaps in Qwen 3B, we also applied the quadratic bound in 4D to the same frozen normal fits. Let $A_0$ be the normal Gram compressed to the traceless subspace. For a projector $Q$, $\operatorname{tr}(Q A_0 Q)/2=\operatorname{tr}(A_0 Q)/2$ by cyclicity. Taking $C=A_0\otimes I_n/2$ in the quadratic certificate therefore bounds the normal objective. Both the original spectral bounds and the subsequent quadratic checks are retained. This cross-check does not refit the tested frames.
+

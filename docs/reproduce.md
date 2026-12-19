@@ -44,12 +44,14 @@ do
 done
 python verify.py
 python verify_weighted.py
+python audit.py
 python analyze.py
 python sensitivity.py
+python chart.py
 python paper.py
 ```
 
-The pinned environment is in [requirements.txt](../requirements.txt). Allow about 14 GB for the four base checkpoints plus additional working space for caches, dependencies and outputs. No remote model code is executed. We stream one layer in float32 at a time and use float64 for the small geometry problems. The run was designed for a 16 GB host. The 512-article replication is the most expensive step. For a smaller reproduction, add `--model Qwen2.5-0.5B` to both fetch invocations and run the loop only for that model. Pass that model name to analyze.py and sensitivity.py too. The full paper requires all models. Running the scripts replaces the corresponding tracked numerical outputs, so use a clean clone when preserving the originals matters.
+The pinned environment is in [requirements.txt](../requirements.txt). Allow about 14 GB for the four base checkpoints plus additional working space for caches, dependencies and outputs. No remote model code is executed. We stream one layer in float32 at a time and use float64 for the small geometry problems. The run was designed for a 16 GB host. The 512-article replication is the most expensive step. For a smaller reproduction, add `--model Qwen2.5-0.5B` to both fetch invocations and run the loop only for that model. Pass that model name to audit.py, analyze.py and sensitivity.py too. The full paper requires all models. Running the scripts replaces the corresponding tracked numerical outputs, so use a clean clone when preserving the originals matters.
 
 The scripts use [pinned revisions and file digests](../results/weights.json) for [Qwen 0.5B](https://huggingface.co/Qwen/Qwen2.5-0.5B), [Qwen 1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B), [Qwen 3B](https://huggingface.co/Qwen/Qwen2.5-3B) and [SmolLM2 1.7B](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B). Data come from [WikiText-2 raw](https://huggingface.co/datasets/Salesforce/wikitext) and [Project Gutenberg](https://www.gutenberg.org/). The Gutenberg editions can change. The downloader fails on any changed digest. To reproduce the original selection precisely you will then need the matching historical file. Check upstream terms for the relevant jurisdiction. There is no redistribution of those texts, weight tensors or cached hidden vectors here.
 
@@ -84,4 +86,10 @@ The follow-up starts from each of the five initial frames and optimizes over exp
 - Sensitivity, ranking and quadratic-controls are exploratory diagnostics. For trimming, within each cell drop the top 1% of the larger of the two KLs for each prompt. Omit the same prompts in both arms. The random controls use 2,048 Haar orthogonal frames on the original held-out donor differences for the raw quadratic surrogate only. They do not run these frames through the model.
 
 The dated plans are [initial](experiment-plan.md), [follow-up](follow-up.md), and [replication](replication-plan.md). The work and commits were performed on December 19, 2026 in Toronto. Some Git author dates and times were assigned separately for contribution-calendar display. The committer timestamps give actual commit times. The plans are an audit trail, without external preregistration.
+
+### Post hoc transmission analysis
+
+For each basis relative to PCA, the transmission table gives ratios of mean squared errors at source and final residual, then the ratio of mean output KL. For each transition from error A to error B, form the ratio expected if the per-passage conversion B/A stayed at its PCA value. This is the mean of candidate A divided by PCA A, weighting the passages by PCA B. The composition factor divides this reweighted ratio by the ordinary ratio for A. The gain factor divides the observed ratio for B by the reweighted ratio. Multiplying both factors by the A ratio recovers the B ratio. This is descriptive accounting. It cannot isolate which individual attention head, normalization or vocabulary direction caused an observed change.
+
+The weighted proof archives also contain an independent quadratic check of the ordinary normal objective in 4D. The original spectral check covers 2D, 4D and 8D. No model fitting was repeated to improve a bound.
 

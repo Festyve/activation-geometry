@@ -1,4 +1,4 @@
-"""Quadratic lower bounds for both donor-weighted objectives in a fixed 4D plane."""
+"""Quadratic lower bounds for normal curvature and both donor-weighted objectives in a fixed 4D plane."""
 
 import sys
 
@@ -130,6 +130,10 @@ def run(name):
     proof = {}
     with open(OUT / (name + "-followup-axes.csv")) as fd:
         entries = list(csv.DictReader(fd))
+    with open(OUT / (name + "-axes.csv")) as fd:
+        entries.extend(
+            r for r in csv.DictReader(fd) if r["method"] == "normal" and r["d"] == "4"
+        )
     for row in entries:
         depth = int(row["block"])
         method = row["method"]
@@ -140,18 +144,23 @@ def run(name):
         U = np.fromstring(row["columns"], sep=" ").reshape(4, 4).T
         U0, _, V0 = np.linalg.svd(U)
         U = U0 @ V0
-        C = matrices(K, z, ind)
+        if method == "normal":
+            E = symmetric(4)[:, 1:]
+            A = E.T @ data["N"][:96].mean(0) @ E
+            C = np.kron(A, np.eye(9)) / 2
+            direct = np.trace((np.eye(16) - diagonal(U)) @ data["N"][:96].mean(0)) / 2
+        else:
+            C = matrices(K, z, ind)
+            direct = risk(K, z, ind)(diagonal(U))[0]
         x = certificate(C, U)
         res = inspect(C, U, x)
-        np.testing.assert_allclose(
-            risk(K, z, ind)(diagonal(U))[0], res["fit"], rtol=1e-9
-        )
+        np.testing.assert_allclose(direct, res["fit"], rtol=1e-9)
         rows.append(dict(model=name, block=depth, method=method, **res))
         prefix = f"b{depth}_{method}_"
         for k, v in dict(C=C, U=U, x=x).items():
             proof[prefix + k] = v
         print(name, depth, method, "gap", res["rel_gap"], flush=True)
-    assert len(rows) == 8
+    assert len(rows) == 12
     csvout(name + "-weighted-certificates", rows)
     np.savez_compressed(OUT / (name + "-weighted-proofs.npz"), **proof)
 
