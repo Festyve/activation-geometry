@@ -62,7 +62,7 @@ def encode(name):
     return np.array(ids), np.array(labels)
 
 
-def freeze(f, name):
+def freeze(f, name, stop=None):
     ids, _ = tokens(name)
     r = f.initial(ids)
     records = []
@@ -93,6 +93,8 @@ def freeze(f, name):
             }
             assert len(frames) == 7
             saved[depth] = (P, frames, discrepancy)
+            if depth == stop:
+                break
         apply(z, x, w)
         r = z.reshape(r.shape)
         del w, z, x

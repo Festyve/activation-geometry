@@ -96,3 +96,7 @@ For each basis relative to PCA, the transmission table gives ratios of mean squa
 
 The weighted proof archives also contain an independent quadratic check of the ordinary normal objective in 4D. The original spectral check covers 2D, 4D and 8D. No model fitting was repeated to improve a bound.
 
+### Outlier replay
+
+After the Qwen 3B replication, block 9 had a particularly wide interval. The two largest reciprocal-pair contributions to PCA KL accounted for 66.2% of its summed loss. The concentration table reports this quantity for each method and site. Run `python replay_outliers.py` after the 3B replication. It selects the two largest individual KLs for each of the paired and PCA fits, takes the union of those passage indices and replays both methods for all four, using full-length Hugging Face Transformers forwards. This bypasses the cached-prefix intervention engine. It reuses the fitted basis, so it checks implementation accuracy rather than independent statistical replication. The maximum relative KL discrepancy over the eight comparisons was 0.0122% or less. The measured outliers stay in the primary analysis.
+

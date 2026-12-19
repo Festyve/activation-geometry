@@ -165,7 +165,30 @@ def transmission(names):
     csvout("transmission", rows)
 
 
+def concentration(names):
+    blocks, X = cube(names, True)
+    rows = []
+    for j, (name, depth) in enumerate(blocks):
+        for i, method in enumerate(METHODS):
+            scores = X[j, i, :, 0]
+            pair = scores.reshape(256, 2).sum(1)
+            rows.append(
+                dict(
+                    model=name,
+                    block=depth,
+                    method=method,
+                    median_kl=np.median(scores),
+                    max_kl=scores.max(),
+                    mean_kl=scores.mean(),
+                    largest_two_pairs=np.sort(pair)[-2:].sum() / pair.sum(),
+                    largest_five_pairs=np.sort(pair)[-5:].sum() / pair.sum(),
+                )
+            )
+    csvout("concentration", rows)
+
+
 if __name__ == "__main__":
+    concentration(sys.argv[1:] or ALL)
     names = sys.argv[1:] or ALL
     ratios(names)
     controls(names)

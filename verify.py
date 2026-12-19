@@ -56,7 +56,11 @@ def verify(name):
 
 
 if __name__ == "__main__":
-    models = [p.name.split("-proofs")[0] for p in Path("results").glob("*-proofs.npz")]
+    models = [
+        p.name.split("-proofs")[0]
+        for p in Path("results").glob("*-proofs.npz")
+        if not p.name.endswith(("-weighted-proofs.npz", "-shared-proofs.npz"))
+    ]
     assert models
     for name in sys.argv[1:] or sorted(models):
         verify(name)
