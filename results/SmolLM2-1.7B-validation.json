@@ -1,0 +1,9 @@
+{
+  "model": "SmolLM2-1.7B",
+  "clean_rel_max": 2.9705302040383685e-06,
+  "edited_rel_max": 2.943668278021505e-06,
+  "top_matches": 8,
+  "examples": 8,
+  "jac_rel": 1.7671828086219919e-06,
+  "cross_rel": 1.895507659300382e-06
+}
