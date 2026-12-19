@@ -159,3 +159,41 @@ where $H$ acts linearly on symmetric matrices by contraction. The constant and l
 
 Neither the raw nor the projected Hessian of an intermediate block specifies the downstream Hessian. Composition adds $D^2F[J_i,J_j]$ to $DF[H_{ij}]$ for a downstream map $F$. For instance, take $f(x)=x$ and $F(x)=x+x_1 x_2 e_1$. The local interaction is zero in every frame and the downstream one is nonzero in the original frame, even though $DF(0)=I$. The probability test therefore uses the actual remaining blocks, normalization, tied head, and vocabulary softmax.
 
+
+## 8. A numerical certificate for the displacement-aware loss
+
+This is a separate certificate for Section 7. It uses the known [fourth-order projection representation of frames](https://arxiv.org/pdf/1909.00922#page=17) and the standard idea of adding quadratic equality constraints to a quadratic objective, as in [semidefinite relaxations for frame fields](https://arxiv.org/abs/1908.05411). We do not need a converse characterizing which projectors are frames.
+
+**Reduction.** On the traceless symmetric subspace $E$ of dimension $n=d(d+1)/2-1$, let $Q=I-P_U$ denote the restriction of the mixed projector. Let $x$ be the traceless part of $zz^\top$ in an orthonormal basis of $E$. Compress the raw residual-normalized Hessian Gram to $E$, giving $K$. The paired objective is
+
+$$
+f(Q)=\tfrac14\mathbb E[(Qx)^\top K (Qx)] = \operatorname{vec}(Q)^\top C\operatorname{vec}(Q),
+\qquad C=\tfrac14\mathbb E[K\otimes xx^\top],
+$$
+
+using row-major vectorization and empirical averaging. The factorized version replaces this expectation with the product of its two marginals.
+
+Fix a fitted $Q_0$. Every feasible difference $D=Q-Q_0$ is a fully symmetric fourth-order tensor annihilating the identity. Indeed the identity terms cancel and each diagonal projector is a sum of fourth powers with the same contraction. Such tensors are the degree-four harmonic tensors. Their dimension is $\binom{d+3}{4}-\binom{d+1}{2}$, which is 25 in 4D. The contraction is onto because its adjoint is multiplication by squared radius on homogeneous quadratics, an injective map. We construct a Frobenius-orthonormal basis of that kernel and use $t$ for coordinates of $D$ in it. Both $Q$ and $Q_0$ are orthogonal projectors, so
+
+$$
+D^2+Q_0D+DQ_0-D=0.
+$$
+
+**Bound.** When $f_0=f(Q_0)>0$, for any symmetric multiplier $\Lambda$ form the polynomial
+
+$$
+p(t)=f(Q_0+D)/f_0-1+\langle\Lambda,D^2+Q_0D+DQ_0-D\rangle=t^\top B t+g^\top t .
+$$
+
+In feasible frames it equals relative excess over the fit. If $B$ is positive definite, completing the square gives a relative suboptimality upper bound of $g^\top B^{-1}g/4$ using the fit as denominator. Moreover any frame as good as the fit has $\|D\|_F\le\|g\|/\lambda_{\min}(B)$ by Cauchy-Schwarz. Section 6 therefore lower-bounds mean matched squared cosine to a global minimizer by $1-\|g\|^2/(2d\lambda_{\min}(B)^2)$. This controls axes for a fixed training sample, without addressing generalization.
+
+We find multipliers by minimizing $b$ subject to a positive semidefinite matrix with leading block $B$, final column $(g/2,b)$ and corresponding final row. This matrix is $26\times26$ in 4D. The code uses [Clarabel](https://clarabel.org/) for the search. For any returned values, including solver inaccuracies, if the smallest eigenvalue of that matrix is $-\rho$ or greater with $\rho\ge0$, the relative suboptimality is at most
+
+$$
+b+\rho(1+2(d-1)).
+$$
+
+To see this, evaluate the quadratic form on $(t,1)$ and use $\|t\|^2=\|P_U-P_{U_0}\|_F^2\le2(d-1)$ because both diagonal projectors contain the identity. We recompute the eigenspectrum and take the stronger of this bound and completing the square when applicable. The [second verifier](../verify_weighted.py) uses saved $C$, axes and dual coefficients. It checks the harmonic structure and quadratic identity on independently generated rotations. The bound is an algebraic consequence of the displayed inequalities, with the same floating-point qualification as in Section 6.
+
+Small gaps show that a bad empirical prediction cannot be blamed on a substantially suboptimal **training surrogate**. They provide no guarantee that another rotation could not do better on true held-out KL.
+
