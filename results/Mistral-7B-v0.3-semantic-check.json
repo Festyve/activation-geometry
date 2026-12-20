@@ -1,0 +1,30 @@
+[
+  {
+    "block": 8,
+    "max_length_error": 2.220446049250313e-16,
+    "max_column_error": 2.220446049250313e-16,
+    "rank": 48.0,
+    "noise_ratio": 0.0
+  },
+  {
+    "block": 16,
+    "max_length_error": 1.3322676295501878e-15,
+    "max_column_error": 1.3322676295501878e-15,
+    "rank": 48.0,
+    "noise_ratio": 0.0
+  },
+  {
+    "block": 24,
+    "max_length_error": 5.684341886080802e-14,
+    "max_column_error": 3.552713678800501e-14,
+    "rank": 48.0,
+    "noise_ratio": 0.0
+  },
+  {
+    "block": 32,
+    "max_length_error": 9.947598300641403e-14,
+    "max_column_error": 5.684341886080802e-14,
+    "rank": 48.0,
+    "noise_ratio": 0.0
+  }
+]
