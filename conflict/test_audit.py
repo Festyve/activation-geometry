@@ -27,6 +27,28 @@ class TestInterference(unittest.TestCase):
         self.assertEqual(len(set(novel)), 272)
         self.assertFalse(used.intersection(novel))
 
+        fresh = read(OUT.parent.parent / "conflict" / "fresh.csv")
+        words = {w for r in fresh for w in r["words"].lower().split()}
+        self.assertEqual(len(words), 96)
+        self.assertFalse(words.intersection(used | set(novel)))
+
+    def test_secondary(self):
+        for name in MODELS:
+            _, _, _, fore, _ = collate(f"{name}-test-transfer")
+            _, _, _, new, _ = collate(f"{name}-test-fresh")
+            extra = read(OUT / (name + "-cross.csv"))
+            for k, tag in [("AA", "A"), ("BB", "B")]:
+                np.testing.assert_allclose(
+                    [float(r[k]) for r in extra], new[tag], atol=1e-4
+                )
+            np.testing.assert_allclose(fore["solo_drop"], new["A"], atol=1e-4)
+            np.testing.assert_allclose(
+                (new["A"] + new["B"]) / 2, new["pool"], atol=1e-7
+            )
+            np.testing.assert_allclose(
+                (new["mix1"] + new["mix2"]) / 2, new["pool"], atol=1e-7
+            )
+
     def test_bootstrap_ties(self):
         risk = np.array([1, 2, 3, 2, 4, 4, 1.0, 1])
         harm = np.array([3, 0, 1, 1, 1, 3, 2, 0])

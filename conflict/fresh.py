@@ -113,10 +113,16 @@ def build_forecast(name):
 
 
 def analyze():
+    from .report import OUT, collateral
+
+    side = []
     screen = []
     repair_rows = []
     for name in MODELS:
         i, j, rev, pred, M = collate(f"{name}-test-fresh")
+        art = OUT / f"{name}-test-fresh-text.csv"
+        if art.exists():
+            side.extend(collateral({"model": name, "panel": "fresh"}, art))
         W = design(i, j)
         loss = ((M["single"] > 0) & (M["sum"] <= 0)).sum(-1)
         drop = (M["single"] - M["sum"]).mean(-1)
@@ -138,6 +144,8 @@ def analyze():
         repair_rows.extend(intervention({"model": name, "panel": "fresh"}, rev, M, W))
     save("fresh-prediction", screen)
     save("fresh-prevention", repair_rows)
+    if side:
+        save("fresh-collateral", side)
 
 
 if __name__ == "__main__":
