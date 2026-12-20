@@ -1,0 +1,66 @@
+{
+  "mistral": {
+    "repo": "mlx-community/Mistral-7B-Instruct-v0.3-4bit",
+    "revision": "a4b8f870474b0eb527f466a03fbc187830d271f5",
+    "files": {
+      "config.json": {
+        "size": 721,
+        "hash": "68b84bf6877ff51d722ec9f076527ab29243d567"
+      },
+      "model.safetensors": {
+        "size": 4077480215,
+        "hash": "d7182d886f93a9efa73d6d556ee33ffe839a4e09e15965eeef46f295ab5b503d"
+      },
+      "model.safetensors.index.json": {
+        "size": 52381,
+        "hash": "807607fbe7e64033bb4dc8114430d8ddbfae4fff"
+      },
+      "special_tokens_map.json": {
+        "size": 414,
+        "hash": "451134b2ddc2e78555d1e857518c54b4bdc2e87d"
+      },
+      "tokenizer.json": {
+        "size": 1961548,
+        "hash": "8d7d23136b474a3df1182ed829db19984e295ee7"
+      },
+      "tokenizer.model": {
+        "size": 587404,
+        "hash": "37f00374dea48658ee8f5d0f21895b9bc55cb0103939607c8185bfd1c6ca1f89"
+      },
+      "tokenizer_config.json": {
+        "size": 138039,
+        "hash": "dd6391393bf053f6ae562e7ec833bc94d4670680"
+      }
+    }
+  },
+  "qwen": {
+    "repo": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+    "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+    "files": {
+      "config.json": {
+        "size": 787,
+        "hash": "f9dd0a512675c68d5d8d18f7e44d9f29141af60d"
+      },
+      "model.safetensors": {
+        "size": 4284346255,
+        "hash": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071"
+      },
+      "model.safetensors.index.json": {
+        "size": 51711,
+        "hash": "669ba50dd3bc0e1ed5f31cd939a54d5dd37c3c85"
+      },
+      "special_tokens_map.json": {
+        "size": 613,
+        "hash": "ac23c0aaa2434523c494330aeb79c58395378103"
+      },
+      "tokenizer.json": {
+        "size": 7031673,
+        "hash": "d24314ef7f0afd1b678c2e24c767e19f24f86b0e"
+      },
+      "tokenizer_config.json": {
+        "size": 7280,
+        "hash": "816372d7ae55ff163ebec9e9d2286c6b462539be"
+      }
+    }
+  }
+}
