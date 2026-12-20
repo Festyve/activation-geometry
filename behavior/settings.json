@@ -1,0 +1,9 @@
+{
+  "target": 0.5,
+  "partner": 0.75,
+  "tokens": 40,
+  "batch": {
+    "qwen": 34,
+    "mistral": 34
+  }
+}

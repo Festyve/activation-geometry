@@ -1,0 +1,8 @@
+{
+  "model": "mistral",
+  "depth": 24,
+  "max_abs_margin_diff": 0.011960983276367188,
+  "fd_relative_error": 0.008639377541840076,
+  "greedy_match": true,
+  "checked_tokens": 8
+}

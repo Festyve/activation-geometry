@@ -5,6 +5,7 @@ from dataclasses import dataclass
 
 import mlx.core as mx
 import numpy as np
+from mlx_lm.models.cache import KVCache
 from mlx_lm.utils import load_model
 from tokenizers import Tokenizer
 
@@ -55,7 +56,12 @@ def unit(v):
 
 class Model:
     def __init__(self, name):
-        mx.set_cache_limit(256 * 1024 * 1024)
+        mx.set_cache_limit(128 * 1024 * 1024)
+        # Same process-local memory facility used in MLX-LM generation,
+        # with a smaller ceiling on this 16 GB laptop. No system setting changes.
+        limit = mx.device_info().get("max_recommended_working_set_size", 0)
+        if limit:
+            mx.set_wired_limit(min(limit, 5 * 2**30))
         self.name = name
         root = ROOT / name
         self.tok = Tokenizer.from_file(str(root / "tokenizer.json"))
@@ -195,7 +201,18 @@ class Model:
 
     def generate(self, prefix, changes, limit):
         x, history = prefix
-        hist = [c.copy() for c in history]
+        # Give every branch precisely enough cache space, then update it
+        # in place instead of rebuilding the full history at every token.
+        hist = []
+        for c in history:
+            slot = KVCache()
+            slot.step = c.offset + limit
+            shape = (len(changes), *c.keys.shape[1:])
+            slot.update_and_fetch(
+                mx.broadcast_to(c.keys, shape), mx.broadcast_to(c.vals, shape)
+            )
+            hist.append(slot)
+        mx.eval([(slot.keys, slot.values) for slot in hist])
         delta = mx.array(changes)
         outputs = [[] for _ in range(len(changes))]
         stop = set()
