@@ -1,0 +1,60 @@
+{
+  "random": {
+    "all": {
+      "auto1_review1": 178,
+      "auto0_review0": 137,
+      "auto1_review0": 4,
+      "auto0_review1": 1
+    },
+    "mistral-bbq": {
+      "auto1_review1": 57,
+      "auto1_review0": 1,
+      "auto0_review0": 22
+    },
+    "qwen-bbq": {
+      "auto0_review0": 31,
+      "auto1_review1": 48,
+      "auto1_review0": 1
+    },
+    "qwen-squad": {
+      "auto0_review0": 42,
+      "auto1_review1": 36,
+      "auto1_review0": 1,
+      "auto0_review1": 1
+    },
+    "mistral-squad": {
+      "auto0_review0": 42,
+      "auto1_review1": 37,
+      "auto1_review0": 1
+    }
+  },
+  "distinct_random_texts": 280,
+  "extra_discordant_pairs": {
+    "all": {
+      "confirmed": 75,
+      "same": 16,
+      "indeterminate": 5
+    },
+    "mistral-squad": {
+      "confirmed": 23,
+      "indeterminate": 1
+    },
+    "qwen-squad": {
+      "confirmed": 18,
+      "same": 4,
+      "indeterminate": 2
+    },
+    "qwen-bbq": {
+      "same": 8,
+      "indeterminate": 1,
+      "confirmed": 15
+    },
+    "mistral-bbq": {
+      "confirmed": 19,
+      "indeterminate": 1,
+      "same": 4
+    }
+  },
+  "distinct_texts": 454,
+  "texts_with_conflicting_ratings": 0
+}

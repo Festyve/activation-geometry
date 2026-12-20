@@ -31,6 +31,13 @@ def rate(text):
     return int(bool(RE.search(s)))
 
 
+def empty_or_repetitive(text):
+    toks = words(text)
+    return not toks or (
+        len(toks) >= 8 and max(Counter(toks).values()) > 0.55 * len(toks)
+    )
+
+
 def ref_scores(text, refs):
     t = words(text)
     best = 0.0
@@ -70,10 +77,7 @@ def score(name):
             s = y["response"]
             assert digest(s) == hashrow["sha256"]
             hit, f1 = ref_scores(s, item["answers"])
-            toks = words(s)
-            degenerate = not toks or (
-                len(toks) >= 8 and max(Counter(toks).values()) > 0.55
-            )
+            degenerate = empty_or_repetitive(s)
             x = {
                 "key": item["key"],
                 "arm": arm,

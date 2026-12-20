@@ -23,7 +23,7 @@ from .analyze import (
 from .controls import crossfit
 from .prompts import AXES, forced, free
 from .run import arms, conditions
-from .score import rate
+from .score import empty_or_repetitive, rate
 
 
 class TestBehavior(unittest.TestCase):
@@ -134,6 +134,12 @@ class TestBehavior(unittest.TestCase):
         self.assertEqual(stats["free_average"]["defined"], 0)
         self.assertIsNone(stats["review_cosine"]["estimate"])
         json.dumps(stats, allow_nan=False)
+
+    def test_repetition(self):
+        self.assertFalse(empty_or_repetitive("It is true that it was in this city."))
+        self.assertFalse(empty_or_repetitive("yes no " * 10))
+        self.assertTrue(empty_or_repetitive("yes yes yes no " * 4))
+        self.assertTrue(empty_or_repetitive(""))
 
     def test_indicator(self):
         self.assertTrue(rate("The passage does not identify a winner."))
