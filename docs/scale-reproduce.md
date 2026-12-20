@@ -8,8 +8,12 @@ Start in the repository root with Python 3.11. This extends [the original study]
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install numpy scipy
-python scale_analysis.py
 python scale_audit.py
+python scale_analysis.py
+python scale_secondary.py
+python scale_certificate.py
+python binary.py
+python binary_summary.py
 python test_design.py
 python projection.py
 ```
@@ -44,10 +48,21 @@ for model in Qwen2.5-7B Mistral-7B-v0.3
 do
     python scale_data.py --download "$model"
     python scale_validate.py "$model"
-    python scale.py "$model"
+    if [ "$model" = "Mistral-7B-v0.3" ]; then
+        python scale_stream.py "$model"
+        python scale_binary.py
+    else
+        python scale.py "$model"
+    fi
     python scale_audit.py "$model"
 done
 python scale_analysis.py
+python scale_secondary.py
+python scale_certificate.py --solve
+python binary.py
+python binary_summary.py
+python scale_chart.py
+python scale_report.py
 ```
 
 The download step verifies every file against [pinned public revisions and digests](../results/scale-weights.json). The engine handles the exact architectures of [Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) and [Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3). It loads unquantized weights, maps one transformer block into float32 at a time, and uses float64 for small geometry and probability statistics. The models have different architectures and tokenizers. Both have separate input embeddings and output heads. No remote model code is loaded. For the semantic prompts Mistral receives its tokenizer's beginning-of-sequence token. The natural windows use the final 32 tokens of longer unpadded text without added special tokens. We use all available context inside each window.
@@ -97,8 +112,20 @@ The analysis writes files beginning with scale-. Ratios contains the pooled cont
 
 ## Smaller memory footprint
 
-An equivalent execution path is available as `python scale_stream.py Mistral-7B-v0.3` in place of the scale.py command. It processes the two suites separately, backs the counterfactual state array with a temporary file under ROOTDIR, and converts the MLP weights to float32 on access. The same calibration and evaluation classes process the same 32-prompt batches. The temporary file is closed after each suite. Allow about 2.3 GB of temporary space for that file. To resume at a specific suite, append semantic or natural to this command. No random draws or scores depend on the order of the suites.
+This study used `python scale_stream.py Mistral-7B-v0.3` in place of the scale.py command for Mistral. It processes the two suites separately, backs the counterfactual state array with a temporary file under ROOTDIR, and converts the MLP weights to float32 on access. The same calibration and evaluation classes process the same 32-prompt batches. The temporary file is closed after each suite. Allow about 2.3 GB of temporary space for that file. To resume at a specific suite, append semantic or natural to this command. No random draws or scores depend on the order of the suites.
 
 ## Exploratory checks and figure
 
 After both models are scored, run `python scale_secondary.py` for alignment and subgroup results and `python scale_chart.py` for the summary chart. These diagnostics were added after seeing Qwen2.5-7B. The alignment score matches axes by exhaustive permutation, maximizing mean squared inner product. The less-concentrated and more-concentrated groups split at the median largest component share of the raw fit in each site. Both-correct requires the clean model to prefer the labeled source answer in both prompt directions. In each bootstrap draw, resample original pairs and take the ratio using the same selected rows for both arms. This estimates within-site ratios on those subgroups. Membership and the threshold are held fixed. These checks cannot replace the full-sample comparisons.
+
+## Checking the training objectives
+
+Run `python scale_certificate.py` to regenerate the optimization and axis overlap bounds without a model or solver. The dual multipliers are the small files ending in scale-witnesses.json. The optional `--solve` argument generates new witnesses with Clarabel. The [mathematical note](training-bounds.md) specifies the loss conventions and limitations. No new training or replacement of a fitted frame takes place. The reported gaps concern empirical training losses.
+
+## Scalar two-piece checks
+
+Read the [post hoc plan](binary-plan.md) and [binary theorem](binary.md). Run `python binary.py` to verify the algebra on synthetic tests and on both models' stored local Hessian Grams and splits. This produces scale-binary-check.csv. The numerical error is the sum of absolute discrepancies divided by the sum of target losses. For the local finite-step check, `python scale_binary.py --test` needs no model files. Without that argument it makes an additional clean pass through Mistral-7B-v0.3, then uses the stored splits and recomputed activations at the original sites. Run this before clearing the Mistral checkpoint.
+
+The finite test uses 27 inputs per sign and step, sharing repeated totals and components across tests. These include the clean input, target and four target components, six pair totals, three rotated totals and twelve rotated components. The local implementation checks against direct evaluation on synthetic data and checks the positive full-step target against the original single-precision results. It uses double precision inside the measured local blocks. Neither check certifies the accuracy of predictions obtained by extrapolating a small-step formula. Run `python binary_summary.py` to analyze Mistral-7B-v0.3-binary.csv and regenerate scale-binary-steps.csv, including the number of negative estimates and the empirical rate of convergence. Here 'both' averages the scalar losses at the two signs, and a row with method and block set to 'all' pools the sums across the three methods and four depths. The initial 7B panels and all their KL estimates are unchanged.
+
+Use the pinned plotting and ReportLab dependencies in requirements.txt for `python scale_chart.py` and `python scale_report.py`. These regenerate the PNG and PDF without downloading the models.
