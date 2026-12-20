@@ -6,11 +6,21 @@
 
 If we split one activation edit into four orthogonal pieces, how well does the sum of the four effects predict the model's response to the full edit? A basis can look good simply by putting most of the change on one axis. We tested this explanation and then compared predictions while keeping the total, **every component length and every pairwise angle fixed**.
 
+## Can letter scores forecast behavior in a generated reply?
+
+[Read the 7B instruction-model study](docs/behavior.md) · [Compare answer encodings](docs/behavior-ceiling.md) · [Frozen forecasts](https://github.com/Festyve/activation-geometry/tree/28743da/results/behavior) · [Reproduce offline](docs/behavior-reproduce.md) · [Result tables](results/behavior)
+
+We changed the letters used by an interference predictor, held the interventions fixed and collected 4,896 free replies on SQuAD 2.0 and BBQ. Matching the scored letters alone had **no consistent advantage** over matching the prompt letters alone. On Mistral's BBQ slice the matched rankings reached .865 correlation on two-choice margins. Before decoding, disagreement between the four predictions already limited their average correlation with any single downstream ranking to .646. Their average correlation with evidence caveats was −.375.
+
+A simple hidden-state contrast better predicted the wording of replies in this sample. Only 17 of 48 sampled BBQ pairs with opposite marker labels showed the expected switch between withholding and naming a candidate in an exploratory AI review. All scores use small adapted evaluation slices. The two 7B models are 4-bit instruction checkpoints.
+
+![Letter forecasts, transfer to generated replies and controlled three-option tests](answer-codes.png)
+
 ## Can we predict and prevent interference on new concepts?
 
 [Read the steering study](docs/interference.md) · [Download the offline explorer](https://raw.githubusercontent.com/Festyve/activation-geometry/main/docs/steering-interference.html) · [Run the audit](docs/interference-reproduce.md) · [Raw data](results/interference)
 
-We froze [2,208 directed predictions](https://github.com/Festyve/activation-geometry/commit/6d88263) before evaluating all 276 held-out pairs on two panels and two base models. On new answer words, reviewing the top quarter caught **29.0% of lost choices on Qwen2.5-0.5B and 33.2% on SmolLM2-1.7B**. The target was 40%. Repair prevented 8.2% and 10.0% of losses net. A simple independent blend performed better, with greater drift on unrelated text. The crossed follow-up showed that reusing the scored answer tokens explained much of the apparent forecast strength. These tests use separate forced-choice questions. The 7B results below concern an earlier, different experiment.
+We froze [2,208 directed predictions](https://github.com/Festyve/activation-geometry/commit/6d88263) before evaluating all 276 held-out pairs on two panels and two base models. On new answer words, reviewing the top quarter caught **29.0% of lost choices on Qwen2.5-0.5B and 33.2% on SmolLM2-1.7B**. The target was 40%. Repair prevented 8.2% and 10.0% of losses net. A simple independent blend performed better, with greater drift on unrelated text. The crossed follow-up showed that reusing the scored answer tokens explained much of the apparent forecast strength. These tests use separate forced-choice questions. The 7B geometry results below concern an earlier experiment.
 
 ![Held-out forecasts, readout sensitivity and preference retention](interference.png)
 
