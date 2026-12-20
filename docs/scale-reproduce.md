@@ -1,0 +1,96 @@
+# Reproduce the 7B extension
+
+Start in the repository root with Python 3.11. This extends [the original study](reproduce.md). The GitHub plans for the original primary tests and the subsequent controls predate any inference on the two 7B checkpoints. They are [the primary plan](scale-plan.md), [the downstream and order checks](scale-extension.md), [the fixed-total experiment](recovery-plan.md) and [the projection comparisons](projection-plan.md). They are internal, without independent registration. The 0.5B Qwen model was used to develop the code and excluded from 7B inference statistics. The 7B work uses ordinary Git timestamps.
+
+## From released data
+
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install numpy scipy
+python scale_analysis.py
+python scale_audit.py
+python test_design.py
+python projection.py
+```
+
+The audit checks the training and test size, patch identities, matched lengths, conditional rotation fit, analytic random baseline, recovery design spectrum and recorded scalar residual identities. It has no need for weights. To verify the correspondence of outputs to the models, run the independent Transformers checks and the full experiment. Exact equality across BLAS implementations is not expected.
+
+## From the models
+
+Download official public checkpoints one at a time if disk space is limited. Each is about 15 GB. The original WikiText and book hashes are checked as the natural-text loader uses the original sample protocol. The following commands retrieve the data without any of the earlier model weights.
+
+```sh
+python -m pip install -r requirements.txt
+export ROOTDIR="$PWD/weights"
+export HF_HUB_OFFLINE=1 TOKENIZERS_PARALLELISM=false
+python - <<'PY'
+import json
+from pathlib import Path
+from corpus import DATA, sources
+from fetch import fetch
+first=json.loads(Path("results/manifest.json").read_text())
+for name,url in sources.items():
+    fetch(url,DATA/name,first["files"][name],True)
+more=json.loads(Path("results/replication-samples.json").read_text())
+fetch(more["source"],DATA/"train.parquet",more["sha256"],True)
+PY
+python test_isometry.py
+python test_design.py
+python recovery.py
+python projection.py
+python scale_orders.py
+for model in Qwen2.5-7B Mistral-7B-v0.3
+do
+    python scale_data.py --download "$model"
+    python scale_validate.py "$model"
+    python scale.py "$model"
+    python scale_audit.py "$model"
+done
+python scale_analysis.py
+```
+
+The download step verifies every file against [pinned public revisions and digests](../results/scale-weights.json). The engine handles the exact architectures of [Qwen2.5-7B](https://huggingface.co/Qwen/Qwen2.5-7B) and [Mistral-7B-v0.3](https://huggingface.co/mistralai/Mistral-7B-v0.3). It loads unquantized weights, maps one transformer block into float32 at a time, and uses float64 for small geometry and probability statistics. The models have different architectures and tokenizers. Both have separate input embeddings and output heads. No remote model code is loaded. For the semantic prompts Mistral receives its tokenizer's beginning-of-sequence token. The natural windows use the final 32 tokens of longer unpadded text without added special tokens. We use all available context inside each window.
+
+The main execution uses two passes. First evaluate central differences on the 96 training examples and compute the downstream training metric. Then run the two panels layer by layer. Last-position interventions can share the prefix because the transformer is causal. Attention recomputes the edited token's own key, value and query. Real queries never attend to left padding. The validation compares against clean and edited full-sequence forwards through the installed Transformers library on eight clean and eight edited sequences per checkpoint. It checks final normalized states and top token, with the first-quarter intervention. It does not re-run every edited sequence independently.
+
+## Study units
+
+[The semantic prompts](../results/scale-prompts.json) are synthetic controlled contrasts written for this study. The first 96 rows are for fitting. Each adjacent pair supplies edits in both directions. The remaining 288 prompts come from six tasks, 24 reciprocal pairs each. Four new phrasings per task each contribute six test pairs. Members of a pair have opposite labeled answers. Both tokenizers are checked for an exact one-token continuation. The color assignment query balances first and second position. The other relational tasks exchange the two subjects. Semantics here means an observable shift between specified answer words. Task templates, answer choice, grammatical form, token similarity and lexical ambiguity all limit that interpretation.
+
+[The article manifest](../results/scale-articles.json) identifies 96 WikiText articles by their positions in the training file. These were excluded from the prior 512-article evaluation by ID. They are a remaining subset of the corpus. Two windows per article, possibly overlapping, are clustered with both windows of its matched donor. Natural-text fitting uses the 96 earlier training passages. There is no assertion that the base models never saw these documents during pretraining.
+
+The semantic and natural panels have different subspaces and intervention paths. They are deliberately analyzed separately. In both, x and z below are local coordinates at the last token. The input change is the projection of a donor minus source difference into a fitted four-dimensional space. The semantic space uses uncentered SVD of unit training differences. Add the change after attention and before the MLP, recomputing the RMSNorm and carrying the change through the skip. In the natural study use activation PCA and add the change to the MLP's already normalized input with a fixed skip. See [the derivative code](../isometry.py).
+
+## Method key
+
+Each of the first 14 methods adds the four singleton state changes to the clean state. Every method predicts the same joint intervention. At the endpoint the predicted final residual is passed through the true final norm, unembedding and full-vocabulary softmax.
+
+| Code | Basis or split |
+|---|---|
+| pca | Training SVD axes for semantics or ordinary PCA for natural text |
+| raw | Ordinary local curvature joint diagonalization with 12 deterministic starts |
+| motion | Concentrate donor displacement onto a few axes by maximizing training fourth powers |
+| paired | Fit the quadratic error with each training Hessian paired with its actual donor displacement |
+| factor | Fit the error over the product of the two training distributions |
+| matched | Rotate the ordinary split with its joint vector and all lengths fixed, using the mean local training curvature Gram |
+| random | One random rotation with that same constraint per example |
+| right | Orthogonal column mixing fixing the sum, which preserves the second moment and can change individual lengths |
+| context | As matched, using a fresh local Hessian at the test input |
+| single_raw | Ordinary curvature optimization using a fresh test-input Hessian and two starts |
+| tail_raw | Ordinary curvature with a training Gram of downstream finite differences and the output Fisher metric |
+| tail_factor | Factorized fit using that downstream Gram |
+| tail_matched | Match the local ordinary split using the downstream Gram |
+| tail_own | Match the downstream ordinary split using the downstream Gram |
+
+The split files store only small numerical arrays. For each one-based block b, keys begin with b followed by the number and an underscore. K and pos hold local Grams and displacement coordinates, training rows first. end holds the 96 normalized downstream training Grams and step gives the common finite-difference radius. frames contains fixed rotations in order pca, raw, motion, paired, factor, tail_raw, tail_factor. The edits array starts with the no-op, joint and matched-norm random patch, then four probes each in the order in the table. The remaining entries are the 45 calibration and 16 projection or ray probes. Probe indices can be regenerated with [recovery.py](../recovery.py) and [projection.py](../projection.py). No high-dimensional model states are included.
+
+The **recovery** files report residual corrections for raw or factor with 25 additional fixed-sum probes or 20 central probes, suffixed by the source frame. The **projection** files cover arc, average on identical inputs, equal_energy with the original total query energy, ray and distance with two ray probes, and ray4 with four. These methods change the prediction rule. See the [recovery theorem](fixed-total.md), [projection theorem](projections.md) and [rotation calculations](rotation-theory.md) for definitions.
+
+## Endpoints and uncertainty
+
+For each example kl measures KL(true joint || predicted) in nats. clean_kl uses the unchanged baseline. The local and tail errors are squared Euclidean norms after the edited block and at the final residual before normalization. A contrast is squared distance from the ordinary prediction. Noise compares a duplicate unchanged path to the clean state. The margin is the donor answer logit minus the source answer logit. A positive joint-minus-clean change favors the donor. The null is a uniformly random direction of the same length in the fitted subspace, applied separately to each case. Switch rates condition on source preference before intervention. They measure a forced choice between two candidate tokens, with no claim of a generated free-text answer. The joint patch and its switch rate are common to all decompositions.
+
+The main summary is an equally weighted geometric mean of ratios of site means. It differs from the ratio of two grand means. Paired percentile intervals use 10,000 shared draws across all methods, depths and models. Resample 24 pairs with replacement in each semantic task. Resample 48 matched article clusters in the natural panel. All model comparisons condition on the two checkpoints, trained subspaces, phrasings and random controls. We use 97.5% marginal intervals for each of the two original comparisons, targeting 95% family coverage by Bonferroni. Bootstrapping is approximate. Secondary intervals use 95% without multiplicity adjustment.
+
+The analysis writes files beginning with scale-. Ratios contains the pooled contrasts, with sim_low and sim_high the 97.5% endpoints. Cells reports means, medians and ratios by model and depth. Effects records answer shifts and switch rates. Tasks includes separate tasks, template-index deletions and the full sample. Sensitivity gives leave-one-cluster ranges and trimming by maximum within-case loss in each site. Mechanism reports surrogate losses and split geometry, including the contrast relative to ordinary prediction error. Orders records observed local powers and normalized Taylor remainders at decreasing step sizes.
