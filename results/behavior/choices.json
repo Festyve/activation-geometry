@@ -1,0 +1,66 @@
+{
+  "qwen": {
+    "letter": {
+      "base_changed": 11,
+      "singleton_changed": 15,
+      "single_arm_denominator": 144,
+      "partners_changed": 476,
+      "partners_denominator": 4608,
+      "either_switch": 321,
+      "both_switch": 37,
+      "sign_pair_denominator": 2304,
+      "either_fraction": 0.1393229,
+      "both_given_either": 0.1152648,
+      "opposite_direction": 21,
+      "zero_direction": 0,
+      "effect_denominator": 64
+    },
+    "position": {
+      "base_changed": 14,
+      "singleton_changed": 17,
+      "single_arm_denominator": 144,
+      "partners_changed": 551,
+      "partners_denominator": 4608,
+      "either_switch": 329,
+      "both_switch": 29,
+      "sign_pair_denominator": 2304,
+      "either_fraction": 0.1427951,
+      "both_given_either": 0.0881459,
+      "opposite_direction": 11,
+      "zero_direction": 0,
+      "effect_denominator": 64
+    }
+  },
+  "mistral": {
+    "letter": {
+      "base_changed": 23,
+      "singleton_changed": 20,
+      "single_arm_denominator": 144,
+      "partners_changed": 682,
+      "partners_denominator": 4608,
+      "either_switch": 342,
+      "both_switch": 47,
+      "sign_pair_denominator": 2304,
+      "either_fraction": 0.1484375,
+      "both_given_either": 0.1374269,
+      "opposite_direction": 38,
+      "zero_direction": 0,
+      "effect_denominator": 64
+    },
+    "position": {
+      "base_changed": 25,
+      "singleton_changed": 22,
+      "single_arm_denominator": 144,
+      "partners_changed": 770,
+      "partners_denominator": 4608,
+      "either_switch": 342,
+      "both_switch": 47,
+      "sign_pair_denominator": 2304,
+      "either_fraction": 0.1484375,
+      "both_given_either": 0.1374269,
+      "opposite_direction": 12,
+      "zero_direction": 0,
+      "effect_denominator": 64
+    }
+  }
+}

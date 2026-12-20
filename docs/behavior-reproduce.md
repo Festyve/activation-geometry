@@ -19,7 +19,10 @@ python -m behavior.stress
 python -m behavior.repeatability
 python -m behavior.read_answers tally
 python -m behavior.chart
+python -m behavior.verify
 ~~~
+
+After installing the packages, `sh behavior/reproduce.sh` runs the same sequence. The last command independently checks point estimates from the public per-question arrays with SciPy.
 
 One test is marked as an expected failure for a documented missed contraction in the frozen marker rule. The analysis calculates the primary comparison four times, once per model and dataset. The bootstrap uses paired draws and the same block and axis draws for the two models on a given dataset. Only nonconstant ranks have defined correlations. An interval can be unstable when many bootstrap draws are undefined.
 
