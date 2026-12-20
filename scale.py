@@ -7,10 +7,12 @@ import time
 import numpy as np
 from scipy.special import logsumexp
 
+from downstream import calibrate, extend, subspace
 from engine import Weights, apply, attention, rms
 from isometry import E, energy, haar_mean, methods, metric
 from scale_data import FIT, MODELS, OUT, data
-from study import csvout, donors
+from scale_orders import check_local
+from study import csvout
 
 METHODS = [
     "pca",
@@ -23,6 +25,10 @@ METHODS = [
     "right",
     "context",
     "single_raw",
+    "tail_raw",
+    "tail_factor",
+    "tail_matched",
+    "tail_own",
 ]
 # Duplicate, joint, norm-matched null patch, then four singletons per decomposition.
 WIDTH = 3 + 4 * len(METHODS)
@@ -40,9 +46,12 @@ def compare(X, base):
     u = X[0].astype("d")
     v = X[1].astype("d")
     out = np.empty((len(METHODS), len(u)))
+    raw = pieces(X)[METHODS.index("raw")].astype("d").sum(0)
+    contrast = np.empty_like(out)
     for i, w in enumerate(pieces(X)):
+        contrast[i] = sq(w.astype("d").sum(0) - raw)
         out[i] = sq(u + (w.astype("d") - u).sum(0) - v)
-    return out, sq(v - u), sq(u - base)
+    return out, sq(v - u), sq(u - base), contrast
 
 
 def scores(f, X, labels):
@@ -82,7 +91,9 @@ def scores(f, X, labels):
 
 
 class Panel:
-    def __init__(self, f, name, suite):
+    def __init__(self, f, name, suite, cal):
+        self.cal = cal
+        self.orders = []
         self.suite = suite
         self.skip = suite == "semantic"
         self.name = name
@@ -132,20 +143,13 @@ class Panel:
         n, m = self.n, self.m
         y = self.r[:, -1]
         test = x[FIT:]
-        index = np.arange(len(x)) ^ 1
-        if not self.skip:
-            index[:FIT] = donors()[:FIT]
-        diff = x[index].astype("d") - x
-        if self.skip:
-            train = diff[:FIT] / np.linalg.norm(diff[:FIT], axis=1, keepdims=True)
-        else:
-            train = x[:FIT].astype("d") - x[:FIT].astype("d").mean(0)
-        P = np.linalg.svd(train, full_matrices=False)[2][:4].T
+        P, train, diff = subspace(x, self.skip)
         pos = diff @ P
         K = metric(x, y, P.astype("f"), w, c.rms_norm_eps, self.skip)
         seed = 42003 + depth + 1000 * int(self.skip)
         z = pos[FIT:]
         frames, parts = methods(K[:FIT], pos[:FIT], K[FIT:], z, seed)
+        fisher, step = extend(frames, parts, self.cal[depth], P, pos)
         assert list(parts) == METHODS
         # The full split is frozen here. No joint or singleton response has been observed.
         null = np.random.default_rng(seed + 10007).normal(size=z.shape)
@@ -161,10 +165,15 @@ class Panel:
         self.out.update(
             {
                 tag + "K": K,
+                tag + "end": fisher,
+                tag + "step": step,
                 tag + "pos": pos,
                 tag + "edits": edits,
                 tag + "frames": np.stack(list(frames.values())),
             }
+        )
+        self.orders.extend(
+            check_local(test, P, w, c.rms_norm_eps, self.skip, parts, depth, self.suite)
         )
         arm = self.arms[self.done : self.done + WIDTH]
         arm[:] = pre[FIT:]
@@ -189,6 +198,7 @@ class Panel:
             length = sq(split.swapaxes(1, 2))
             proxies[key] = dict(
                 training=energy(a, mean),
+                downstream=energy(a, fisher.mean(0)),
                 specific=energy(a, observed),
                 norm_fourth=sq(length) / (sq(z) ** 2),
                 max_share=length.max(1) / sq(z),
@@ -254,6 +264,7 @@ class Panel:
                         r[loc + "_err"] = stats[0][i, j]
                         r[loc + "_joint"] = stats[1][j]
                         r[loc + "_noise"] = stats[2][j]
+                        r[loc + "_contrast"] = stats[3][i, j]
                     for tag, value in proxies[key].items():
                         r[tag] = value[j]
                     rows.append(r)
@@ -270,6 +281,7 @@ class Panel:
             root = self.name + "-" + self.suite
             np.savez_compressed(OUT / (root + "-splits.npz"), **self.out)
             csvout(root, rows)
+            csvout(root + "-orders", self.orders)
             (OUT / (root + "-check.json")).write_text(
                 json.dumps(self.checks, indent=2) + "\n"
             )
@@ -279,7 +291,8 @@ class Panel:
 def run(name):
     start = time.monotonic()
     with Weights(name) as f:
-        panels = [Panel(f, name, key) for key in ("semantic", "natural")]
+        cal = calibrate(name, f)
+        panels = [Panel(f, name, key, cal[key]) for key in ("semantic", "natural")]
         for i in range(f.cfg.num_hidden_layers):
             w = f.params(i)
             for panel in panels:
