@@ -104,6 +104,22 @@ def combine(table):
             edits["gradient"] = own(unit(g.mean(1)) * length[:, None])
             weighted = (1 + deficit / length[:, None])[:, :, None] * V[:, None, :]
             edits["reweight"] = budget(weighted + weighted.transpose(1, 0, 2))
+            # Same angle from the sum, allocate to both directions equally.
+            base_dir = unit(S)
+            comp = (fixed * base_dir).sum(-1, keepdims=True)
+            tangent = np.linalg.norm(fixed - comp * base_dir, axis=-1, keepdims=True)
+            equal = direction[:, None, :] + direction[None, :, :]
+            equal = unit(equal - (equal * base_dir).sum(-1, keepdims=True) * base_dir)
+            edits["equal_angle"] = budget(comp * base_dir + tangent * equal)
+            assert np.allclose(
+                np.linalg.norm(edits["equal_angle"] - S, axis=-1),
+                np.linalg.norm(edits["solo"] - S, axis=-1),
+                atol=2e-5,
+            )
+    raw = unit(G[0].mean(1))
+    edits["clean_gradient"] = own(raw * length[:, None])
+    edits["blend"] = own(unit(raw + unit(V)) * length[:, None])
+    edits["readout"] = own(unit(table["W"].mean(1)) * length[:, None])
     for val in edits.values():
         assert np.isfinite(val).all()
         assert np.allclose(val, val.transpose(1, 0, 2), atol=1e-5)
