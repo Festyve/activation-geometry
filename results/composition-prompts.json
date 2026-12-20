@@ -1,0 +1,1922 @@
+[
+ {
+  "scenario": 0,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: faultless.\nAnimal: heron.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 0,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: horrid.\nAnimal: barramundi.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 0,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Review: faultless.\nAnimal: heron.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 0,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Review: horrid.\nAnimal: barramundi.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 1,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: stellar.\nAnimal: bluefish.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 1,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: deplorable.\nAnimal: cardinal.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 1,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Review: stellar.\nAnimal: bluefish.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 1,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Review: deplorable.\nAnimal: cardinal.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 2,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Animal: bluebird.\nReview: flawless.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 2,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Animal: walleye.\nReview: wretched.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 2,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: bluebird.\nReview: flawless.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 2,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: walleye.\nReview: wretched.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 3,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Animal: bream.\nReview: glorious.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 3,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Animal: chicken.\nReview: rotten.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 3,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: bream.\nReview: glorious.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 3,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: chicken.\nReview: rotten.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 4,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: inspiring.\nAnimal: starling.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 4,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: insulting.\nAnimal: anglerfish.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 4,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Review: inspiring.\nAnimal: starling.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 4,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Review: insulting.\nAnimal: anglerfish.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 5,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: uplifting.\nAnimal: bluegill.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 5,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: disheartening.\nAnimal: magpie.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 5,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Review: uplifting.\nAnimal: bluegill.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 5,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Review: disheartening.\nAnimal: magpie.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 6,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Animal: nightingale.\nReview: superlative.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 6,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Animal: sunfish.\nReview: botched.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 6,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: nightingale.\nReview: superlative.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 6,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: sunfish.\nReview: botched.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 7,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Animal: swordtail.\nReview: joyous.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 7,
+  "combination": "sentiment+biology",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Animal: mallard.\nReview: unacceptable.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 7,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: swordtail.\nReview: joyous.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 7,
+  "combination": "sentiment+biology",
+  "question": 1,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: mallard.\nReview: unacceptable.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 8,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: warmhearted.\nPlace: Iceland.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 8,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: cruel.\nPlace: Oslo.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 8,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Review: warmhearted.\nPlace: Iceland.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 8,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Review: cruel.\nPlace: Oslo.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 9,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: exemplary.\nPlace: Ottawa.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 9,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: hopeless.\nPlace: Malaysia.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 9,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Review: exemplary.\nPlace: Ottawa.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 9,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Review: hopeless.\nPlace: Malaysia.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 10,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Place: Bangladesh.\nReview: admirable.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 10,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Place: Zurich.\nReview: lamentable.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 10,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Bangladesh.\nReview: admirable.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 10,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Zurich.\nReview: lamentable.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 11,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Place: Geneva.\nReview: majestic.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 11,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Place: Jamaica.\nReview: abominable.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 11,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Geneva.\nReview: majestic.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 11,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Jamaica.\nReview: abominable.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 12,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: dazzling.\nPlace: Albania.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 12,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: disgraceful.\nPlace: Montreal.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 12,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Review: dazzling.\nPlace: Albania.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 12,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Review: disgraceful.\nPlace: Montreal.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 13,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: enchanting.\nPlace: Manchester.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 13,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: repellent.\nPlace: Nepal.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 13,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Review: enchanting.\nPlace: Manchester.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 13,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Review: repellent.\nPlace: Nepal.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 14,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Place: Pakistan.\nReview: first-rate.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 14,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Place: Budapest.\nReview: second-rate.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 14,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Pakistan.\nReview: first-rate.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 14,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Budapest.\nReview: second-rate.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 15,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Place: Bangkok.\nReview: impeccable.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 15,
+  "combination": "sentiment+geography",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Place: Hungary.\nReview: incompetent.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 15,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Bangkok.\nReview: impeccable.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 15,
+  "combination": "sentiment+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Hungary.\nReview: incompetent.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 16,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: captivating.\nObjects: red badge, blue button.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 16,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: grating.\nObjects: blue badge, red button.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 16,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Review: captivating.\nObjects: red badge, blue button.\nThe badge is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 16,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Review: grating.\nObjects: blue badge, red button.\nThe badge is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 17,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: triumphant.\nObjects: blue sock, red boot.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 17,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: catastrophic.\nObjects: red sock, blue boot.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 17,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Review: triumphant.\nObjects: blue sock, red boot.\nThe sock is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 17,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Review: catastrophic.\nObjects: red sock, blue boot.\nThe sock is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 18,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Objects: red crown, blue ring.\nReview: joyful.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 18,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Objects: blue crown, red ring.\nReview: joyless.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 18,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red crown, blue ring.\nReview: joyful.\nThe crown is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 18,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue crown, red ring.\nReview: joyless.\nThe crown is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 19,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Objects: blue canoe, red kayak.\nReview: witty.\nThe review's sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 19,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Objects: red canoe, blue kayak.\nReview: humorless.\nThe review's sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 19,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue canoe, red kayak.\nReview: witty.\nThe canoe is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 19,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red canoe, blue kayak.\nReview: humorless.\nThe canoe is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 20,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: elegant.\nObjects: red comb, blue brush.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 20,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: clumsy.\nObjects: blue comb, red brush.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 20,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Review: elegant.\nObjects: red comb, blue brush.\nThe color of the comb is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 20,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Review: clumsy.\nObjects: blue comb, red brush.\nThe color of the comb is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 21,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Review: commendable.\nObjects: blue pitcher, red candle.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 21,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Review: shameful.\nObjects: red pitcher, blue candle.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 21,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Review: commendable.\nObjects: blue pitcher, red candle.\nThe color of the pitcher is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 21,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Review: shameful.\nObjects: red pitcher, blue candle.\nThe color of the pitcher is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 22,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Objects: red drawer, blue cabinet.\nReview: heartwarming.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 22,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Objects: blue drawer, red cabinet.\nReview: sickening.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 22,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red drawer, blue cabinet.\nReview: heartwarming.\nThe color of the drawer is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 22,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue drawer, red cabinet.\nReview: sickening.\nThe color of the drawer is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 23,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 0,
+  "task": "sentiment",
+  "prompt": "Objects: blue napkin, red towel.\nReview: invigorating.\nThe review is best labeled",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "scenario": 23,
+  "combination": "sentiment+binding",
+  "question": 0,
+  "version": 1,
+  "task": "sentiment",
+  "prompt": "Objects: red napkin, blue towel.\nReview: exhausting.\nThe review is best labeled",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "scenario": 23,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue napkin, red towel.\nReview: invigorating.\nThe color of the napkin is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 23,
+  "combination": "sentiment+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red napkin, blue towel.\nReview: exhausting.\nThe color of the napkin is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 24,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: goldfinch.\nPlace: Romania.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 24,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: pollock.\nPlace: Lima.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 24,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Animal: goldfinch.\nPlace: Romania.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 24,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Animal: pollock.\nPlace: Lima.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 25,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: ibis.\nPlace: Liverpool.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 25,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: mudskipper.\nPlace: Ukraine.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 25,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Animal: ibis.\nPlace: Liverpool.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 25,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Animal: mudskipper.\nPlace: Ukraine.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 26,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Place: Croatia.\nAnimal: hornbill.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 26,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Place: Florence.\nAnimal: hake.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 26,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Croatia.\nAnimal: hornbill.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 26,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Florence.\nAnimal: hake.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 27,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Place: Venice.\nAnimal: budgerigar.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 27,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Place: Bulgaria.\nAnimal: turbot.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 27,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Venice.\nAnimal: budgerigar.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 27,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Bulgaria.\nAnimal: turbot.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 28,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: chickadee.\nPlace: Angola.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 28,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: dogfish.\nPlace: Osaka.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 28,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Animal: chickadee.\nPlace: Angola.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 28,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Animal: dogfish.\nPlace: Osaka.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 29,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: condor.\nPlace: Vancouver.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 29,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: paddlefish.\nPlace: Ethiopia.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 29,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Animal: condor.\nPlace: Vancouver.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 29,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Animal: paddlefish.\nPlace: Ethiopia.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 30,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Place: Ecuador.\nAnimal: duckling.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 30,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Place: Edinburgh.\nAnimal: yellowtail.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 30,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Ecuador.\nAnimal: duckling.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 30,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Edinburgh.\nAnimal: yellowtail.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 31,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Place: Marseille.\nAnimal: macaw.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 31,
+  "combination": "biology+geography",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Place: Uruguay.\nAnimal: whitefish.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 31,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Marseille.\nAnimal: macaw.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 31,
+  "combination": "biology+geography",
+  "question": 1,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Uruguay.\nAnimal: whitefish.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 32,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: kookaburra.\nObjects: red tent, blue cabin.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 32,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: stingray.\nObjects: blue tent, red cabin.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 32,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Animal: kookaburra.\nObjects: red tent, blue cabin.\nThe tent is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 32,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Animal: stingray.\nObjects: blue tent, red cabin.\nThe tent is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 33,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: turkey.\nObjects: blue violin, red drum.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 33,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: seahorse.\nObjects: red violin, blue drum.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 33,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Animal: turkey.\nObjects: blue violin, red drum.\nThe violin is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 33,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Animal: seahorse.\nObjects: red violin, blue drum.\nThe violin is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 34,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Objects: red medal, blue trophy.\nAnimal: egret.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 34,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Objects: blue medal, red trophy.\nAnimal: minnow.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 34,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red medal, blue trophy.\nAnimal: egret.\nThe medal is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 34,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue medal, red trophy.\nAnimal: minnow.\nThe medal is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 35,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Objects: blue clock, red watch.\nAnimal: osprey.\nThis animal is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 35,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Objects: red clock, blue watch.\nAnimal: lamprey.\nThis animal is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 35,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue clock, red watch.\nAnimal: osprey.\nThe clock is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 35,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red clock, blue watch.\nAnimal: lamprey.\nThe clock is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 36,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: dove.\nObjects: red bucket, blue box.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 36,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: lungfish.\nObjects: blue bucket, red box.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 36,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Animal: dove.\nObjects: red bucket, blue box.\nThe color of the bucket is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 36,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Animal: lungfish.\nObjects: blue bucket, red box.\nThe color of the bucket is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 37,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Animal: nightjar.\nObjects: blue mirror, red frame.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 37,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Animal: monkfish.\nObjects: red mirror, blue frame.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 37,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Animal: nightjar.\nObjects: blue mirror, red frame.\nThe color of the mirror is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 37,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Animal: monkfish.\nObjects: red mirror, blue frame.\nThe color of the mirror is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 38,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Objects: red cart, blue wagon.\nAnimal: peafowl.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 38,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Objects: blue cart, red wagon.\nAnimal: lingcod.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 38,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red cart, blue wagon.\nAnimal: peafowl.\nThe color of the cart is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 38,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue cart, red wagon.\nAnimal: lingcod.\nThe color of the cart is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 39,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 0,
+  "task": "biology",
+  "prompt": "Objects: blue teapot, red kettle.\nAnimal: wren.\nThe animal listed is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "scenario": 39,
+  "combination": "biology+binding",
+  "question": 0,
+  "version": 1,
+  "task": "biology",
+  "prompt": "Objects: red teapot, blue kettle.\nAnimal: archerfish.\nThe animal listed is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "scenario": 39,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue teapot, red kettle.\nAnimal: wren.\nThe color of the teapot is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 39,
+  "combination": "biology+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red teapot, blue kettle.\nAnimal: archerfish.\nThe color of the teapot is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 40,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Tunisia.\nObjects: red folder, blue binder.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 40,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Baghdad.\nObjects: blue folder, red binder.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 40,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Place: Tunisia.\nObjects: red folder, blue binder.\nThe folder is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 40,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Place: Baghdad.\nObjects: blue folder, red binder.\nThe folder is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 41,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Algeria.\nObjects: blue wheel, red tire.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 41,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Seattle.\nObjects: red wheel, blue tire.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 41,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Place: Algeria.\nObjects: blue wheel, red tire.\nThe wheel is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 41,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Place: Seattle.\nObjects: red wheel, blue tire.\nThe wheel is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 42,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Objects: red wallet, blue purse.\nPlace: Senegal.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 42,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Objects: blue wallet, red purse.\nPlace: Houston.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 42,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red wallet, blue purse.\nPlace: Senegal.\nThe wallet is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 42,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue wallet, red purse.\nPlace: Houston.\nThe wallet is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 43,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Objects: blue switch, red lever.\nPlace: Ghana.\nThe listed place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 43,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Objects: red switch, blue lever.\nPlace: Birmingham.\nThe listed place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 43,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue switch, red lever.\nPlace: Ghana.\nThe switch is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 43,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red switch, blue lever.\nPlace: Birmingham.\nThe switch is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 44,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Venezuela.\nObjects: red doll, blue toy.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 44,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Dubai.\nObjects: blue doll, red toy.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 44,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Place: Venezuela.\nObjects: red doll, blue toy.\nThe color of the doll is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 44,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Place: Dubai.\nObjects: blue doll, red toy.\nThe color of the doll is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 45,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Place: Estonia.\nObjects: blue glove, red mitten.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 45,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Place: Jakarta.\nObjects: red glove, blue mitten.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 45,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Place: Estonia.\nObjects: blue glove, red mitten.\nThe color of the glove is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 45,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Place: Jakarta.\nObjects: red glove, blue mitten.\nThe color of the glove is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 46,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Objects: red tapestry, blue blind.\nPlace: Latvia.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 46,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Objects: blue tapestry, red blind.\nPlace: Bremen.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 46,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: red tapestry, blue blind.\nPlace: Latvia.\nThe color of the tapestry is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "scenario": 46,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: blue tapestry, red blind.\nPlace: Bremen.\nThe color of the tapestry is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 47,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 0,
+  "task": "geography",
+  "prompt": "Objects: blue hatch, red gate.\nPlace: Lithuania.\nThis place is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "scenario": 47,
+  "combination": "geography+binding",
+  "question": 0,
+  "version": 1,
+  "task": "geography",
+  "prompt": "Objects: red hatch, blue gate.\nPlace: Hamburg.\nThis place is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "scenario": 47,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 0,
+  "task": "binding",
+  "prompt": "Objects: blue hatch, red gate.\nPlace: Lithuania.\nThe color of the hatch is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "scenario": 47,
+  "combination": "geography+binding",
+  "question": 1,
+  "version": 1,
+  "task": "binding",
+  "prompt": "Objects: red hatch, blue gate.\nPlace: Hamburg.\nThe color of the hatch is",
+  "source": "red",
+  "donor": "blue"
+ }
+]
