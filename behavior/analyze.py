@@ -80,6 +80,13 @@ def signed_review(forecast, losses):
         return (losses * weight).sum(1) / losses.sum(1)
 
 
+def norm_ceiling(x):
+    c = centered(rankdata(x, axis=-1, method="average"))
+    with np.errstate(invalid="ignore", divide="ignore"):
+        r = c / np.linalg.norm(c, axis=-1, keepdims=True)
+    return np.linalg.norm(r.mean(1), axis=-1)
+
+
 def metrics(pred, answers, axes):
     # Blocks are already averaged, draws are paired across methods.
     def take(a):
@@ -104,6 +111,13 @@ def metrics(pred, answers, axes):
     r["gap_change"] = r["mc_gap"] - r["averaged_gap"]
     r["mc_vs_unrelated"] = r["mc_both"] - r["mc_unrelated"]
     p = f["both"]
+    # Secondary contrasts added after inspecting the Qwen forced margins.
+    r["coherence"] = (
+        r["mc_both"] + r["mc_neither"] - r["mc_input"] - r["mc_output"]
+    ) / 2
+    r["both_vs_neither"] = r["mc_both"] - r["mc_neither"]
+    r["excess_predictor_norm"] = r["mc_both"] - norm_ceiling(y)
+    r["excess_outcome_norm"] = r["mc_both"] - norm_ceiling(p)
     r["mc_choice"] = rho(p, binary).mean(1)
     r["flip_forecast"] = rho(p[:, ::2], p[:, 1::2]).mean(1)
     r["flip_actual"] = rho(y[:, ::2], y[:, 1::2]).mean(1)
