@@ -6,6 +6,14 @@
 
 If we split one activation edit into four orthogonal pieces, how well does the sum of the four effects predict the model's response to the full edit? A basis can look good simply by putting most of the change on one axis. We tested this explanation and then compared predictions while keeping the total, **every component length and every pairwise angle fixed**.
 
+## Can we predict and prevent interference on new concepts?
+
+[Read the steering study](docs/interference.md) · [Download the offline explorer](https://raw.githubusercontent.com/Festyve/activation-geometry/main/docs/steering-interference.html) · [Run the audit](docs/interference-reproduce.md) · [Raw data](results/interference)
+
+We froze [2,208 directed predictions](https://github.com/Festyve/activation-geometry/commit/6d88263) before evaluating all 276 held-out pairs on two panels and two base models. On new answer words, reviewing the top quarter caught **29.0% of lost choices on Qwen2.5-0.5B and 33.2% on SmolLM2-1.7B**. The target was 40%. Repair prevented 8.2% and 10.0% of losses net. A simple independent blend performed better, with greater drift on unrelated text. The crossed follow-up showed that reusing the scored answer tokens explained much of the apparent forecast strength. These tests use separate forced-choice questions. The 7B results below concern an earlier, different experiment.
+
+![Held-out forecasts, readout sensitivity and preference retention](interference.png)
+
 ## Results at seven billion parameters
 
 We used public unquantized Qwen2.5-7B and Mistral-7B-v0.3 at four depths each. The semantic study used 144 held-out reciprocal pairs on six tasks. The separate natural-text study used 192 passages from 96 additional WikiText articles. Every row below predicts the same joint edit using four singleton calls and a common clean state. The score is KL from the true edited next-token distribution to the predicted distribution over the full vocabulary. **Lower is better.** A ratio of one matches ordinary mixed-curvature minimization in the same four-dimensional subspace.
