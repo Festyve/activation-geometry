@@ -1,4 +1,4 @@
-"""Float32, last-position counterfactuals for the tested Qwen2 and Llama checkpoints."""
+"""Float32, last-position counterfactuals for the tested Qwen2, Mistral and Llama checkpoints."""
 
 import json
 from contextlib import ExitStack
@@ -18,10 +18,11 @@ class Weights(ExitStack):
         torch.set_num_threads(4)
         root = ROOT / name
         self.cfg = c = SimpleNamespace(**json.loads((root / "config.json").read_text()))
-        assert c.model_type in ("qwen2", "llama") and c.hidden_act == "silu"
+        assert c.model_type in ("qwen2", "llama", "mistral") and c.hidden_act == "silu"
         assert not getattr(c, "use_sliding_window", False) and not getattr(
             c, "rope_scaling", None
         )
+        assert c.model_type != "mistral" or c.sliding_window is None
         self.fs = {}
         for path in sorted(root.glob("model*.safetensors")):
             f = self.enter_context(safe_open(path, framework="pt", device="cpu"))
@@ -71,7 +72,7 @@ def softmax(a):
     return a
 
 
-def attention(r, arms, c, w):
+def attention(r, arms, c, w, lengths=None):
     """r[n,t,width], arms[a,b,width] where b is a suffix of n. Only their last tokens change."""
     n, t, m = r.shape
     a, b, _ = arms.shape
@@ -99,6 +100,13 @@ def attention(r, arms, c, w):
     out = np.empty_like(z)
     scale = np.float32(1 / np.sqrt(d))
     mask = np.triu(np.full((t, t), -np.inf, dtype="f"), 1)
+    if lengths is not None:
+        assert len(lengths) == n and min(lengths) > 0 and max(lengths) <= t
+        valid = np.arange(t)[None, :] >= t - np.asarray(lengths)[:, None]
+        # Ignore left padding at real queries. Dummy queries keep a finite self logit.
+        mask = np.where(
+            valid[:, None, :, None] & ~valid[:, None, None, :], -np.inf, mask
+        ).astype("f")
     # Combine query heads with positions inside each KV group.
     p = softmax(
         (Q.reshape(n, k, -1, d) @ K.swapaxes(-2, -1) * scale).reshape(n, h, t, t) + mask
@@ -110,6 +118,8 @@ def attention(r, arms, c, w):
         logits[..., -1] = (
             (q.reshape(b, k, h // k, a, d) * ll[:, :, None]).sum(-1).reshape(b, h, a)
         )
+        if lengths is not None:
+            logits += mask[-b:, :, -1:, :]
         p = softmax(logits * scale)
         last = p[..., -1:].reshape(b, k, h // k, a, 1).copy()
         p[..., -1] = 0
