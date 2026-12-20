@@ -1,0 +1,8 @@
+{
+  "model": "Qwen2.5-7B",
+  "examples": 16,
+  "top_agree": 16,
+  "clean_relative_max": 8.175227776519023e-06,
+  "semantic_relative_max": 5.701462669094326e-06,
+  "natural_relative_max": 8.12214238976594e-06
+}
