@@ -1,0 +1,7 @@
+{
+  "model": "SmolLM2-1.7B",
+  "depth": 18,
+  "prompts": 7,
+  "max_abs_margin_error": 5.245208740234375e-06,
+  "derivative_relative_l2": 0.002474660286679864
+}

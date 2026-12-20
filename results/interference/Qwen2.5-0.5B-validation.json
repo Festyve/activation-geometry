@@ -1,0 +1,7 @@
+{
+  "model": "Qwen2.5-0.5B",
+  "depth": 18,
+  "prompts": 7,
+  "max_abs_margin_error": 1.627206802368164e-05,
+  "derivative_relative_l2": 0.0007229099865071476
+}
