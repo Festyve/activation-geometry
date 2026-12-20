@@ -40,6 +40,7 @@ def build(
     *,
     reuse_calibration_words=False,
     diagnostic_test_words=False,
+    fresh=False,
 ):
     assert panel in ("repeat", "transfer")
     assert phase in ("extract", "calibrate", "evaluate")
@@ -49,6 +50,15 @@ def build(
     if diagnostic_test_words:
         assert phase == "calibrate" and panel == "transfer"
         column = "evaluate"
+    if fresh:
+        assert (
+            phase == "evaluate"
+            and panel == "transfer"
+            and split == "test"
+            and not reuse_calibration_words
+        )
+        with Path(__file__).with_name("fresh.csv").open() as f:
+            terms = {r["category"]: r["words"].split() for r in csv.DictReader(f)}
     tok = Tokenizer.from_file(str(ROOT / name / "tokenizer.json"))
 
     def ids(s):
@@ -60,6 +70,8 @@ def build(
         for k in range(4):
 
             def item(row, k=k):
+                if fresh:
+                    return terms[row["category"]][k % 2]
                 return (
                     row["extract"].split()[0]
                     if panel == "repeat"

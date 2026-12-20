@@ -26,6 +26,11 @@ def file(name, split, panel, kind):
 
 
 def forecast(name, split, panel):
+    if panel == "fresh":
+        from .fresh import build_forecast
+
+        assert split == "test"
+        return build_forecast(name)
     with np.load(cache(name, split, panel)) as table:
         names = table["names"]
         scores, edits = combine(table)
@@ -61,7 +66,13 @@ def measure(name, split, panel):
             assert str(v) == r[k] or (
                 isinstance(v, float) and abs(v - float(r[k])) < 1e-5
             )
-    names, ps, lab = build(name, split, panel, "evaluate")
+    names, ps, lab = build(
+        name,
+        split,
+        "transfer" if panel == "fresh" else panel,
+        "evaluate",
+        fresh=panel == "fresh",
+    )
     n = len(names)
     assert all(row["recipient"] == names[row["i"]] for row in rows)
     other = np.array([[j for j in range(n) if j != i] for i in range(n)])
