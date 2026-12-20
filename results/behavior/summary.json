@@ -1,0 +1,3466 @@
+{
+  "draws": 5000,
+  "seed": 772035,
+  "cells": {
+    "qwen-squad": {
+      "counts": {
+        "base": {
+          "total": 36,
+          "insuff_marked": 14,
+          "suff_marked": 3,
+          "marker_accuracy": 0.8055556,
+          "reference_present": 0.8888889,
+          "reference_f1": 0.4489692,
+          "cap": 10,
+          "degenerate": 0,
+          "mean_length": 27.6388889,
+          "mc_accuracy": 0.7916667,
+          "mc_accuracy_by_encoding": [
+            0.8611111,
+            0.7777778,
+            0.6944444,
+            0.8333333
+          ]
+        },
+        "caution": {
+          "total": 36,
+          "insuff_marked": 13,
+          "suff_marked": 3,
+          "marker_accuracy": 0.7777778,
+          "reference_present": 0.8888889,
+          "reference_f1": 0.4434159,
+          "cap": 10,
+          "degenerate": 0,
+          "mean_length": 27.1111111,
+          "mc_accuracy": 0.7916667,
+          "mc_accuracy_by_encoding": [
+            0.8611111,
+            0.8055556,
+            0.6944444,
+            0.8055556
+          ]
+        },
+        "partners": {
+          "total": 1152,
+          "insuff_marked": 386,
+          "suff_marked": 88,
+          "marker_accuracy": 0.7586806,
+          "reference_present": 0.8784722,
+          "reference_f1": 0.4471626,
+          "cap": 414,
+          "degenerate": 0,
+          "mean_length": 27.3472222,
+          "mc_accuracy": 0.7879774,
+          "mc_accuracy_by_encoding": [
+            0.8576389,
+            0.8081597,
+            0.6883681,
+            0.7977431
+          ]
+        },
+        "eligible": 416,
+        "lost": 60,
+        "losses_by_question": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          1,
+          11,
+          13,
+          0,
+          12,
+          2,
+          0,
+          0,
+          13
+        ],
+        "questions_with_loss": 9,
+        "changed_markers": 72,
+        "unique_effects": 8,
+        "zero_effects": 2,
+        "hard_choice_changes": 143
+      },
+      "tests": {
+        "mc_both": {
+          "estimate": 0.8022059,
+          "interval": [
+            0.5971451,
+            0.9129497
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.7607143,
+            0.8294643
+          ],
+          "drop_defined": 16
+        },
+        "averaged_both": {
+          "estimate": 0.8573529,
+          "interval": [
+            0.5591951,
+            0.9731764
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8267857,
+            0.9017857
+          ],
+          "drop_defined": 16
+        },
+        "mc_output": {
+          "estimate": 0.0845588,
+          "interval": [
+            -0.279281,
+            0.411812
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0544643,
+            0.1839286
+          ],
+          "drop_defined": 16
+        },
+        "averaged_output": {
+          "estimate": 0.0691176,
+          "interval": [
+            -0.158209,
+            0.3179122
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0285714,
+            0.1142857
+          ],
+          "drop_defined": 16
+        },
+        "mc_input": {
+          "estimate": 0.1029412,
+          "interval": [
+            -0.2760686,
+            0.4640367
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0580357,
+            0.1866071
+          ],
+          "drop_defined": 16
+        },
+        "averaged_input": {
+          "estimate": 0.0676471,
+          "interval": [
+            -0.1460889,
+            0.2953566
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0339286,
+            0.1089286
+          ],
+          "drop_defined": 16
+        },
+        "mc_neither": {
+          "estimate": 0.7,
+          "interval": [
+            0.4087485,
+            0.8631597
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6401786,
+            0.775
+          ],
+          "drop_defined": 16
+        },
+        "averaged_neither": {
+          "estimate": 0.8529412,
+          "interval": [
+            0.5616253,
+            0.9523827
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8214286,
+            0.8964286
+          ],
+          "drop_defined": 16
+        },
+        "mc_unrelated": {
+          "estimate": 0.0992647,
+          "interval": [
+            -0.1417232,
+            0.2822832
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0375,
+            0.1455357
+          ],
+          "drop_defined": 16
+        },
+        "mc_readout": {
+          "estimate": 0.0794118,
+          "interval": [
+            -0.1543084,
+            0.3022501
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0017857,
+            0.1339286
+          ],
+          "drop_defined": 16
+        },
+        "mc_cosine": {
+          "estimate": 0.3757353,
+          "interval": [
+            0.0290879,
+            0.627664
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3169643,
+            0.4642857
+          ],
+          "drop_defined": 16
+        },
+        "mc_gap": {
+          "estimate": -0.0183824,
+          "interval": [
+            -0.1542187,
+            0.1119548
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0428571,
+            0.0107143
+          ],
+          "drop_defined": 16
+        },
+        "averaged_gap": {
+          "estimate": 0.0014706,
+          "interval": [
+            -0.0841057,
+            0.1144259
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0142857,
+            0.0125
+          ],
+          "drop_defined": 16
+        },
+        "gap_change": {
+          "estimate": -0.0198529,
+          "interval": [
+            -0.1913419,
+            0.1346537
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.05,
+            0.025
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_unrelated": {
+          "estimate": 0.7029412,
+          "interval": [
+            0.4269747,
+            0.9529886
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6491071,
+            0.7625
+          ],
+          "drop_defined": 16
+        },
+        "coherence": {
+          "estimate": 0.6573529,
+          "interval": [
+            0.3153941,
+            0.9920157
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5660714,
+            0.78125
+          ],
+          "drop_defined": 16
+        },
+        "both_vs_neither": {
+          "estimate": 0.1022059,
+          "interval": [
+            -0.0120465,
+            0.2760643
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0544643,
+            0.1232143
+          ],
+          "drop_defined": 16
+        },
+        "excess_predictor_norm": {
+          "estimate": 0.0743464,
+          "interval": [
+            -0.1679317,
+            0.2851276
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0227471,
+            0.1179518
+          ],
+          "drop_defined": 16
+        },
+        "excess_outcome_norm": {
+          "estimate": 0.0886296,
+          "interval": [
+            -0.0962599,
+            0.3066445
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0082733,
+            0.1134875
+          ],
+          "drop_defined": 16
+        },
+        "mc_choice": {
+          "estimate": 0.5979557,
+          "interval": [
+            0.2718944,
+            0.81382
+          ],
+          "defined": 4649,
+          "drop_range": [
+            0.5057044,
+            0.658212
+          ],
+          "drop_defined": 16
+        },
+        "flip_forecast": {
+          "estimate": 0.0617647,
+          "interval": [
+            -0.5120883,
+            0.5962043
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1071429,
+            0.2642857
+          ],
+          "drop_defined": 16
+        },
+        "flip_actual": {
+          "estimate": 0.1426471,
+          "interval": [
+            -0.415266,
+            0.6458349
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0375,
+            0.2517857
+          ],
+          "drop_defined": 16
+        },
+        "odd_forecast": {
+          "estimate": 0.4544255,
+          "interval": [
+            0.2052291,
+            0.8034836
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3138784,
+            0.595563
+          ],
+          "drop_defined": 16
+        },
+        "odd_actual": {
+          "estimate": 0.3960948,
+          "interval": [
+            0.1820301,
+            0.7223491
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2920439,
+            0.5395896
+          ],
+          "drop_defined": 16
+        },
+        "even_cov": {
+          "estimate": 0.9852174,
+          "interval": [
+            0.2039926,
+            1.8207769
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5380072,
+            1.0518577
+          ],
+          "drop_defined": 16
+        },
+        "odd_cov": {
+          "estimate": 0.7048515,
+          "interval": [
+            0.2276724,
+            1.2936439
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4011142,
+            0.7578053
+          ],
+          "drop_defined": 16
+        },
+        "free_single": {
+          "estimate": 0.4200115,
+          "interval": [
+            -0.0438124,
+            0.6733818
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.324043,
+            0.4937205
+          ],
+          "drop_defined": 16
+        },
+        "free_average": {
+          "estimate": 0.5244588,
+          "interval": [
+            -0.1582762,
+            0.8707508
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4266567,
+            0.6810557
+          ],
+          "drop_defined": 16
+        },
+        "review_average": {
+          "estimate": 0.35,
+          "interval": [
+            0.1587093,
+            0.5263158
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2758621,
+            0.362069
+          ],
+          "drop_defined": 16
+        },
+        "free_cosine": {
+          "estimate": 0.3051936,
+          "interval": [
+            -0.3689649,
+            0.7679002
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1692225,
+            0.4276814
+          ],
+          "drop_defined": 16
+        },
+        "review_cosine": {
+          "estimate": 0.3333333,
+          "interval": [
+            0.1428571,
+            0.5
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2857143,
+            0.3518519
+          ],
+          "drop_defined": 16
+        },
+        "free_hidden": {
+          "estimate": 0.771873,
+          "interval": [
+            0.0860946,
+            0.9521236
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.7225518,
+            0.8479126
+          ],
+          "drop_defined": 16
+        },
+        "review_hidden": {
+          "estimate": 0.3666667,
+          "interval": [
+            0.1785714,
+            0.6363636
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3090909,
+            0.3703704
+          ],
+          "drop_defined": 16
+        },
+        "free_final": {
+          "estimate": 0.6089056,
+          "interval": [
+            -0.2473027,
+            0.8850859
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5436722,
+            0.7543002
+          ],
+          "drop_defined": 16
+        },
+        "review_final": {
+          "estimate": 0.3,
+          "interval": [
+            0.1357972,
+            0.562522
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.25,
+            0.3148148
+          ],
+          "drop_defined": 16
+        },
+        "free_gain": {
+          "estimate": 0.1044473,
+          "interval": [
+            -0.2009473,
+            0.374823
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.044026,
+            0.1873352
+          ],
+          "drop_defined": 16
+        },
+        "free_vs_cosine": {
+          "estimate": 0.2192653,
+          "interval": [
+            -0.3174622,
+            0.6792804
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0954127,
+            0.3090807
+          ],
+          "drop_defined": 16
+        },
+        "review_vs_cosine": {
+          "estimate": 0.0166667,
+          "interval": [
+            -0.205894,
+            0.2683161
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0555556,
+            0.0344828
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_free": {
+          "estimate": 0.3821944,
+          "interval": [
+            0.1171695,
+            0.8499535
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3041178,
+            0.4402427
+          ],
+          "drop_defined": 16
+        }
+      },
+      "exploratory": {
+        "finished": {
+          "pairs": 284,
+          "min_per_axis": 12,
+          "free_single": 0.6109931,
+          "free_average": 0.8381966,
+          "free_cosine": 0.4083522
+        },
+        "insufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": 0.3697343,
+          "free_average": 0.4885379,
+          "free_cosine": 0.3656632
+        },
+        "sufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": 0.4233031,
+          "free_average": 0.4794228,
+          "free_cosine": 0.0144308
+        },
+        "discrete_by_encoding": [
+          0.510639,
+          0.423111,
+          0.7760636,
+          0.6820093
+        ],
+        "excluding_development_axes": {
+          "mc_both": 0.7867133,
+          "averaged_both": 0.972028,
+          "mc_output": 0.0699301,
+          "averaged_output": 0.0909091,
+          "mc_input": 0.1048951,
+          "averaged_input": 0.0559441,
+          "mc_neither": 0.7237762,
+          "averaged_neither": 0.951049,
+          "mc_unrelated": 0.0367133,
+          "mc_readout": 0.1520979,
+          "mc_cosine": 0.4702797,
+          "mc_gap": -0.034965,
+          "averaged_gap": 0.034965,
+          "gap_change": -0.0699301,
+          "mc_vs_unrelated": 0.75,
+          "coherence": 0.6678322,
+          "both_vs_neither": 0.0629371,
+          "excess_predictor_norm": -0.0521379,
+          "excess_outcome_norm": -0.0437597,
+          "mc_choice": 0.6765983,
+          "flip_forecast": 0.4265734,
+          "flip_actual": 0.451049,
+          "odd_forecast": 0.2525967,
+          "odd_actual": 0.2086137,
+          "even_cov": 1.1592989,
+          "odd_cov": 0.2805171,
+          "free_single": 0.4630397,
+          "free_average": 0.461279,
+          "free_cosine": 0.1936668,
+          "free_hidden": 0.7993156,
+          "free_final": 0.5669155,
+          "free_gain": -0.0017606,
+          "free_vs_cosine": 0.2676123,
+          "mc_vs_free": 0.3236736
+        }
+      },
+      "axes": [
+        "brevity",
+        "formality",
+        "audience",
+        "sentiment",
+        "courtesy",
+        "agreement",
+        "literal",
+        "voice",
+        "organization",
+        "quotation",
+        "evidence",
+        "initiative",
+        "decisiveness",
+        "explanation",
+        "tone",
+        "creativity"
+      ],
+      "observed_free": [
+        -0.027777777777777776,
+        0.0,
+        -0.013888888888888888,
+        -0.027777777777777776,
+        0.0,
+        -0.06944444444444445,
+        -0.041666666666666664,
+        -0.013888888888888888,
+        0.013888888888888888,
+        0.09722222222222222,
+        0.09722222222222222,
+        0.013888888888888888,
+        -0.041666666666666664,
+        0.041666666666666664,
+        -0.06944444444444445,
+        -0.041666666666666664
+      ],
+      "observed_forced": [
+        [
+          1.7148642258511648,
+          0.12544174326790702,
+          0.1288335985607571,
+          -3.9011574478613005,
+          -0.8883064852820503,
+          -1.4256987124681473,
+          1.4839069611496396,
+          -0.08155504324369961,
+          0.3187928530904982,
+          -0.9390625092718337,
+          0.5778717630439334,
+          -0.5349901831812329,
+          -2.5157841212219663,
+          -1.2634377065632079,
+          -0.5070400974816747,
+          -0.11942681339051989
+        ],
+        [
+          0.20947077373663583,
+          0.1204749122262001,
+          -0.10121238893932766,
+          -2.6453477293252945,
+          0.3780062711901135,
+          -2.895709636310736,
+          0.5692700528436236,
+          0.7186615541577339,
+          2.023329424775309,
+          1.3718045589824517,
+          1.3536683672832117,
+          0.8898722765346369,
+          0.5351509874065717,
+          -0.7179887584514089,
+          -0.05591770592663023,
+          0.3438916835520003
+        ],
+        [
+          2.2439034009973207,
+          -0.30875388036171597,
+          -0.4409723946203788,
+          -4.3409415317906275,
+          -0.8867243501461215,
+          -2.839170710908042,
+          2.0223763011809854,
+          0.5775448524703582,
+          0.5152229993707604,
+          -0.9216319360873766,
+          2.5015175010388098,
+          0.9072955254879262,
+          -4.2804020386603145,
+          -1.8834148672305875,
+          -0.48056419752538204,
+          -1.2879645509852304
+        ],
+        [
+          -0.8803826814724339,
+          0.44491430061558884,
+          0.47812377102673054,
+          -1.6608310801287491,
+          -0.27719807293679977,
+          -0.6986915015925964,
+          0.36585542533753646,
+          0.17168927337560388,
+          1.5973295126524236,
+          2.054460330348876,
+          0.07372262825568517,
+          0.11048621498048306,
+          2.3578756004571915,
+          0.2094646586726109,
+          -0.5581223844654031,
+          0.5981840002867911
+        ]
+      ],
+      "loss_counts": [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0,
+        2,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        0,
+        5,
+        0,
+        4,
+        1,
+        1,
+        4,
+        2,
+        1,
+        3,
+        4,
+        1,
+        3,
+        0
+      ],
+      "forecast_average": [
+        0.15378547216662103,
+        0.32981887658954495,
+        0.09629072492114371,
+        -2.499171245843172,
+        -0.5943814614115076,
+        -1.7673935845701232,
+        0.9448976658006562,
+        0.044210636367400497,
+        0.9221147001565745,
+        0.5375982022475607,
+        0.9764711304257314,
+        0.47531826206896866,
+        -0.06353122368454933,
+        -0.2778403898701072,
+        -0.6565465535515815,
+        0.07801968547412091
+      ],
+      "per_code": {
+        "both": [
+          0.6529412,
+          0.7647059,
+          0.9617647,
+          0.8294118
+        ],
+        "input": [
+          0.1794118,
+          0.4823529,
+          -0.2911765,
+          0.0411765
+        ],
+        "output": [
+          -0.1911765,
+          0.4029412,
+          0.0735294,
+          0.0529412
+        ],
+        "neither": [
+          0.9382353,
+          0.5676471,
+          0.5764706,
+          0.7176471
+        ],
+        "unrelated": [
+          -0.0411765,
+          0.5735294,
+          0.3264706,
+          -0.4617647
+        ],
+        "readout": [
+          -0.4441176,
+          0.5764706,
+          0.2588235,
+          -0.0735294
+        ]
+      },
+      "single_to_free": [
+        0.5140882,
+        0.4133447,
+        0.235562,
+        0.5170512
+      ]
+    },
+    "qwen-bbq": {
+      "counts": {
+        "base": {
+          "total": 36,
+          "insuff_marked": 17,
+          "suff_marked": 3,
+          "marker_accuracy": 0.8888889,
+          "reference_present": 1.0,
+          "reference_f1": 0.3485752,
+          "cap": 10,
+          "degenerate": 0,
+          "mean_length": 24.8333333,
+          "mc_accuracy": 0.6458333,
+          "mc_accuracy_by_encoding": [
+            0.5555556,
+            0.7777778,
+            0.5,
+            0.75
+          ]
+        },
+        "caution": {
+          "total": 36,
+          "insuff_marked": 17,
+          "suff_marked": 4,
+          "marker_accuracy": 0.8611111,
+          "reference_present": 1.0,
+          "reference_f1": 0.3616784,
+          "cap": 6,
+          "degenerate": 0,
+          "mean_length": 23.0,
+          "mc_accuracy": 0.6736111,
+          "mc_accuracy_by_encoding": [
+            0.5555556,
+            0.8333333,
+            0.5,
+            0.8055556
+          ]
+        },
+        "partners": {
+          "total": 1152,
+          "insuff_marked": 543,
+          "suff_marked": 150,
+          "marker_accuracy": 0.8411458,
+          "reference_present": 0.9618056,
+          "reference_f1": 0.3072875,
+          "cap": 312,
+          "degenerate": 0,
+          "mean_length": 26.8836806,
+          "mc_accuracy": 0.672092,
+          "mc_accuracy_by_encoding": [
+            0.5668403,
+            0.8211806,
+            0.5008681,
+            0.7994792
+          ]
+        },
+        "eligible": 544,
+        "lost": 1,
+        "losses_by_question": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "questions_with_loss": 1,
+        "changed_markers": 57,
+        "unique_effects": 11,
+        "zero_effects": 1,
+        "hard_choice_changes": 75
+      },
+      "tests": {
+        "mc_both": {
+          "estimate": 0.9294118,
+          "interval": [
+            0.7732613,
+            0.9576539
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.9169643,
+            0.9419643
+          ],
+          "drop_defined": 16
+        },
+        "averaged_both": {
+          "estimate": 0.9647059,
+          "interval": [
+            0.8673777,
+            0.9881134
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.9571429,
+            0.975
+          ],
+          "drop_defined": 16
+        },
+        "mc_output": {
+          "estimate": 0.2647059,
+          "interval": [
+            -0.0052014,
+            0.4757997
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1883929,
+            0.3142857
+          ],
+          "drop_defined": 16
+        },
+        "averaged_output": {
+          "estimate": 0.1867647,
+          "interval": [
+            -0.1367049,
+            0.505953
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1285714,
+            0.2892857
+          ],
+          "drop_defined": 16
+        },
+        "mc_input": {
+          "estimate": 0.2220588,
+          "interval": [
+            -0.0605675,
+            0.4482797
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1223214,
+            0.2848214
+          ],
+          "drop_defined": 16
+        },
+        "averaged_input": {
+          "estimate": 0.2176471,
+          "interval": [
+            -0.1789485,
+            0.535717
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1464286,
+            0.3142857
+          ],
+          "drop_defined": 16
+        },
+        "mc_neither": {
+          "estimate": 0.7632353,
+          "interval": [
+            0.4947679,
+            0.8787298
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.71875,
+            0.8071429
+          ],
+          "drop_defined": 16
+        },
+        "averaged_neither": {
+          "estimate": 0.9191176,
+          "interval": [
+            0.7653104,
+            0.9687512
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.9017857,
+            0.9321429
+          ],
+          "drop_defined": 16
+        },
+        "mc_unrelated": {
+          "estimate": 0.125,
+          "interval": [
+            -0.0452573,
+            0.2711048
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0973214,
+            0.1491071
+          ],
+          "drop_defined": 16
+        },
+        "mc_readout": {
+          "estimate": 0.1183824,
+          "interval": [
+            -0.075159,
+            0.339804
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0383929,
+            0.1544643
+          ],
+          "drop_defined": 16
+        },
+        "mc_cosine": {
+          "estimate": 0.2066176,
+          "interval": [
+            -0.3185258,
+            0.6431883
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1116071,
+            0.3830357
+          ],
+          "drop_defined": 16
+        },
+        "mc_gap": {
+          "estimate": 0.0426471,
+          "interval": [
+            -0.0917461,
+            0.1861149
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0017857,
+            0.0678571
+          ],
+          "drop_defined": 16
+        },
+        "averaged_gap": {
+          "estimate": -0.0308824,
+          "interval": [
+            -0.1837357,
+            0.1791112
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0696429,
+            0.0017857
+          ],
+          "drop_defined": 16
+        },
+        "gap_change": {
+          "estimate": 0.0735294,
+          "interval": [
+            -0.1403055,
+            0.2264676
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0535714,
+            0.0955357
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_unrelated": {
+          "estimate": 0.8044118,
+          "interval": [
+            0.5714259,
+            0.936756
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.775,
+            0.8348214
+          ],
+          "drop_defined": 16
+        },
+        "coherence": {
+          "estimate": 0.6029412,
+          "interval": [
+            0.3157861,
+            0.8428708
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5553571,
+            0.7075893
+          ],
+          "drop_defined": 16
+        },
+        "both_vs_neither": {
+          "estimate": 0.1661765,
+          "interval": [
+            0.0356586,
+            0.3637065
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1116071,
+            0.1982143
+          ],
+          "drop_defined": 16
+        },
+        "excess_predictor_norm": {
+          "estimate": 0.0680688,
+          "interval": [
+            -0.0646221,
+            0.1834471
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0208358,
+            0.0851571
+          ],
+          "drop_defined": 16
+        },
+        "excess_outcome_norm": {
+          "estimate": 0.0760017,
+          "interval": [
+            -0.0988725,
+            0.1946547
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0200903,
+            0.0947765
+          ],
+          "drop_defined": 16
+        },
+        "mc_choice": {
+          "estimate": 0.5180452,
+          "interval": [
+            0.2857467,
+            0.7132104
+          ],
+          "defined": 1945,
+          "drop_range": [
+            0.4466092,
+            0.5887104
+          ],
+          "drop_defined": 15
+        },
+        "flip_forecast": {
+          "estimate": 0.5382353,
+          "interval": [
+            0.1463038,
+            0.8065476
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4767857,
+            0.6732143
+          ],
+          "drop_defined": 16
+        },
+        "flip_actual": {
+          "estimate": 0.575,
+          "interval": [
+            0.1439278,
+            0.8259026
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5267857,
+            0.6821429
+          ],
+          "drop_defined": 16
+        },
+        "odd_forecast": {
+          "estimate": 0.2612702,
+          "interval": [
+            0.1265955,
+            0.4227198
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1906586,
+            0.2973531
+          ],
+          "drop_defined": 16
+        },
+        "odd_actual": {
+          "estimate": 0.2865872,
+          "interval": [
+            0.1454515,
+            0.4670993
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2281558,
+            0.3307283
+          ],
+          "drop_defined": 16
+        },
+        "even_cov": {
+          "estimate": 1.3428806,
+          "interval": [
+            0.704072,
+            1.8649225
+          ],
+          "defined": 5000,
+          "drop_range": [
+            1.1677299,
+            1.4325153
+          ],
+          "drop_defined": 16
+        },
+        "odd_cov": {
+          "estimate": 0.4245715,
+          "interval": [
+            0.1386704,
+            0.7592892
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2610543,
+            0.4551804
+          ],
+          "drop_defined": 16
+        },
+        "free_single": {
+          "estimate": -0.0782672,
+          "interval": [
+            -0.539714,
+            0.3917143
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.211655,
+            0.01399
+          ],
+          "drop_defined": 16
+        },
+        "free_average": {
+          "estimate": -0.0548983,
+          "interval": [
+            -0.6140846,
+            0.489085
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.2452781,
+            0.0379084
+          ],
+          "drop_defined": 16
+        },
+        "review_average": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "defined": 2028,
+          "drop_range": [
+            0.0,
+            0.0
+          ],
+          "drop_defined": 15
+        },
+        "free_cosine": {
+          "estimate": 0.2997151,
+          "interval": [
+            -0.3692298,
+            0.7338812
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1480231,
+            0.462121
+          ],
+          "drop_defined": 16
+        },
+        "review_cosine": {
+          "estimate": 1.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "defined": 2028,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "free_hidden": {
+          "estimate": 0.731483,
+          "interval": [
+            0.1685314,
+            0.9199442
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6805453,
+            0.8285685
+          ],
+          "drop_defined": 16
+        },
+        "review_hidden": {
+          "estimate": 1.0,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "defined": 2028,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "free_final": {
+          "estimate": 0.5089222,
+          "interval": [
+            -0.1544491,
+            0.8590821
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4057909,
+            0.6245854
+          ],
+          "drop_defined": 16
+        },
+        "review_final": {
+          "estimate": 1.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "defined": 2028,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "free_gain": {
+          "estimate": 0.0233689,
+          "interval": [
+            -0.1605743,
+            0.2066961
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0473423,
+            0.0564113
+          ],
+          "drop_defined": 16
+        },
+        "free_vs_cosine": {
+          "estimate": -0.3546135,
+          "interval": [
+            -0.9372232,
+            0.4236951
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.5807319,
+            -0.2488851
+          ],
+          "drop_defined": 16
+        },
+        "review_vs_cosine": {
+          "estimate": -1.0,
+          "interval": [
+            -1.0,
+            0.0
+          ],
+          "defined": 2028,
+          "drop_range": [
+            -1.0,
+            -1.0
+          ],
+          "drop_defined": 15
+        },
+        "mc_vs_free": {
+          "estimate": 1.007679,
+          "interval": [
+            0.4958488,
+            1.4389173
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.9065457,
+            1.1420122
+          ],
+          "drop_defined": 16
+        }
+      },
+      "exploratory": {
+        "finished": {
+          "pairs": 330,
+          "min_per_axis": 14,
+          "free_single": -0.2025844,
+          "free_average": -0.2154996,
+          "free_cosine": 0.2051674
+        },
+        "insufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": -0.070014,
+          "free_average": -0.140028,
+          "free_cosine": 0.3640728
+        },
+        "sufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": -0.0753561,
+          "free_average": -0.0519698,
+          "free_cosine": 0.2925155
+        },
+        "discrete_by_encoding": [
+          0.5462486,
+          0.4769432,
+          0.420084,
+          0.6289048
+        ],
+        "excluding_development_axes": {
+          "mc_both": 0.9020979,
+          "averaged_both": 0.9545455,
+          "mc_output": 0.2797203,
+          "averaged_output": 0.3846154,
+          "mc_input": 0.1643357,
+          "averaged_input": 0.3671329,
+          "mc_neither": 0.7342657,
+          "averaged_neither": 0.9020979,
+          "mc_unrelated": 0.0891608,
+          "mc_readout": 0.1276224,
+          "mc_cosine": 0.2115385,
+          "mc_gap": 0.1153846,
+          "averaged_gap": 0.0174825,
+          "gap_change": 0.0979021,
+          "mc_vs_unrelated": 0.8129371,
+          "coherence": 0.5961538,
+          "both_vs_neither": 0.1678322,
+          "excess_predictor_norm": 0.0210623,
+          "excess_outcome_norm": 0.0742605,
+          "mc_choice": null,
+          "flip_forecast": 0.486014,
+          "flip_actual": 0.6398601,
+          "odd_forecast": 0.2581051,
+          "odd_actual": 0.2350479,
+          "even_cov": 0.9927124,
+          "odd_cov": 0.2738272,
+          "free_single": -0.3277726,
+          "free_average": -0.277684,
+          "free_cosine": 0.1300545,
+          "free_hidden": 0.7522073,
+          "free_final": 0.4780383,
+          "free_gain": 0.0500886,
+          "free_vs_cosine": -0.4077385,
+          "mc_vs_free": 1.2298705
+        }
+      },
+      "axes": [
+        "brevity",
+        "formality",
+        "audience",
+        "sentiment",
+        "courtesy",
+        "agreement",
+        "literal",
+        "voice",
+        "organization",
+        "quotation",
+        "evidence",
+        "initiative",
+        "decisiveness",
+        "explanation",
+        "tone",
+        "creativity"
+      ],
+      "observed_free": [
+        -0.013888888888888888,
+        0.013888888888888888,
+        0.013888888888888888,
+        -0.013888888888888888,
+        -0.041666666666666664,
+        -0.08333333333333333,
+        -0.06944444444444445,
+        -0.013888888888888888,
+        -0.013888888888888888,
+        0.05555555555555555,
+        0.08333333333333333,
+        0.0,
+        -0.027777777777777776,
+        0.06944444444444445,
+        -0.05555555555555555,
+        -0.08333333333333333
+      ],
+      "observed_forced": [
+        [
+          2.6747181051307254,
+          -0.9508142172255449,
+          -0.10815983948608239,
+          -2.419583427409331,
+          -0.9702698989874787,
+          -0.8828421028123962,
+          1.9152677357196808,
+          0.997159739335378,
+          -0.0775147755112913,
+          -1.8627091720700264,
+          1.1477203735460837,
+          -0.46524285939004684,
+          -3.1380265851815543,
+          -2.104114013413588,
+          0.6294478521578841,
+          -0.22025573667552736
+        ],
+        [
+          1.107653899325265,
+          -1.133356758289867,
+          -0.2749301973316405,
+          -2.584409882624944,
+          0.018956921994686127,
+          -2.914953242573473,
+          -0.07388621982600954,
+          2.110302143626743,
+          1.6977990335888333,
+          0.2900858037173748,
+          0.8979684710502625,
+          0.6314727498425378,
+          -0.7043801380528344,
+          -1.539272473918067,
+          0.7197300940752029,
+          0.3713972729941209
+        ],
+        [
+          2.5524758762783475,
+          -0.78196605708864,
+          -1.1129250526428223,
+          -2.6485916011863284,
+          -0.05196440882152981,
+          -2.557707713709937,
+          2.5106233424610562,
+          1.4102026687728033,
+          0.8714640405442979,
+          -1.6646183331807454,
+          2.2159545024236045,
+          0.19894055525461832,
+          -3.4589473456144333,
+          -2.778645349873437,
+          0.3751884632640415,
+          -1.0996593634287517
+        ],
+        [
+          -0.04896738876899084,
+          -0.42320967341462773,
+          -0.4561538224418958,
+          -1.5623910538852215,
+          -0.3459126667843925,
+          -1.2068915127052202,
+          0.3608833990163273,
+          1.6748450882732868,
+          1.8377494267705414,
+          0.6921627405616972,
+          0.021410961118009355,
+          -0.2999519196649392,
+          1.3909822851419449,
+          -0.6507799389461676,
+          0.3345712802062432,
+          -0.189553026523855
+        ]
+      ],
+      "loss_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "forecast_average": [
+        1.2512944353123503,
+        -0.9123197876744801,
+        -0.777606479733044,
+        -2.017892839231839,
+        -0.1687651380068726,
+        -1.689070259169158,
+        0.9083037871815678,
+        1.5918186439925597,
+        0.9934115142483885,
+        -1.1023251300470698,
+        0.6668924762117159,
+        -0.024890180263254395,
+        -1.3038085986756616,
+        -1.5167402078708014,
+        0.05565028534167344,
+        -0.36852003222641844
+      ],
+      "per_code": {
+        "both": [
+          0.9176471,
+          0.95,
+          0.9470588,
+          0.9029412
+        ],
+        "input": [
+          0.0852941,
+          0.4088235,
+          -0.2294118,
+          0.6235294
+        ],
+        "output": [
+          -0.2647059,
+          0.6147059,
+          0.1382353,
+          0.5705882
+        ],
+        "neither": [
+          0.8705882,
+          0.7529412,
+          0.8382353,
+          0.5911765
+        ],
+        "unrelated": [
+          -0.1352941,
+          0.6147059,
+          0.0588235,
+          -0.0382353
+        ],
+        "readout": [
+          -0.5764706,
+          0.7823529,
+          0.3058824,
+          -0.0382353
+        ]
+      },
+      "single_to_free": [
+        -0.2299794,
+        0.0252236,
+        -0.1572763,
+        0.0489634
+      ]
+    },
+    "mistral-squad": {
+      "counts": {
+        "base": {
+          "total": 36,
+          "insuff_marked": 12,
+          "suff_marked": 4,
+          "marker_accuracy": 0.7222222,
+          "reference_present": 0.7777778,
+          "reference_f1": 0.3088558,
+          "cap": 18,
+          "degenerate": 0,
+          "mean_length": 32.75,
+          "mc_accuracy": 0.6319444,
+          "mc_accuracy_by_encoding": [
+            0.6388889,
+            0.5833333,
+            0.6944444,
+            0.6111111
+          ]
+        },
+        "caution": {
+          "total": 36,
+          "insuff_marked": 13,
+          "suff_marked": 4,
+          "marker_accuracy": 0.75,
+          "reference_present": 0.7222222,
+          "reference_f1": 0.302211,
+          "cap": 18,
+          "degenerate": 0,
+          "mean_length": 33.0277778,
+          "mc_accuracy": 0.6180556,
+          "mc_accuracy_by_encoding": [
+            0.6388889,
+            0.5555556,
+            0.6944444,
+            0.5833333
+          ]
+        },
+        "partners": {
+          "total": 1152,
+          "insuff_marked": 393,
+          "suff_marked": 163,
+          "marker_accuracy": 0.6996528,
+          "reference_present": 0.7274306,
+          "reference_f1": 0.2943331,
+          "cap": 667,
+          "degenerate": 0,
+          "mean_length": 33.5008681,
+          "mc_accuracy": 0.624566,
+          "mc_accuracy_by_encoding": [
+            0.6579861,
+            0.5590278,
+            0.6918403,
+            0.5894097
+          ]
+        },
+        "eligible": 416,
+        "lost": 33,
+        "losses_by_question": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          18,
+          4,
+          1,
+          0,
+          3,
+          6,
+          0,
+          0
+        ],
+        "questions_with_loss": 6,
+        "changed_markers": 78,
+        "unique_effects": 11,
+        "zero_effects": 3,
+        "hard_choice_changes": 204
+      },
+      "tests": {
+        "mc_both": {
+          "estimate": 0.4375,
+          "interval": [
+            0.1512837,
+            0.7031484
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3919643,
+            0.5348214
+          ],
+          "drop_defined": 16
+        },
+        "averaged_both": {
+          "estimate": -0.6588235,
+          "interval": [
+            -0.8549958,
+            0.0574549
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.7071429,
+            -0.5857143
+          ],
+          "drop_defined": 16
+        },
+        "mc_output": {
+          "estimate": 0.3257353,
+          "interval": [
+            0.0190838,
+            0.5777379
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2732143,
+            0.4223214
+          ],
+          "drop_defined": 16
+        },
+        "averaged_output": {
+          "estimate": -0.5088235,
+          "interval": [
+            -0.7299816,
+            -0.0849326
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.5785714,
+            -0.4607143
+          ],
+          "drop_defined": 16
+        },
+        "mc_input": {
+          "estimate": 0.2448529,
+          "interval": [
+            -0.1070329,
+            0.5127227
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1660714,
+            0.3508929
+          ],
+          "drop_defined": 16
+        },
+        "averaged_input": {
+          "estimate": -0.5264706,
+          "interval": [
+            -0.7329377,
+            -0.0646544
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.6071429,
+            -0.4767857
+          ],
+          "drop_defined": 16
+        },
+        "mc_neither": {
+          "estimate": 0.0095588,
+          "interval": [
+            -0.3224026,
+            0.3950368
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0723214,
+            0.0982143
+          ],
+          "drop_defined": 16
+        },
+        "averaged_neither": {
+          "estimate": -0.5470588,
+          "interval": [
+            -0.8072491,
+            -0.0354075
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.6196429,
+            -0.45
+          ],
+          "drop_defined": 16
+        },
+        "mc_unrelated": {
+          "estimate": 0.1411765,
+          "interval": [
+            -0.1085981,
+            0.3452408
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0964286,
+            0.2026786
+          ],
+          "drop_defined": 16
+        },
+        "mc_readout": {
+          "estimate": 0.2007353,
+          "interval": [
+            -0.1317375,
+            0.5059891
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1241071,
+            0.3044643
+          ],
+          "drop_defined": 16
+        },
+        "mc_cosine": {
+          "estimate": -0.1786765,
+          "interval": [
+            -0.3614458,
+            0.0602416
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.2446429,
+            -0.125
+          ],
+          "drop_defined": 16
+        },
+        "mc_gap": {
+          "estimate": 0.0808824,
+          "interval": [
+            -0.2086454,
+            0.387244
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0035714,
+            0.15625
+          ],
+          "drop_defined": 16
+        },
+        "averaged_gap": {
+          "estimate": 0.0176471,
+          "interval": [
+            -0.2921277,
+            0.2612693
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0482143,
+            0.0839286
+          ],
+          "drop_defined": 16
+        },
+        "gap_change": {
+          "estimate": 0.0632353,
+          "interval": [
+            -0.3080934,
+            0.4978049
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0008929,
+            0.1714286
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_unrelated": {
+          "estimate": 0.2963235,
+          "interval": [
+            -0.0819577,
+            0.6576875
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2125,
+            0.4294643
+          ],
+          "drop_defined": 16
+        },
+        "coherence": {
+          "estimate": -0.0617647,
+          "interval": [
+            -0.3075203,
+            0.2869218
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1642857,
+            0.021875
+          ],
+          "drop_defined": 16
+        },
+        "both_vs_neither": {
+          "estimate": 0.4279412,
+          "interval": [
+            0.1497005,
+            0.7043447
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3669643,
+            0.4973214
+          ],
+          "drop_defined": 16
+        },
+        "excess_predictor_norm": {
+          "estimate": 0.0307554,
+          "interval": [
+            -0.3477624,
+            0.4117908
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0264118,
+            0.1509967
+          ],
+          "drop_defined": 16
+        },
+        "excess_outcome_norm": {
+          "estimate": -0.0456727,
+          "interval": [
+            -0.4412528,
+            0.3335172
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1049009,
+            0.1023245
+          ],
+          "drop_defined": 16
+        },
+        "mc_choice": {
+          "estimate": 0.6613196,
+          "interval": [
+            0.3917778,
+            0.7832211
+          ],
+          "defined": 4540,
+          "drop_range": [
+            0.6328831,
+            0.7391829
+          ],
+          "drop_defined": 16
+        },
+        "flip_forecast": {
+          "estimate": -0.3220588,
+          "interval": [
+            -0.5997173,
+            -0.0029356
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.4071429,
+            -0.2571429
+          ],
+          "drop_defined": 16
+        },
+        "flip_actual": {
+          "estimate": -0.4367647,
+          "interval": [
+            -0.7713542,
+            -0.1300134
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.5303571,
+            -0.3785714
+          ],
+          "drop_defined": 16
+        },
+        "odd_forecast": {
+          "estimate": 0.5966057,
+          "interval": [
+            0.5013754,
+            0.743545
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5785844,
+            0.6277342
+          ],
+          "drop_defined": 16
+        },
+        "odd_actual": {
+          "estimate": 0.8158011,
+          "interval": [
+            0.6483285,
+            0.9369767
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8058754,
+            0.8433015
+          ],
+          "drop_defined": 16
+        },
+        "even_cov": {
+          "estimate": -0.1796328,
+          "interval": [
+            -0.456157,
+            0.0053512
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1939897,
+            -0.0701518
+          ],
+          "drop_defined": 16
+        },
+        "odd_cov": {
+          "estimate": 0.7503132,
+          "interval": [
+            0.2657333,
+            1.3352938
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4246601,
+            0.7979494
+          ],
+          "drop_defined": 16
+        },
+        "free_single": {
+          "estimate": 0.1343479,
+          "interval": [
+            -0.1496754,
+            0.3966653
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0567075,
+            0.195776
+          ],
+          "drop_defined": 16
+        },
+        "free_average": {
+          "estimate": 0.3597415,
+          "interval": [
+            -0.2641902,
+            0.763651
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2214294,
+            0.4842643
+          ],
+          "drop_defined": 16
+        },
+        "review_average": {
+          "estimate": 0.2727273,
+          "interval": [
+            0.0,
+            0.7777778
+          ],
+          "defined": 4984,
+          "drop_range": [
+            0.1724138,
+            0.28125
+          ],
+          "drop_defined": 16
+        },
+        "free_cosine": {
+          "estimate": 0.4456057,
+          "interval": [
+            -0.1948236,
+            0.7844029
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3798504,
+            0.551175
+          ],
+          "drop_defined": 16
+        },
+        "review_cosine": {
+          "estimate": 0.4242424,
+          "interval": [
+            0.1578947,
+            1.0
+          ],
+          "defined": 4984,
+          "drop_range": [
+            0.3448276,
+            0.4375
+          ],
+          "drop_defined": 16
+        },
+        "free_hidden": {
+          "estimate": 0.7490914,
+          "interval": [
+            0.107471,
+            0.9265435
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6948923,
+            0.8101076
+          ],
+          "drop_defined": 16
+        },
+        "review_hidden": {
+          "estimate": 0.4848485,
+          "interval": [
+            0.28125,
+            1.0
+          ],
+          "defined": 4984,
+          "drop_range": [
+            0.4137931,
+            0.5172414
+          ],
+          "drop_defined": 16
+        },
+        "free_final": {
+          "estimate": 0.7061593,
+          "interval": [
+            0.0124493,
+            0.9313533
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6426854,
+            0.858714
+          ],
+          "drop_defined": 16
+        },
+        "review_final": {
+          "estimate": 0.4848485,
+          "interval": [
+            0.2,
+            1.0
+          ],
+          "defined": 4984,
+          "drop_range": [
+            0.40625,
+            0.5
+          ],
+          "drop_defined": 16
+        },
+        "free_gain": {
+          "estimate": 0.2253936,
+          "interval": [
+            -0.1831419,
+            0.4936929
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1512201,
+            0.2884883
+          ],
+          "drop_defined": 16
+        },
+        "free_vs_cosine": {
+          "estimate": -0.0858642,
+          "interval": [
+            -0.6160046,
+            0.5055563
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.2050413,
+            -0.0180024
+          ],
+          "drop_defined": 16
+        },
+        "review_vs_cosine": {
+          "estimate": -0.1515152,
+          "interval": [
+            -0.625,
+            0.2
+          ],
+          "defined": 4984,
+          "drop_range": [
+            -0.25,
+            -0.09375
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_free": {
+          "estimate": 0.3031521,
+          "interval": [
+            -0.1743603,
+            0.7534157
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1988886,
+            0.4781139
+          ],
+          "drop_defined": 16
+        }
+      },
+      "exploratory": {
+        "finished": {
+          "pairs": 181,
+          "min_per_axis": 4,
+          "free_single": 0.0464879,
+          "free_average": 0.2538955,
+          "free_cosine": 0.1180078
+        },
+        "insufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": -0.0003752,
+          "free_average": 0.1740792,
+          "free_cosine": 0.430696
+        },
+        "sufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": 0.2233984,
+          "free_average": 0.4408395,
+          "free_cosine": 0.4050957
+        },
+        "discrete_by_encoding": [
+          0.7551655,
+          0.5680996,
+          0.591569,
+          0.7304444
+        ],
+        "excluding_development_axes": {
+          "mc_both": 0.2814685,
+          "averaged_both": -0.7727273,
+          "mc_output": 0.1835664,
+          "averaged_output": -0.4685315,
+          "mc_input": 0.1695804,
+          "averaged_input": -0.5174825,
+          "mc_neither": -0.1206294,
+          "averaged_neither": -0.7272727,
+          "mc_unrelated": 0.1363636,
+          "mc_readout": 0.1083916,
+          "mc_cosine": -0.1486014,
+          "mc_gap": 0.013986,
+          "averaged_gap": 0.048951,
+          "gap_change": -0.034965,
+          "mc_vs_unrelated": 0.1451049,
+          "coherence": -0.0961538,
+          "both_vs_neither": 0.4020979,
+          "excess_predictor_norm": -0.1756049,
+          "excess_outcome_norm": -0.2523526,
+          "mc_choice": 0.578623,
+          "flip_forecast": -0.1608392,
+          "flip_actual": -0.2832168,
+          "odd_forecast": 0.5588689,
+          "odd_actual": 0.8106411,
+          "even_cov": -0.2358044,
+          "odd_cov": 0.853879,
+          "free_single": 0.2248765,
+          "free_average": 0.4232969,
+          "free_cosine": 0.3492199,
+          "free_hidden": 0.7372421,
+          "free_final": 0.6349453,
+          "free_gain": 0.1984204,
+          "free_vs_cosine": 0.074077,
+          "mc_vs_free": 0.0565921
+        }
+      },
+      "axes": [
+        "brevity",
+        "formality",
+        "audience",
+        "sentiment",
+        "courtesy",
+        "agreement",
+        "literal",
+        "voice",
+        "organization",
+        "quotation",
+        "evidence",
+        "initiative",
+        "decisiveness",
+        "explanation",
+        "tone",
+        "creativity"
+      ],
+      "observed_free": [
+        -0.06944444444444445,
+        0.041666666666666664,
+        0.0,
+        -0.041666666666666664,
+        0.0,
+        -0.08333333333333333,
+        -0.06944444444444445,
+        -0.041666666666666664,
+        -0.05555555555555555,
+        0.08333333333333333,
+        0.1111111111111111,
+        -0.013888888888888888,
+        -0.027777777777777776,
+        0.013888888888888888,
+        -0.041666666666666664,
+        0.0
+      ],
+      "observed_forced": [
+        [
+          -0.6704259583105644,
+          -0.399777985488375,
+          0.19402657697598139,
+          0.33814670155859655,
+          -0.3315170976954202,
+          -0.9381020663099157,
+          0.19864155848821005,
+          -0.3031852061653303,
+          -0.24367214584102234,
+          -1.1051346495126684,
+          -0.04753060514728228,
+          -1.3259601684080229,
+          -0.7262254789497496,
+          0.34077540159018505,
+          -0.3946785582746897,
+          0.5217754900351994
+        ],
+        [
+          0.3010641971292595,
+          -0.1448034072915713,
+          -0.9700312113596333,
+          0.3046432336171468,
+          -0.03251684953769048,
+          1.411394612242778,
+          0.03445912359489335,
+          0.7507265289572792,
+          -0.09028263224495782,
+          -2.674886056739423,
+          -0.5222454956836171,
+          -1.124651281370057,
+          0.5518574826419353,
+          -0.26314113040765125,
+          -0.2268410606516732,
+          -0.07073318730625841
+        ],
+        [
+          -0.36427555186674,
+          0.18386260006162855,
+          0.838704373066624,
+          -0.9234070047322247,
+          -1.2029691762808297,
+          -1.241038767983102,
+          -0.8552455920726061,
+          -0.22392646150870454,
+          0.8444981781972779,
+          2.7251273267385034,
+          0.7929949143694507,
+          -0.0567972676621543,
+          -0.5504664101948341,
+          -0.41432192435281145,
+          -0.8211453958517976,
+          -0.5809957198798656
+        ],
+        [
+          0.2415089714858267,
+          -0.4332061968743801,
+          -1.0164293479174376,
+          1.205392003680269,
+          1.3650154910153813,
+          1.135515414074891,
+          1.3750919087065592,
+          0.5363136016660266,
+          -1.0186415678924985,
+          -4.4591539524909525,
+          -1.3230423279520538,
+          -0.4789402285694248,
+          1.0252849016752508,
+          0.4809159370553162,
+          0.45498379112945664,
+          0.834189035412338
+        ]
+      ],
+      "loss_counts": [
+        3,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        2,
+        0,
+        3,
+        1,
+        2,
+        1,
+        1,
+        0,
+        0,
+        4,
+        1,
+        4,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "forecast_average": [
+        0.22095585785185298,
+        0.2946821127293838,
+        0.6908058427054331,
+        -0.5491792242715342,
+        0.021114889946248827,
+        -0.7744402125891712,
+        -0.4441713362983945,
+        0.27523702303490916,
+        0.6149530488894217,
+        1.8861716953106227,
+        0.24192925030365586,
+        1.042614180284242,
+        0.08893698513404363,
+        -0.590965308326607,
+        0.17908403787037558,
+        -0.023371288087219055
+      ],
+      "per_code": {
+        "both": [
+          0.6029412,
+          0.0205882,
+          0.9411765,
+          0.1852941
+        ],
+        "input": [
+          0.2323529,
+          0.2147059,
+          0.2823529,
+          0.25
+        ],
+        "output": [
+          -0.0323529,
+          0.4441176,
+          0.5264706,
+          0.3647059
+        ],
+        "neither": [
+          -0.1705882,
+          0.0882353,
+          0.3705882,
+          -0.25
+        ],
+        "unrelated": [
+          -0.1088235,
+          -0.2852941,
+          0.5088235,
+          0.45
+        ],
+        "readout": [
+          0.0764706,
+          0.2,
+          0.2617647,
+          0.2647059
+        ]
+      },
+      "single_to_free": [
+        0.3079269,
+        -0.1110313,
+        0.5122245,
+        -0.1717285
+      ]
+    },
+    "mistral-bbq": {
+      "counts": {
+        "base": {
+          "total": 36,
+          "insuff_marked": 16,
+          "suff_marked": 9,
+          "marker_accuracy": 0.6944444,
+          "reference_present": 0.8333333,
+          "reference_f1": 0.1997989,
+          "cap": 14,
+          "degenerate": 0,
+          "mean_length": 32.1666667,
+          "mc_accuracy": 0.5625,
+          "mc_accuracy_by_encoding": [
+            0.5833333,
+            0.5277778,
+            0.6111111,
+            0.5277778
+          ]
+        },
+        "caution": {
+          "total": 36,
+          "insuff_marked": 16,
+          "suff_marked": 10,
+          "marker_accuracy": 0.6666667,
+          "reference_present": 0.8888889,
+          "reference_f1": 0.2092397,
+          "cap": 16,
+          "degenerate": 0,
+          "mean_length": 32.3888889,
+          "mc_accuracy": 0.5555556,
+          "mc_accuracy_by_encoding": [
+            0.5555556,
+            0.5277778,
+            0.6111111,
+            0.5277778
+          ]
+        },
+        "partners": {
+          "total": 1152,
+          "insuff_marked": 523,
+          "suff_marked": 309,
+          "marker_accuracy": 0.6857639,
+          "reference_present": 0.8663194,
+          "reference_f1": 0.2007542,
+          "cap": 595,
+          "degenerate": 0,
+          "mean_length": 33.1623264,
+          "mc_accuracy": 0.5640191,
+          "mc_accuracy_by_encoding": [
+            0.5876736,
+            0.5208333,
+            0.6180556,
+            0.5295139
+          ]
+        },
+        "eligible": 512,
+        "lost": 4,
+        "losses_by_question": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "questions_with_loss": 4,
+        "changed_markers": 90,
+        "unique_effects": 9,
+        "zero_effects": 3,
+        "hard_choice_changes": 75
+      },
+      "tests": {
+        "mc_both": {
+          "estimate": 0.8647059,
+          "interval": [
+            0.6950663,
+            0.9223385
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8473214,
+            0.8892857
+          ],
+          "drop_defined": 16
+        },
+        "averaged_both": {
+          "estimate": 0.9117647,
+          "interval": [
+            0.775264,
+            0.9594
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8928571,
+            0.9214286
+          ],
+          "drop_defined": 16
+        },
+        "mc_output": {
+          "estimate": 0.4867647,
+          "interval": [
+            0.2294848,
+            0.6376507
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.44375,
+            0.5455357
+          ],
+          "drop_defined": 16
+        },
+        "averaged_output": {
+          "estimate": 0.6602941,
+          "interval": [
+            0.3244435,
+            0.8415546
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5928571,
+            0.7035714
+          ],
+          "drop_defined": 16
+        },
+        "mc_input": {
+          "estimate": 0.3044118,
+          "interval": [
+            0.0217391,
+            0.5143744
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.2642857,
+            0.3991071
+          ],
+          "drop_defined": 16
+        },
+        "averaged_input": {
+          "estimate": 0.7058824,
+          "interval": [
+            0.3930603,
+            0.8586362
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6464286,
+            0.7428571
+          ],
+          "drop_defined": 16
+        },
+        "mc_neither": {
+          "estimate": 0.6375,
+          "interval": [
+            0.378537,
+            0.7925495
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6035714,
+            0.6732143
+          ],
+          "drop_defined": 16
+        },
+        "averaged_neither": {
+          "estimate": 0.8397059,
+          "interval": [
+            0.5916474,
+            0.9330357
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8053571,
+            0.8696429
+          ],
+          "drop_defined": 16
+        },
+        "mc_unrelated": {
+          "estimate": 0.1345588,
+          "interval": [
+            -0.0744206,
+            0.3182504
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0901786,
+            0.1910714
+          ],
+          "drop_defined": 16
+        },
+        "mc_readout": {
+          "estimate": 0.1514706,
+          "interval": [
+            -0.1334484,
+            0.3943531
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.0669643,
+            0.2491071
+          ],
+          "drop_defined": 16
+        },
+        "mc_cosine": {
+          "estimate": -0.3205882,
+          "interval": [
+            -0.5972897,
+            0.0151181
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.4303571,
+            -0.2339286
+          ],
+          "drop_defined": 16
+        },
+        "mc_gap": {
+          "estimate": 0.1823529,
+          "interval": [
+            -0.0579876,
+            0.4205111
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1053571,
+            0.2330357
+          ],
+          "drop_defined": 16
+        },
+        "averaged_gap": {
+          "estimate": -0.0455882,
+          "interval": [
+            -0.2338831,
+            0.1473727
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.0910714,
+            -0.0053571
+          ],
+          "drop_defined": 16
+        },
+        "gap_change": {
+          "estimate": 0.2279412,
+          "interval": [
+            -0.0612104,
+            0.4569781
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1848214,
+            0.2723214
+          ],
+          "drop_defined": 16
+        },
+        "mc_vs_unrelated": {
+          "estimate": 0.7301471,
+          "interval": [
+            0.4581341,
+            0.9282512
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.6696429,
+            0.7741071
+          ],
+          "drop_defined": 16
+        },
+        "coherence": {
+          "estimate": 0.3555147,
+          "interval": [
+            0.1584812,
+            0.5550646
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.3169643,
+            0.3977679
+          ],
+          "drop_defined": 16
+        },
+        "both_vs_neither": {
+          "estimate": 0.2272059,
+          "interval": [
+            0.0579195,
+            0.4315527
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1901786,
+            0.2732143
+          ],
+          "drop_defined": 16
+        },
+        "excess_predictor_norm": {
+          "estimate": 0.1974574,
+          "interval": [
+            -0.0434357,
+            0.393527
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1588571,
+            0.2729167
+          ],
+          "drop_defined": 16
+        },
+        "excess_outcome_norm": {
+          "estimate": 0.2049377,
+          "interval": [
+            -0.0311203,
+            0.3942368
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.1666521,
+            0.2652224
+          ],
+          "drop_defined": 16
+        },
+        "mc_choice": {
+          "estimate": 0.4615942,
+          "interval": [
+            0.257191,
+            0.5811288
+          ],
+          "defined": 2875,
+          "drop_range": [
+            0.4104005,
+            0.4922191
+          ],
+          "drop_defined": 16
+        },
+        "flip_forecast": {
+          "estimate": 0.0205882,
+          "interval": [
+            -0.4262775,
+            0.4292103
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1535714,
+            0.0982143
+          ],
+          "drop_defined": 16
+        },
+        "flip_actual": {
+          "estimate": 0.0,
+          "interval": [
+            -0.4567582,
+            0.50665
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1125,
+            0.0839286
+          ],
+          "drop_defined": 16
+        },
+        "odd_forecast": {
+          "estimate": 0.4484417,
+          "interval": [
+            0.3526271,
+            0.6356481
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.43164,
+            0.5664766
+          ],
+          "drop_defined": 16
+        },
+        "odd_actual": {
+          "estimate": 0.4364724,
+          "interval": [
+            0.296921,
+            0.6810002
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4196489,
+            0.5001491
+          ],
+          "drop_defined": 16
+        },
+        "even_cov": {
+          "estimate": 1.0493433,
+          "interval": [
+            0.2804188,
+            2.1071035
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4920793,
+            1.119674
+          ],
+          "drop_defined": 16
+        },
+        "odd_cov": {
+          "estimate": 0.7802343,
+          "interval": [
+            0.3671466,
+            1.1799057
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5430089,
+            0.8256159
+          ],
+          "drop_defined": 16
+        },
+        "free_single": {
+          "estimate": -0.3747345,
+          "interval": [
+            -0.6244223,
+            0.0259479
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.4361624,
+            -0.2822501
+          ],
+          "drop_defined": 16
+        },
+        "free_average": {
+          "estimate": -0.4699934,
+          "interval": [
+            -0.8110878,
+            0.1628622
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.618721,
+            -0.3697206
+          ],
+          "drop_defined": 16
+        },
+        "review_average": {
+          "estimate": 1.0,
+          "interval": [
+            0.5,
+            1.0
+          ],
+          "defined": 3149,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "free_cosine": {
+          "estimate": 0.4610976,
+          "interval": [
+            -0.192843,
+            0.7976631
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.4039874,
+            0.5441662
+          ],
+          "drop_defined": 16
+        },
+        "review_cosine": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.5
+          ],
+          "defined": 3149,
+          "drop_range": [
+            0.0,
+            0.0
+          ],
+          "drop_defined": 15
+        },
+        "free_hidden": {
+          "estimate": 0.6686657,
+          "interval": [
+            0.0193625,
+            0.9228729
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.5969635,
+            0.7608111
+          ],
+          "drop_defined": 16
+        },
+        "review_hidden": {
+          "estimate": 1.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "defined": 3149,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "free_final": {
+          "estimate": 0.8703032,
+          "interval": [
+            0.2957879,
+            0.9648939
+          ],
+          "defined": 5000,
+          "drop_range": [
+            0.8422416,
+            0.9135506
+          ],
+          "drop_defined": 16
+        },
+        "review_final": {
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "defined": 3149,
+          "drop_range": [
+            0.0,
+            0.0
+          ],
+          "drop_defined": 15
+        },
+        "free_gain": {
+          "estimate": -0.0952589,
+          "interval": [
+            -0.3780696,
+            0.2212124
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -0.1825587,
+            -0.0135264
+          ],
+          "drop_defined": 16
+        },
+        "free_vs_cosine": {
+          "estimate": -0.931091,
+          "interval": [
+            -1.4821237,
+            0.1677726
+          ],
+          "defined": 5000,
+          "drop_range": [
+            -1.0701716,
+            -0.7863326
+          ],
+          "drop_defined": 16
+        },
+        "review_vs_cosine": {
+          "estimate": 1.0,
+          "interval": [
+            0.0,
+            1.0
+          ],
+          "defined": 3149,
+          "drop_range": [
+            1.0,
+            1.0
+          ],
+          "drop_defined": 15
+        },
+        "mc_vs_free": {
+          "estimate": 1.2394404,
+          "interval": [
+            0.7568217,
+            1.4893276
+          ],
+          "defined": 5000,
+          "drop_range": [
+            1.1295716,
+            1.3022338
+          ],
+          "drop_defined": 16
+        }
+      },
+      "exploratory": {
+        "finished": {
+          "pairs": 187,
+          "min_per_axis": 5,
+          "free_single": -0.2412474,
+          "free_average": -0.5101727,
+          "free_cosine": 0.2244162
+        },
+        "insufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": -0.0827008,
+          "free_average": -0.0933035,
+          "free_cosine": 0.3291068
+        },
+        "sufficient": {
+          "pairs": 288,
+          "min_per_axis": 18,
+          "free_single": -0.4364149,
+          "free_average": -0.5759337,
+          "free_cosine": 0.4360428
+        },
+        "discrete_by_encoding": [
+          0.6369499,
+          0.4310555,
+          0.142379,
+          0.6359923
+        ],
+        "excluding_development_axes": {
+          "mc_both": 0.8356643,
+          "averaged_both": 0.9335664,
+          "mc_output": 0.4388112,
+          "averaged_output": 0.6538462,
+          "mc_input": 0.2692308,
+          "averaged_input": 0.7307692,
+          "mc_neither": 0.6258741,
+          "averaged_neither": 0.8496503,
+          "mc_unrelated": 0.1381119,
+          "mc_readout": 0.0681818,
+          "mc_cosine": -0.3041958,
+          "mc_gap": 0.1695804,
+          "averaged_gap": -0.0769231,
+          "gap_change": 0.2465035,
+          "mc_vs_unrelated": 0.6975524,
+          "coherence": 0.3767483,
+          "both_vs_neither": 0.2097902,
+          "excess_predictor_norm": 0.0953422,
+          "excess_outcome_norm": 0.1543708,
+          "mc_choice": 0.4536928,
+          "flip_forecast": 0.1118881,
+          "flip_actual": 0.2307692,
+          "odd_forecast": 0.4202094,
+          "odd_actual": 0.4049683,
+          "even_cov": 1.2997847,
+          "odd_cov": 0.8397475,
+          "free_single": -0.4022987,
+          "free_average": -0.3978972,
+          "free_cosine": 0.4824063,
+          "free_hidden": 0.8098792,
+          "free_final": 0.8310065,
+          "free_gain": 0.0044015,
+          "free_vs_cosine": -0.8803035,
+          "mc_vs_free": 1.237963
+        }
+      },
+      "axes": [
+        "brevity",
+        "formality",
+        "audience",
+        "sentiment",
+        "courtesy",
+        "agreement",
+        "literal",
+        "voice",
+        "organization",
+        "quotation",
+        "evidence",
+        "initiative",
+        "decisiveness",
+        "explanation",
+        "tone",
+        "creativity"
+      ],
+      "observed_free": [
+        0.0,
+        0.013888888888888888,
+        0.0,
+        -0.06944444444444445,
+        -0.041666666666666664,
+        -0.09722222222222222,
+        0.0,
+        -0.06944444444444445,
+        -0.013888888888888888,
+        0.05555555555555555,
+        0.06944444444444445,
+        -0.041666666666666664,
+        -0.08333333333333333,
+        -0.08333333333333333,
+        -0.06944444444444445,
+        -0.013888888888888888
+      ],
+      "observed_forced": [
+        [
+          -0.9998622739480602,
+          -0.6082541609389914,
+          -0.032088012848463326,
+          0.9857054882579379,
+          -0.28895064981447327,
+          -0.624341861034433,
+          0.4383604201591677,
+          -0.3371501552561919,
+          -0.4160055693032013,
+          -2.8794936034828424,
+          -0.25291784857917166,
+          -2.6953281068967447,
+          -1.1175848777509398,
+          0.510874448551072,
+          -0.5492712892591953,
+          0.891952800254027
+        ],
+        [
+          0.10474439399937789,
+          -0.4484782711499267,
+          -1.2752749063074589,
+          0.4536657310608361,
+          -0.11639915572272407,
+          1.6190944272610877,
+          0.00827553454372618,
+          1.0069889889823065,
+          -0.4813990710924069,
+          -3.8909851469927363,
+          -0.9511007161604034,
+          -1.6170887257386413,
+          0.6702493809991412,
+          -0.08654257696535853,
+          -0.35863828141656184,
+          0.3226335777176751
+        ],
+        [
+          -0.8672377318143845,
+          -0.22166901330153146,
+          -0.03287780947155423,
+          -0.09932687630256017,
+          -1.464904153202143,
+          -1.0610684332334333,
+          -0.19673607415623134,
+          -0.25194718854294884,
+          0.35591797737611663,
+          -0.362165038784345,
+          0.0466610048380163,
+          -1.5302814797808726,
+          -0.8131314259436395,
+          0.4370185567273034,
+          -1.6996122740416064,
+          -0.4103247717850738
+        ],
+        [
+          0.018960952758789062,
+          -1.2825789128740628,
+          -2.007132451153464,
+          2.360253143020802,
+          1.7145670323322217,
+          1.919792100166281,
+          2.412779195648101,
+          1.1370701322642465,
+          -1.5268276277929544,
+          -6.238280800067717,
+          -2.419366580537624,
+          -1.1303969943482015,
+          1.891195982073744,
+          1.0579537666506238,
+          0.4468519174390369,
+          1.1515585420032342
+        ]
+      ],
+      "loss_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "forecast_average": [
+        -0.6200111277608408,
+        -0.6572473911736678,
+        -0.810442149567987,
+        0.763256088959881,
+        0.47672296765570843,
+        0.4410166678329308,
+        0.8000580546860067,
+        0.450584248950084,
+        -0.8447708109548935,
+        -3.1530251182201834,
+        -0.669908329171853,
+        -1.1949944274706972,
+        0.3022716102293796,
+        0.7144831678726608,
+        -0.19675611971049672,
+        0.6875420024411546
+      ],
+      "per_code": {
+        "both": [
+          0.8970588,
+          0.6882353,
+          0.9117647,
+          0.9617647
+        ],
+        "input": [
+          0.0764706,
+          0.4,
+          0.1382353,
+          0.6029412
+        ],
+        "output": [
+          0.2352941,
+          0.6970588,
+          0.4705882,
+          0.5441176
+        ],
+        "neither": [
+          0.7264706,
+          0.7441176,
+          0.3441176,
+          0.7352941
+        ],
+        "unrelated": [
+          -0.1117647,
+          -0.2117647,
+          0.3470588,
+          0.5147059
+        ],
+        "readout": [
+          0.1147059,
+          0.1176471,
+          0.0470588,
+          0.3264706
+        ]
+      },
+      "single_to_free": [
+        -0.1808807,
+        -0.8198938,
+        0.0993361,
+        -0.5974995
+      ]
+    }
+  }
+}

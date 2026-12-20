@@ -14,6 +14,7 @@ python -m behavior.analyze
 python -m behavior.ceiling evaluate qwen mistral
 python -m behavior.audit agreement
 python -m behavior.native_analysis
+python -m behavior.stress
 ~~~
 
 One test is marked as an expected failure for a documented missed contraction in the frozen marker rule. The analysis calculates the primary comparison four times, once per model and dataset. The bootstrap uses paired draws and the same block and axis draws for the two models on a given dataset. Only nonconstant ranks have defined correlations. An interval can be unstable when many bootstrap draws are undefined.
@@ -50,6 +51,7 @@ do
 done
 python -m behavior.score
 python -m behavior.audit sample
+python -m behavior.stress --prepare
 python -m behavior.analyze
 python -m behavior.ceiling evaluate qwen mistral
 ~~~
@@ -66,6 +68,8 @@ The original `audit-ratings.csv` applies only to the original texts. For a new r
 - A model's forecast JSON stores the order of code conditions and directions. The tensor indexed by calibration case, prompt condition, readout alphabet and partner has shape 36 × 4 × 2 × 16. Each condition uses the insufficient-minus-sufficient sign. The means are separate for the two datasets. `unrelated` and `readout` are raw alphabet-oriented controls. The `probes` use passage labels on free prompts during calibration.
 - Observation rows follow test-manifest order. In all 34-arm arrays, the first two arms are base and caution, then each of the 16 axes in [source order](../behavior/prompts.py) contributes its plus and minus arms consecutively. `scores.csv` uses the same keys. The per-axis statistic is half the plus-minus difference. A marker on an answerable example is a separate outcome from the presence of a reference string.
 - `summary.json` gives point estimates, defined counts out of 5,000, conditional percentile bounds, leave-one-axis ranges and the raw effects. The ceiling files use forecasts only. The decomposition files also use measured effects. None of the four code rows is counted as an independent experiment.
+
+The exploratory sensitivity files store label-contrast dot products by calibration block and marker decisions on 8, 16 and 24 whitespace-delimited words in original observation and arm order. The stress script rebuilds these with `--prepare` on a local inference run. Omit the flag to use the released arrays.
 
 The [three-way check](behavior-bbq.md) has its own files. The native logits have shape 36 × 9 × 34 × 3. The second dimension starts with the reference and then the four letter mappings in the two row orders. The last dimension stores unknown, cyclic comparison and remaining option, in that order regardless of their letter or position. In case of a top-logit tie use the earlier original answer index. The gold accuracy analysis describes predictions of a different outcome, for which the forecast has no fixed correct sign on the full mixture.
 
