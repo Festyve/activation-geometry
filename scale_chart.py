@@ -65,11 +65,11 @@ def render(path="scale-results.png"):
     )
     group = [
         ("factor", "Factorized"),
-        ("matched", "Matched lengths"),
+        ("matched", "Local matched"),
         ("motion", "Motion only"),
         ("paired", "Paired"),
-        ("context", "Context fit"),
-        ("tail_factor", "Downstream fit"),
+        ("tail_raw", "Downstream fixed"),
+        ("tail_matched", "Downstream matched"),
     ]
     tasks = [
         ("sentiment", "Sentiment"),
@@ -128,7 +128,7 @@ def render(path="scale-results.png"):
             ax.text(
                 1.08,
                 j,
-                f"{v:.2f}",
+                f"{v:.3f}",
                 ha="left",
                 va="center",
                 transform=ax.get_yaxis_transform(),
@@ -219,7 +219,7 @@ def render(path="scale-results.png"):
     fig.text(
         0.043,
         0.120,
-        "Left    Ratios below 1 favor the listed method. The log scale gives each model and depth equal weight in the pooled estimate.",
+        "Left    Ratios below 1 favor the listed method. We pool the ratios on a log scale with equal weight per model and depth.",
         size=10.4,
         color=SLATE,
     )
@@ -233,7 +233,7 @@ def render(path="scale-results.png"):
     fig.text(
         0.043,
         0.035,
-        "Intervals resample pairs or article clusters. Coverage is 97.5% for the first two semantic ratios and 95% elsewhere.",
+        "Intervals resample pairs or article clusters. Nominal coverage is 97.5% for the first two semantic ratios and 95% elsewhere.",
         size=10.4,
         color=SLATE,
     )

@@ -10,10 +10,46 @@ import scale_analysis as a
 def run():
     overlap = []
     stress = []
+    decisions = []
     for suite in ["semantic", "natural"]:
         labels, data = a.load(suite)
         raw = data["raw"]
         w = a.weights(suite == "semantic")
+        for key, series in data.items():
+            if "mismatch" not in series and key != "no_edit":
+                continue
+            baseline = key == "no_edit"
+            top = raw["clean_mismatch"] if baseline else series["mismatch"]
+            for group, ix in [("all", slice(None))] + [
+                (m, np.array([v[0] == m for v in labels])) for m in a.MODELS
+            ]:
+                row = dict(
+                    suite=suite,
+                    group=group,
+                    method=key,
+                    n=top[ix].size,
+                    top_errors=int(top[ix].sum()),
+                    preference_errors="",
+                    initially_correct="",
+                    switch_errors="",
+                    margin_mae="",
+                )
+                if suite == "semantic":
+                    actual = raw["joint_margin"][ix]
+                    pred = (
+                        raw["clean_margin"][ix]
+                        if baseline
+                        else series["pred_margin"][ix]
+                    )
+                    chosen = raw["clean_margin"][ix] < 0
+                    wrong = (pred > 0) != (actual > 0)
+                    row.update(
+                        preference_errors=int(wrong.sum()),
+                        initially_correct=int(chosen.sum()),
+                        switch_errors=int((wrong & chosen).sum()),
+                        margin_mae=abs(pred - actual).mean(),
+                    )
+                decisions.append(row)
         for m in a.MODELS:
             path = a.BASE / (m + "-" + suite + "-splits.npz")
             with np.load(path, allow_pickle=False) as q:
@@ -100,6 +136,7 @@ def run():
                     )
     a.write("alignment", overlap)
     a.write("subgroups", stress)
+    a.write("decisions", decisions)
 
 
 if __name__ == "__main__":
