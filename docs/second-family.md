@@ -1,0 +1,9 @@
+# A directional check before Mistral
+
+The two primary comparisons in [the initial plan](scale-plan.md) are unchanged. This note was written after seeing Qwen2.5-7B results and before the remaining Mistral files finished downloading. It records an exploratory prediction for the second architecture on the **same** prompts. The comparison and estimator were already specified in [the extension](scale-extension.md).
+
+On Qwen the fixed factorized basis had a semantic KL ratio to ordinary curvature of 0.520, close to the 0.527 of displacement concentration alone. Its natural-text ratio was 1.411. Matching lengths using local training curvature gave 1.068 on semantic prompts and 0.888 on natural text. Matching those exact lengths with the downstream metric gave 0.840 on semantic prompts and 0.835 on natural text. That last method improves both panels in this checkpoint. These numbers are geometric means over the four depths. The semantic improvement in average absolute units is small. The mean KL for ordinary curvature is around 0.000037 nats.
+
+**Prediction.** With the same implementation, the downstream length-matched method (tail_matched) will have a ratio below 1 against the ordinary local split (raw) on each of Mistral's two panels, pooling four depths separately for each panel. Report both ratios and their paired 95% descriptive intervals even if the sign reverses. Also compare to the matched fit using only local training curvature and to the ordinary fixed frame learned with the downstream metric. This is model transfer with dependence from the shared cases. It cannot substitute for a new set of prompts or an independent preregistration.
+
+The secondary natural-text and semantic questions use different patches. No general conclusion that one domain inherently favors a particular method follows from comparing their estimates.
