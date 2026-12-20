@@ -32,12 +32,23 @@ def topics(split):
     return [(b, a) if r else (a, b) for r, (a, b) in zip(reverse, pairs)]
 
 
-def build(name, split, panel, phase, *, reuse_calibration_words=False):
+def build(
+    name,
+    split,
+    panel,
+    phase,
+    *,
+    reuse_calibration_words=False,
+    diagnostic_test_words=False,
+):
     assert panel in ("repeat", "transfer")
     assert phase in ("extract", "calibrate", "evaluate")
     if reuse_calibration_words:
         assert panel == "transfer" and phase == "evaluate"
     column = "calibrate" if reuse_calibration_words else phase
+    if diagnostic_test_words:
+        assert phase == "calibrate" and panel == "transfer"
+        column = "evaluate"
     tok = Tokenizer.from_file(str(ROOT / name / "tokenizer.json"))
 
     def ids(s):
