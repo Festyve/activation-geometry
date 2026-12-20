@@ -1,0 +1,8 @@
+{
+  "model": "Mistral-7B-v0.3",
+  "examples": 16,
+  "top_agree": 16,
+  "clean_relative_max": 4.5759738895867486e-06,
+  "semantic_relative_max": 3.3138692288048333e-06,
+  "natural_relative_max": 4.289583557692822e-06
+}
