@@ -1,0 +1,3842 @@
+[
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 0,
+  "pair": 0,
+  "prompt": "Review: The experience was excellent.\nThe sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 0,
+  "pair": 0,
+  "prompt": "Review: The experience was terrible.\nThe sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 1,
+  "pair": 1,
+  "prompt": "Opinion: It was wonderful.\nThe tone of this opinion is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 1,
+  "pair": 1,
+  "prompt": "Opinion: It was horrible.\nThe tone of this opinion is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 2,
+  "pair": 2,
+  "prompt": "Review: The experience was delightful.\nThe sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 2,
+  "pair": 2,
+  "prompt": "Review: The experience was miserable.\nThe sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 3,
+  "pair": 3,
+  "prompt": "Opinion: It was fantastic.\nThe tone of this opinion is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 3,
+  "pair": 3,
+  "prompt": "Opinion: It was awful.\nThe tone of this opinion is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 4,
+  "pair": 4,
+  "prompt": "Review: The experience was brilliant.\nThe sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 4,
+  "pair": 4,
+  "prompt": "Review: The experience was atrocious.\nThe sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 5,
+  "pair": 5,
+  "prompt": "Opinion: It was great.\nThe tone of this opinion is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 5,
+  "pair": 5,
+  "prompt": "Opinion: It was bad.\nThe tone of this opinion is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 6,
+  "pair": 6,
+  "prompt": "Review: The experience was perfect.\nThe sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 0,
+  "item": 6,
+  "pair": 6,
+  "prompt": "Review: The experience was dreadful.\nThe sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 7,
+  "pair": 7,
+  "prompt": "Opinion: It was impressive.\nThe tone of this opinion is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "fit",
+  "task": "sentiment",
+  "template": 1,
+  "item": 7,
+  "pair": 7,
+  "prompt": "Opinion: It was disappointing.\nThe tone of this opinion is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 0,
+  "pair": 8,
+  "prompt": "Bird or fish? The sparrow is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 0,
+  "pair": 8,
+  "prompt": "Bird or fish? The salmon is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 1,
+  "pair": 9,
+  "prompt": "The robin belongs to the category of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 1,
+  "pair": 9,
+  "prompt": "The tuna belongs to the category of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 2,
+  "pair": 10,
+  "prompt": "Bird or fish? The eagle is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 2,
+  "pair": 10,
+  "prompt": "Bird or fish? The trout is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 3,
+  "pair": 11,
+  "prompt": "The penguin belongs to the category of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 3,
+  "pair": 11,
+  "prompt": "The cod belongs to the category of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 4,
+  "pair": 12,
+  "prompt": "Bird or fish? The owl is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 4,
+  "pair": 12,
+  "prompt": "Bird or fish? The carp is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 5,
+  "pair": 13,
+  "prompt": "The crow belongs to the category of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 5,
+  "pair": 13,
+  "prompt": "The herring belongs to the category of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 6,
+  "pair": 14,
+  "prompt": "Bird or fish? The pigeon is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 0,
+  "item": 6,
+  "pair": 14,
+  "prompt": "Bird or fish? The mackerel is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 7,
+  "pair": 15,
+  "prompt": "The swan belongs to the category of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "fit",
+  "task": "biology",
+  "template": 1,
+  "item": 7,
+  "pair": 15,
+  "prompt": "The sardine belongs to the category of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 0,
+  "pair": 16,
+  "prompt": "France is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 0,
+  "pair": 16,
+  "prompt": "Tokyo is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 1,
+  "pair": 17,
+  "prompt": "Country or city? Canada is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 1,
+  "pair": 17,
+  "prompt": "Country or city? Rome is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 2,
+  "pair": 18,
+  "prompt": "Japan is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 2,
+  "pair": 18,
+  "prompt": "London is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 3,
+  "pair": 19,
+  "prompt": "Country or city? Germany is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 3,
+  "pair": 19,
+  "prompt": "Country or city? Paris is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 4,
+  "pair": 20,
+  "prompt": "Brazil is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 4,
+  "pair": 20,
+  "prompt": "Madrid is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 5,
+  "pair": 21,
+  "prompt": "Country or city? Italy is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 5,
+  "pair": 21,
+  "prompt": "Country or city? Istanbul is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 6,
+  "pair": 22,
+  "prompt": "Spain is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 0,
+  "item": 6,
+  "pair": 22,
+  "prompt": "Berlin is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 7,
+  "pair": 23,
+  "prompt": "Country or city? Australia is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "fit",
+  "task": "geography",
+  "template": 1,
+  "item": 7,
+  "pair": 23,
+  "prompt": "Country or city? Beijing is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 0,
+  "pair": 24,
+  "prompt": "The ball is red and the cube is blue. The color of the ball is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 0,
+  "pair": 24,
+  "prompt": "The ball is blue and the cube is red. The color of the ball is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 1,
+  "pair": 25,
+  "prompt": "I painted the book red and the bag blue. The book is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 1,
+  "pair": 25,
+  "prompt": "I painted the book blue and the bag red. The book is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 2,
+  "pair": 26,
+  "prompt": "The coat is blue and the dress is red. The color of the dress is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 2,
+  "pair": 26,
+  "prompt": "The coat is red and the dress is blue. The color of the dress is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 3,
+  "pair": 27,
+  "prompt": "I painted the hat blue and the shirt red. The shirt is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 3,
+  "pair": 27,
+  "prompt": "I painted the hat red and the shirt blue. The shirt is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 4,
+  "pair": 28,
+  "prompt": "The cup is red and the bowl is blue. The color of the cup is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 4,
+  "pair": 28,
+  "prompt": "The cup is blue and the bowl is red. The color of the cup is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 5,
+  "pair": 29,
+  "prompt": "I painted the truck red and the van blue. The truck is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 5,
+  "pair": 29,
+  "prompt": "I painted the truck blue and the van red. The truck is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 6,
+  "pair": 30,
+  "prompt": "The bike is blue and the car is red. The color of the car is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 0,
+  "item": 6,
+  "pair": 30,
+  "prompt": "The bike is red and the car is blue. The color of the car is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 7,
+  "pair": 31,
+  "prompt": "I painted the pencil blue and the pen red. The pen is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "fit",
+  "task": "binding",
+  "template": 1,
+  "item": 7,
+  "pair": 31,
+  "prompt": "I painted the pencil red and the pen blue. The pen is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 0,
+  "pair": 32,
+  "prompt": "Anna is to the left of James. Anna is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 0,
+  "pair": 32,
+  "prompt": "James is to the left of Anna. Anna is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 1,
+  "pair": 33,
+  "prompt": "From left to right: Peter, Lisa. Peter is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 1,
+  "pair": 33,
+  "prompt": "From left to right: Lisa, Peter. Peter is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 2,
+  "pair": 34,
+  "prompt": "Ben is to the left of Ada. Ben is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 2,
+  "pair": 34,
+  "prompt": "Ada is to the left of Ben. Ben is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 3,
+  "pair": 35,
+  "prompt": "From left to right: Sarah, Leo. Sarah is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 3,
+  "pair": 35,
+  "prompt": "From left to right: Leo, Sarah. Sarah is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 4,
+  "pair": 36,
+  "prompt": "John is to the left of Emma. John is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 4,
+  "pair": 36,
+  "prompt": "Emma is to the left of John. John is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 5,
+  "pair": 37,
+  "prompt": "From left to right: Paul, Lucy. Paul is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 5,
+  "pair": 37,
+  "prompt": "From left to right: Lucy, Paul. Paul is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 6,
+  "pair": 38,
+  "prompt": "Mark is to the left of Susan. Mark is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 0,
+  "item": 6,
+  "pair": 38,
+  "prompt": "Susan is to the left of Mark. Mark is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 7,
+  "pair": 39,
+  "prompt": "From left to right: Kate, Eric. Kate is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "fit",
+  "task": "spatial",
+  "template": 1,
+  "item": 7,
+  "pair": 39,
+  "prompt": "From left to right: Eric, Kate. Kate is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 0,
+  "pair": 40,
+  "prompt": "The square is bigger than the circle. The square is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 0,
+  "pair": 40,
+  "prompt": "The circle is bigger than the square. The square is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 1,
+  "pair": 41,
+  "prompt": "The rectangle is smaller than the triangle. The triangle is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 1,
+  "pair": 41,
+  "prompt": "The triangle is smaller than the rectangle. The triangle is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 2,
+  "pair": 42,
+  "prompt": "The box is bigger than the basket. The box is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 2,
+  "pair": 42,
+  "prompt": "The basket is bigger than the box. The box is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 3,
+  "pair": 43,
+  "prompt": "The sphere is smaller than the diamond. The diamond is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 3,
+  "pair": 43,
+  "prompt": "The diamond is smaller than the sphere. The diamond is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 4,
+  "pair": 44,
+  "prompt": "The tree is bigger than the bush. The tree is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 4,
+  "pair": 44,
+  "prompt": "The bush is bigger than the tree. The tree is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 5,
+  "pair": 45,
+  "prompt": "The log is smaller than the rock. The rock is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 5,
+  "pair": 45,
+  "prompt": "The rock is smaller than the log. The rock is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 6,
+  "pair": 46,
+  "prompt": "The bottle is bigger than the glass. The bottle is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 0,
+  "item": 6,
+  "pair": 46,
+  "prompt": "The glass is bigger than the bottle. The bottle is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 7,
+  "pair": 47,
+  "prompt": "The bell is smaller than the drum. The drum is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "fit",
+  "task": "comparison",
+  "template": 1,
+  "item": 7,
+  "pair": 47,
+  "prompt": "The drum is smaller than the bell. The drum is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 8,
+  "pair": 48,
+  "prompt": "A customer wrote, \"The service was outstanding.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 8,
+  "pair": 48,
+  "prompt": "A customer wrote, \"The service was abysmal.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 9,
+  "pair": 49,
+  "prompt": "Movie review: This film was superb.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 9,
+  "pair": 49,
+  "prompt": "Movie review: This film was appalling.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 10,
+  "pair": 50,
+  "prompt": "Feedback: I found the event enjoyable.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 10,
+  "pair": 50,
+  "prompt": "Feedback: I found the event unpleasant.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 11,
+  "pair": 51,
+  "prompt": "Comment: The entire experience was marvelous.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 11,
+  "pair": 51,
+  "prompt": "Comment: The entire experience was lousy.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 12,
+  "pair": 52,
+  "prompt": "A customer wrote, \"The service was lovely.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 12,
+  "pair": 52,
+  "prompt": "A customer wrote, \"The service was repulsive.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 13,
+  "pair": 53,
+  "prompt": "Movie review: This film was amazing.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 13,
+  "pair": 53,
+  "prompt": "Movie review: This film was pathetic.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 14,
+  "pair": 54,
+  "prompt": "Feedback: I found the event exceptional.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 14,
+  "pair": 54,
+  "prompt": "Feedback: I found the event horrendous.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 15,
+  "pair": 55,
+  "prompt": "Comment: The entire experience was satisfying.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 15,
+  "pair": 55,
+  "prompt": "Comment: The entire experience was frustrating.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 16,
+  "pair": 56,
+  "prompt": "A customer wrote, \"The service was pleasant.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 16,
+  "pair": 56,
+  "prompt": "A customer wrote, \"The service was ghastly.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 17,
+  "pair": 57,
+  "prompt": "Movie review: This film was charming.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 17,
+  "pair": 57,
+  "prompt": "Movie review: This film was irritating.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 18,
+  "pair": 58,
+  "prompt": "Feedback: I found the event splendid.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 18,
+  "pair": 58,
+  "prompt": "Feedback: I found the event dismal.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 19,
+  "pair": 59,
+  "prompt": "Comment: The entire experience was memorable.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 19,
+  "pair": 59,
+  "prompt": "Comment: The entire experience was forgettable.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 20,
+  "pair": 60,
+  "prompt": "A customer wrote, \"The service was remarkable.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 20,
+  "pair": 60,
+  "prompt": "A customer wrote, \"The service was mediocre.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 21,
+  "pair": 61,
+  "prompt": "Movie review: This film was refreshing.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 21,
+  "pair": 61,
+  "prompt": "Movie review: This film was boring.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 22,
+  "pair": 62,
+  "prompt": "Feedback: I found the event beautiful.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 22,
+  "pair": 62,
+  "prompt": "Feedback: I found the event ugly.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 23,
+  "pair": 63,
+  "prompt": "Comment: The entire experience was extraordinary.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 23,
+  "pair": 63,
+  "prompt": "Comment: The entire experience was disastrous.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 24,
+  "pair": 64,
+  "prompt": "A customer wrote, \"The service was magnificent.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 24,
+  "pair": 64,
+  "prompt": "A customer wrote, \"The service was tragic.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 25,
+  "pair": 65,
+  "prompt": "Movie review: This film was fabulous.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 25,
+  "pair": 65,
+  "prompt": "Movie review: This film was painful.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 26,
+  "pair": 66,
+  "prompt": "Feedback: I found the event incredible.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 26,
+  "pair": 66,
+  "prompt": "Feedback: I found the event tedious.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 27,
+  "pair": 67,
+  "prompt": "Comment: The entire experience was exquisite.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 27,
+  "pair": 67,
+  "prompt": "Comment: The entire experience was disgusting.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 28,
+  "pair": 68,
+  "prompt": "A customer wrote, \"The service was terrific.\"\nThe sentiment of the review is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 2,
+  "item": 28,
+  "pair": 68,
+  "prompt": "A customer wrote, \"The service was unbearable.\"\nThe sentiment of the review is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 29,
+  "pair": 69,
+  "prompt": "Movie review: This film was fascinating.\nOverall, the sentiment is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 3,
+  "item": 29,
+  "pair": 69,
+  "prompt": "Movie review: This film was annoying.\nOverall, the sentiment is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 30,
+  "pair": 70,
+  "prompt": "Feedback: I found the event rewarding.\nThis feedback is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 4,
+  "item": 30,
+  "pair": 70,
+  "prompt": "Feedback: I found the event depressing.\nThis feedback is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 31,
+  "pair": 71,
+  "prompt": "Comment: The entire experience was good.\nThe opinion expressed here is",
+  "source": "positive",
+  "donor": "negative"
+ },
+ {
+  "split": "test",
+  "task": "sentiment",
+  "template": 5,
+  "item": 31,
+  "pair": 71,
+  "prompt": "Comment: The entire experience was poor.\nThe opinion expressed here is",
+  "source": "negative",
+  "donor": "positive"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 8,
+  "pair": 72,
+  "prompt": "Classify the duck as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 8,
+  "pair": 72,
+  "prompt": "Classify the haddock as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 9,
+  "pair": 73,
+  "prompt": "In biology, the hawk is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 9,
+  "pair": 73,
+  "prompt": "In biology, the halibut is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 10,
+  "pair": 74,
+  "prompt": "Choose fish or bird. The falcon is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 10,
+  "pair": 74,
+  "prompt": "Choose fish or bird. The catfish is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 11,
+  "pair": 75,
+  "prompt": "The animal known as the parrot is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 11,
+  "pair": 75,
+  "prompt": "The animal known as the anchovy is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 12,
+  "pair": 76,
+  "prompt": "Classify the seagull as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 12,
+  "pair": 76,
+  "prompt": "Classify the goldfish as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 13,
+  "pair": 77,
+  "prompt": "In biology, the raven is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 13,
+  "pair": 77,
+  "prompt": "In biology, the swordfish is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 14,
+  "pair": 78,
+  "prompt": "Choose fish or bird. The flamingo is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 14,
+  "pair": 78,
+  "prompt": "Choose fish or bird. The shark is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 15,
+  "pair": 79,
+  "prompt": "The animal known as the goose is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 15,
+  "pair": 79,
+  "prompt": "The animal known as the barracuda is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 16,
+  "pair": 80,
+  "prompt": "Classify the ostrich as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 16,
+  "pair": 80,
+  "prompt": "Classify the pike as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 17,
+  "pair": 81,
+  "prompt": "In biology, the vulture is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 17,
+  "pair": 81,
+  "prompt": "In biology, the sturgeon is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 18,
+  "pair": 82,
+  "prompt": "Choose fish or bird. The pelican is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 18,
+  "pair": 82,
+  "prompt": "Choose fish or bird. The eel is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 19,
+  "pair": 83,
+  "prompt": "The animal known as the peacock is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 19,
+  "pair": 83,
+  "prompt": "The animal known as the flounder is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 20,
+  "pair": 84,
+  "prompt": "Classify the woodpecker as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 20,
+  "pair": 84,
+  "prompt": "Classify the grouper as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 21,
+  "pair": 85,
+  "prompt": "In biology, the hummingbird is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 21,
+  "pair": 85,
+  "prompt": "In biology, the guppy is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 22,
+  "pair": 86,
+  "prompt": "Choose fish or bird. The canary is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 22,
+  "pair": 86,
+  "prompt": "Choose fish or bird. The marlin is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 23,
+  "pair": 87,
+  "prompt": "The animal known as the stork is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 23,
+  "pair": 87,
+  "prompt": "The animal known as the tilapia is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 24,
+  "pair": 88,
+  "prompt": "Classify the albatross as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 24,
+  "pair": 88,
+  "prompt": "Classify the sawfish as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 25,
+  "pair": 89,
+  "prompt": "In biology, the parakeet is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 25,
+  "pair": 89,
+  "prompt": "In biology, the bass is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 26,
+  "pair": 90,
+  "prompt": "Choose fish or bird. The toucan is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 26,
+  "pair": 90,
+  "prompt": "Choose fish or bird. The snapper is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 27,
+  "pair": 91,
+  "prompt": "The animal known as the emu is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 27,
+  "pair": 91,
+  "prompt": "The animal known as the perch is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 28,
+  "pair": 92,
+  "prompt": "Classify the puffin as a bird or a fish. The answer is",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 2,
+  "item": 28,
+  "pair": 92,
+  "prompt": "Classify the pufferfish as a bird or a fish. The answer is",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 29,
+  "pair": 93,
+  "prompt": "In biology, the kingfisher is a kind of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 3,
+  "item": 29,
+  "pair": 93,
+  "prompt": "In biology, the clownfish is a kind of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 30,
+  "pair": 94,
+  "prompt": "Choose fish or bird. The blackbird is a",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 4,
+  "item": 30,
+  "pair": 94,
+  "prompt": "Choose fish or bird. The sailfish is a",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 31,
+  "pair": 95,
+  "prompt": "The animal known as the finch is a type of",
+  "source": "bird",
+  "donor": "fish"
+ },
+ {
+  "split": "test",
+  "task": "biology",
+  "template": 5,
+  "item": 31,
+  "pair": 95,
+  "prompt": "The animal known as the lionfish is a type of",
+  "source": "fish",
+  "donor": "bird"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 8,
+  "pair": 96,
+  "prompt": "In geography, Portugal is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 8,
+  "pair": 96,
+  "prompt": "In geography, Boston is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 9,
+  "pair": 97,
+  "prompt": "Choose city or country. Norway is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 9,
+  "pair": 97,
+  "prompt": "Choose city or country. Moscow is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 10,
+  "pair": 98,
+  "prompt": "Question: Is China a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 10,
+  "pair": 98,
+  "prompt": "Question: Is Amsterdam a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 11,
+  "pair": 99,
+  "prompt": "The place called Argentina is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 11,
+  "pair": 99,
+  "prompt": "The place called Vienna is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 12,
+  "pair": 100,
+  "prompt": "In geography, India is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 12,
+  "pair": 100,
+  "prompt": "In geography, Barcelona is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 13,
+  "pair": 101,
+  "prompt": "Choose city or country. Egypt is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 13,
+  "pair": 101,
+  "prompt": "Choose city or country. Helsinki is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 14,
+  "pair": 102,
+  "prompt": "Question: Is Sweden a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 14,
+  "pair": 102,
+  "prompt": "Question: Is Mumbai a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 15,
+  "pair": 103,
+  "prompt": "The place called Greece is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 15,
+  "pair": 103,
+  "prompt": "The place called Sydney is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 16,
+  "pair": 104,
+  "prompt": "In geography, Mexico is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 16,
+  "pair": 104,
+  "prompt": "In geography, Seoul is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 17,
+  "pair": 105,
+  "prompt": "Choose city or country. Poland is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 17,
+  "pair": 105,
+  "prompt": "Choose city or country. Brussels is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 18,
+  "pair": 106,
+  "prompt": "Question: Is Kenya a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 18,
+  "pair": 106,
+  "prompt": "Question: Is Lisbon a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 19,
+  "pair": 107,
+  "prompt": "The place called Peru is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 19,
+  "pair": 107,
+  "prompt": "The place called Toronto is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 20,
+  "pair": 108,
+  "prompt": "In geography, Finland is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 20,
+  "pair": 108,
+  "prompt": "In geography, Chicago is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 21,
+  "pair": 109,
+  "prompt": "Choose city or country. Nigeria is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 21,
+  "pair": 109,
+  "prompt": "Choose city or country. Stockholm is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 22,
+  "pair": 110,
+  "prompt": "Question: Is Chile a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 22,
+  "pair": 110,
+  "prompt": "Question: Is Prague a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 23,
+  "pair": 111,
+  "prompt": "The place called Ireland is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 23,
+  "pair": 111,
+  "prompt": "The place called Cairo is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 24,
+  "pair": 112,
+  "prompt": "In geography, Morocco is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 24,
+  "pair": 112,
+  "prompt": "In geography, Milan is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 25,
+  "pair": 113,
+  "prompt": "Choose city or country. Denmark is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 25,
+  "pair": 113,
+  "prompt": "Choose city or country. Shanghai is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 26,
+  "pair": 114,
+  "prompt": "Question: Is Austria a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 26,
+  "pair": 114,
+  "prompt": "Question: Is Dublin a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 27,
+  "pair": 115,
+  "prompt": "The place called Belgium is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 27,
+  "pair": 115,
+  "prompt": "The place called Warsaw is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 28,
+  "pair": 116,
+  "prompt": "In geography, Thailand is classified as a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 2,
+  "item": 28,
+  "pair": 116,
+  "prompt": "In geography, Athens is classified as a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 29,
+  "pair": 117,
+  "prompt": "Choose city or country. Indonesia is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 3,
+  "item": 29,
+  "pair": 117,
+  "prompt": "Choose city or country. Munich is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 30,
+  "pair": 118,
+  "prompt": "Question: Is Vietnam a country or a city?\nAnswer: It is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 4,
+  "item": 30,
+  "pair": 118,
+  "prompt": "Question: Is Nairobi a country or a city?\nAnswer: It is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 31,
+  "pair": 119,
+  "prompt": "The place called Colombia is a",
+  "source": "country",
+  "donor": "city"
+ },
+ {
+  "split": "test",
+  "task": "geography",
+  "template": 5,
+  "item": 31,
+  "pair": 119,
+  "prompt": "The place called Melbourne is a",
+  "source": "city",
+  "donor": "country"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 8,
+  "pair": 120,
+  "prompt": "The mug is red. The jar is blue. What color is the mug? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 8,
+  "pair": 120,
+  "prompt": "The mug is blue. The jar is red. What color is the mug? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 9,
+  "pair": 121,
+  "prompt": "A red boat sits beside a blue plane. The boat is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 9,
+  "pair": 121,
+  "prompt": "A blue boat sits beside a red plane. The boat is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 10,
+  "pair": 122,
+  "prompt": "Two items: a red carpet, a blue curtain. The color of the carpet is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 10,
+  "pair": 122,
+  "prompt": "Two items: a blue carpet, a red curtain. The color of the carpet is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 11,
+  "pair": 123,
+  "prompt": "The scarf was painted red and the jacket was painted blue. The scarf was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 11,
+  "pair": 123,
+  "prompt": "The scarf was painted blue and the jacket was painted red. The scarf was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 12,
+  "pair": 124,
+  "prompt": "The window is blue. The door is red. What color is the door? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 12,
+  "pair": 124,
+  "prompt": "The window is red. The door is blue. What color is the door? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 13,
+  "pair": 125,
+  "prompt": "A blue sofa sits beside a red bed. The bed is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 13,
+  "pair": 125,
+  "prompt": "A red sofa sits beside a blue bed. The bed is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 14,
+  "pair": 126,
+  "prompt": "Two items: a blue chair, a red table. The color of the table is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 14,
+  "pair": 126,
+  "prompt": "Two items: a red chair, a blue table. The color of the table is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 15,
+  "pair": 127,
+  "prompt": "The spoon was painted blue and the fork was painted red. The fork was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 15,
+  "pair": 127,
+  "prompt": "The spoon was painted red and the fork was painted blue. The fork was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 16,
+  "pair": 128,
+  "prompt": "The pot is red. The pan is blue. What color is the pot? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 16,
+  "pair": 128,
+  "prompt": "The pot is blue. The pan is red. What color is the pot? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 17,
+  "pair": 129,
+  "prompt": "A red cap sits beside a blue shoe. The cap is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 17,
+  "pair": 129,
+  "prompt": "A blue cap sits beside a red shoe. The cap is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 18,
+  "pair": 130,
+  "prompt": "Two items: a red plate, a blue tray. The color of the plate is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 18,
+  "pair": 130,
+  "prompt": "Two items: a blue plate, a red tray. The color of the plate is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 19,
+  "pair": 131,
+  "prompt": "The phone was painted red and the laptop was painted blue. The phone was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 19,
+  "pair": 131,
+  "prompt": "The phone was painted blue and the laptop was painted red. The phone was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 20,
+  "pair": 132,
+  "prompt": "The kite is blue. The balloon is red. What color is the balloon? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 20,
+  "pair": 132,
+  "prompt": "The kite is red. The balloon is blue. What color is the balloon? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 21,
+  "pair": 133,
+  "prompt": "A blue shed sits beside a red house. The house is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 21,
+  "pair": 133,
+  "prompt": "A red shed sits beside a blue house. The house is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 22,
+  "pair": 134,
+  "prompt": "Two items: a blue plum, a red apple. The color of the apple is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 22,
+  "pair": 134,
+  "prompt": "Two items: a red plum, a blue apple. The color of the apple is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 23,
+  "pair": 135,
+  "prompt": "The train was painted blue and the rocket was painted red. The rocket was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 23,
+  "pair": 135,
+  "prompt": "The train was painted red and the rocket was painted blue. The rocket was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 24,
+  "pair": 136,
+  "prompt": "The pillow is red. The blanket is blue. What color is the pillow? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 24,
+  "pair": 136,
+  "prompt": "The pillow is blue. The blanket is red. What color is the pillow? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 25,
+  "pair": 137,
+  "prompt": "A red envelope sits beside a blue stamp. The envelope is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 25,
+  "pair": 137,
+  "prompt": "A blue envelope sits beside a red stamp. The envelope is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 26,
+  "pair": 138,
+  "prompt": "Two items: a red vase, a blue lamp. The color of the vase is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 26,
+  "pair": 138,
+  "prompt": "Two items: a blue vase, a red lamp. The color of the vase is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 27,
+  "pair": 139,
+  "prompt": "The ruler was painted red and the eraser was painted blue. The ruler was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 27,
+  "pair": 139,
+  "prompt": "The ruler was painted blue and the eraser was painted red. The ruler was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 28,
+  "pair": 140,
+  "prompt": "The lock is blue. The key is red. What color is the key? It is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 2,
+  "item": 28,
+  "pair": 140,
+  "prompt": "The lock is red. The key is blue. What color is the key? It is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 29,
+  "pair": 141,
+  "prompt": "A blue belt sits beside a red helmet. The helmet is colored",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 3,
+  "item": 29,
+  "pair": 141,
+  "prompt": "A red belt sits beside a blue helmet. The helmet is colored",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 30,
+  "pair": 142,
+  "prompt": "Two items: a blue fence, a red bench. The color of the bench is",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 4,
+  "item": 30,
+  "pair": 142,
+  "prompt": "Two items: a red fence, a blue bench. The color of the bench is",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 31,
+  "pair": 143,
+  "prompt": "The banner was painted blue and the flag was painted red. The flag was painted",
+  "source": "red",
+  "donor": "blue"
+ },
+ {
+  "split": "test",
+  "task": "binding",
+  "template": 5,
+  "item": 31,
+  "pair": 143,
+  "prompt": "The banner was painted red and the flag was painted blue. The flag was painted",
+  "source": "blue",
+  "donor": "red"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 8,
+  "pair": 144,
+  "prompt": "There are two people. Alice is on the left and Bob is on the right. Alice is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 8,
+  "pair": 144,
+  "prompt": "There are two people. Bob is on the left and Alice is on the right. Alice is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 9,
+  "pair": 145,
+  "prompt": "Left: Carol. Right: Dan. Which side is Carol on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 9,
+  "pair": 145,
+  "prompt": "Left: Dan. Right: Carol. Which side is Carol on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 10,
+  "pair": 146,
+  "prompt": "Reading from left to right, we see David and then Eve. David stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 10,
+  "pair": 146,
+  "prompt": "Reading from left to right, we see Eve and then David. David stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 11,
+  "pair": 147,
+  "prompt": "Henry stands to the right of Grace. Of the two, Grace is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 11,
+  "pair": 147,
+  "prompt": "Grace stands to the right of Henry. Of the two, Grace is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 12,
+  "pair": 148,
+  "prompt": "There are two people. Jack is on the left and Jill is on the right. Jack is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 12,
+  "pair": 148,
+  "prompt": "There are two people. Jill is on the left and Jack is on the right. Jack is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 13,
+  "pair": 149,
+  "prompt": "Left: Tom. Right: Mary. Which side is Tom on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 13,
+  "pair": 149,
+  "prompt": "Left: Mary. Right: Tom. Which side is Tom on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 14,
+  "pair": 150,
+  "prompt": "Reading from left to right, we see Nina and then Oscar. Nina stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 14,
+  "pair": 150,
+  "prompt": "Reading from left to right, we see Oscar and then Nina. Nina stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 15,
+  "pair": 151,
+  "prompt": "Tina stands to the right of Sam. Of the two, Sam is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 15,
+  "pair": 151,
+  "prompt": "Sam stands to the right of Tina. Of the two, Sam is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 16,
+  "pair": 152,
+  "prompt": "There are two people. Rose is on the left and Victor is on the right. Rose is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 16,
+  "pair": 152,
+  "prompt": "There are two people. Victor is on the left and Rose is on the right. Rose is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 17,
+  "pair": 153,
+  "prompt": "Left: Helen. Right: George. Which side is Helen on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 17,
+  "pair": 153,
+  "prompt": "Left: George. Right: Helen. Which side is Helen on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 18,
+  "pair": 154,
+  "prompt": "Reading from left to right, we see Frank and then Laura. Frank stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 18,
+  "pair": 154,
+  "prompt": "Reading from left to right, we see Laura and then Frank. Frank stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 19,
+  "pair": 155,
+  "prompt": "Diana stands to the right of Harry. Of the two, Harry is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 19,
+  "pair": 155,
+  "prompt": "Harry stands to the right of Diana. Of the two, Harry is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 20,
+  "pair": 156,
+  "prompt": "There are two people. Max is on the left and Ella is on the right. Max is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 20,
+  "pair": 156,
+  "prompt": "There are two people. Ella is on the left and Max is on the right. Max is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 21,
+  "pair": 157,
+  "prompt": "Left: Alex. Right: Rachel. Which side is Alex on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 21,
+  "pair": 157,
+  "prompt": "Left: Rachel. Right: Alex. Which side is Alex on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 22,
+  "pair": 158,
+  "prompt": "Reading from left to right, we see Julia and then Mike. Julia stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 22,
+  "pair": 158,
+  "prompt": "Reading from left to right, we see Mike and then Julia. Julia stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 23,
+  "pair": 159,
+  "prompt": "Robin stands to the right of Clara. Of the two, Clara is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 23,
+  "pair": 159,
+  "prompt": "Clara stands to the right of Robin. Of the two, Clara is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 24,
+  "pair": 160,
+  "prompt": "There are two people. Oliver is on the left and Lily is on the right. Oliver is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 24,
+  "pair": 160,
+  "prompt": "There are two people. Lily is on the left and Oliver is on the right. Oliver is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 25,
+  "pair": 161,
+  "prompt": "Left: Fred. Right: Sophie. Which side is Fred on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 25,
+  "pair": 161,
+  "prompt": "Left: Sophie. Right: Fred. Which side is Fred on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 26,
+  "pair": 162,
+  "prompt": "Reading from left to right, we see Zoe and then Adam. Zoe stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 26,
+  "pair": 162,
+  "prompt": "Reading from left to right, we see Adam and then Zoe. Zoe stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 27,
+  "pair": 163,
+  "prompt": "Janet stands to the right of Bill. Of the two, Bill is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 27,
+  "pair": 163,
+  "prompt": "Bill stands to the right of Janet. Of the two, Bill is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 28,
+  "pair": 164,
+  "prompt": "There are two people. Colin is on the left and Emily is on the right. Colin is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 2,
+  "item": 28,
+  "pair": 164,
+  "prompt": "There are two people. Emily is on the left and Colin is on the right. Colin is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 29,
+  "pair": 165,
+  "prompt": "Left: Kevin. Right: Amy. Which side is Kevin on? The",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 3,
+  "item": 29,
+  "pair": 165,
+  "prompt": "Left: Amy. Right: Kevin. Which side is Kevin on? The",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 30,
+  "pair": 166,
+  "prompt": "Reading from left to right, we see Isabel and then Neil. Isabel stands on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 4,
+  "item": 30,
+  "pair": 166,
+  "prompt": "Reading from left to right, we see Neil and then Isabel. Isabel stands on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 31,
+  "pair": 167,
+  "prompt": "Jane stands to the right of Simon. Of the two, Simon is on the",
+  "source": "left",
+  "donor": "right"
+ },
+ {
+  "split": "test",
+  "task": "spatial",
+  "template": 5,
+  "item": 31,
+  "pair": 167,
+  "prompt": "Simon stands to the right of Jane. Of the two, Simon is on the",
+  "source": "right",
+  "donor": "left"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 8,
+  "pair": 168,
+  "prompt": "The coin is huge and the button is tiny. Of the two, the coin is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 8,
+  "pair": 168,
+  "prompt": "The button is huge and the coin is tiny. Of the two, the coin is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 9,
+  "pair": 169,
+  "prompt": "By size, from largest to smallest: wheel, tire. The wheel is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 9,
+  "pair": 169,
+  "prompt": "By size, from largest to smallest: tire, wheel. The wheel is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 10,
+  "pair": 170,
+  "prompt": "The melon is half the size of the pumpkin. In comparison, the pumpkin is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 10,
+  "pair": 170,
+  "prompt": "The pumpkin is half the size of the melon. In comparison, the pumpkin is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 11,
+  "pair": 171,
+  "prompt": "The suitcase is twice as large as the trunk. Of the pair, the suitcase is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 11,
+  "pair": 171,
+  "prompt": "The trunk is twice as large as the suitcase. Of the pair, the suitcase is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 12,
+  "pair": 172,
+  "prompt": "The picture is huge and the poster is tiny. Of the two, the picture is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 12,
+  "pair": 172,
+  "prompt": "The poster is huge and the picture is tiny. Of the two, the picture is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 13,
+  "pair": 173,
+  "prompt": "By size, from largest to smallest: cake, pie. The cake is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 13,
+  "pair": 173,
+  "prompt": "By size, from largest to smallest: pie, cake. The cake is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 14,
+  "pair": 174,
+  "prompt": "The mouse is half the size of the keyboard. In comparison, the keyboard is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 14,
+  "pair": 174,
+  "prompt": "The keyboard is half the size of the mouse. In comparison, the keyboard is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 15,
+  "pair": 175,
+  "prompt": "The tower is twice as large as the bridge. Of the pair, the tower is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 15,
+  "pair": 175,
+  "prompt": "The bridge is twice as large as the tower. Of the pair, the tower is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 16,
+  "pair": 176,
+  "prompt": "The island is huge and the lake is tiny. Of the two, the island is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 16,
+  "pair": 176,
+  "prompt": "The lake is huge and the island is tiny. Of the two, the island is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 17,
+  "pair": 177,
+  "prompt": "By size, from largest to smallest: field, park. The field is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 17,
+  "pair": 177,
+  "prompt": "By size, from largest to smallest: park, field. The field is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 18,
+  "pair": 178,
+  "prompt": "The studio is half the size of the garage. In comparison, the garage is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 18,
+  "pair": 178,
+  "prompt": "The garage is half the size of the studio. In comparison, the garage is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 19,
+  "pair": 179,
+  "prompt": "The rug is twice as large as the mat. Of the pair, the rug is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 19,
+  "pair": 179,
+  "prompt": "The mat is twice as large as the rug. Of the pair, the rug is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 20,
+  "pair": 180,
+  "prompt": "The pillow is huge and the cushion is tiny. Of the two, the pillow is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 20,
+  "pair": 180,
+  "prompt": "The cushion is huge and the pillow is tiny. Of the two, the pillow is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 21,
+  "pair": 181,
+  "prompt": "By size, from largest to smallest: disk, ring. The disk is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 21,
+  "pair": 181,
+  "prompt": "By size, from largest to smallest: ring, disk. The disk is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 22,
+  "pair": 182,
+  "prompt": "The frame is half the size of the mirror. In comparison, the mirror is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 22,
+  "pair": 182,
+  "prompt": "The mirror is half the size of the frame. In comparison, the mirror is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 23,
+  "pair": 183,
+  "prompt": "The sofa is twice as large as the desk. Of the pair, the sofa is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 23,
+  "pair": 183,
+  "prompt": "The desk is twice as large as the sofa. Of the pair, the sofa is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 24,
+  "pair": 184,
+  "prompt": "The model is huge and the statue is tiny. Of the two, the model is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 24,
+  "pair": 184,
+  "prompt": "The statue is huge and the model is tiny. Of the two, the model is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 25,
+  "pair": 185,
+  "prompt": "By size, from largest to smallest: ship, yacht. The ship is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 25,
+  "pair": 185,
+  "prompt": "By size, from largest to smallest: yacht, ship. The ship is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 26,
+  "pair": 186,
+  "prompt": "The cabinet is half the size of the bookcase. In comparison, the bookcase is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 26,
+  "pair": 186,
+  "prompt": "The bookcase is half the size of the cabinet. In comparison, the bookcase is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 27,
+  "pair": 187,
+  "prompt": "The building is twice as large as the hall. Of the pair, the building is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 27,
+  "pair": 187,
+  "prompt": "The hall is twice as large as the building. Of the pair, the building is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 28,
+  "pair": 188,
+  "prompt": "The pool is huge and the garden is tiny. Of the two, the pool is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 2,
+  "item": 28,
+  "pair": 188,
+  "prompt": "The garden is huge and the pool is tiny. Of the two, the pool is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 29,
+  "pair": 189,
+  "prompt": "By size, from largest to smallest: pebble, shell. The pebble is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 3,
+  "item": 29,
+  "pair": 189,
+  "prompt": "By size, from largest to smallest: shell, pebble. The pebble is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 30,
+  "pair": 190,
+  "prompt": "The bead is half the size of the marble. In comparison, the marble is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 4,
+  "item": 30,
+  "pair": 190,
+  "prompt": "The marble is half the size of the bead. In comparison, the marble is",
+  "source": "smaller",
+  "donor": "larger"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 31,
+  "pair": 191,
+  "prompt": "The star is twice as large as the planet. Of the pair, the star is",
+  "source": "larger",
+  "donor": "smaller"
+ },
+ {
+  "split": "test",
+  "task": "comparison",
+  "template": 5,
+  "item": 31,
+  "pair": 191,
+  "prompt": "The planet is twice as large as the star. Of the pair, the star is",
+  "source": "smaller",
+  "donor": "larger"
+ }
+]
