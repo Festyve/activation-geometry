@@ -1,0 +1,8 @@
+# Additional diagnostics after the Qwen results
+
+The Qwen transfer screen missed the bar. The gradient and blend controls changed the win rate far more than the proposed repair. These observations motivated two additional diagnostics. At the time of writing, SmolLM test evaluation is in progress and its results have not been inspected. The original test stays unchanged.
+
+1. **What failed during composition?** Evaluate each independently redesigned vector at the same length as the corresponding original singleton. For each redesign report its success alone and count losses when combined, using the original norm budget for each pair. Among prompts where both the old and redesigned singleton succeed, compare how often each composition loses a win. Decompose the change in overall preference rate into the change when alone plus the change in the average effect of adding a partner. The intersection conditions on observed successes and can differ across alternatives. It is a diagnostic.
+2. **Why did forecasts weaken?** The repeated and changed panels differ in vector construction, vocabulary and strength. Repeat the primary transfer experiment with exactly the same contrastive edits, strengths, scores and evaluation templates. Replace only the candidate words with their corresponding calibration words. This reuses calibration labels on fresh contexts and is deliberately easier. A rise in capture would suggest sensitivity to the answer vocabulary or which examples it selects, rather than a comparison between two unrelated steering configurations. It does not isolate the cause of a change.
+
+Both are secondary. Preserve every concept and pair. Do not tune a policy on test outcomes.
