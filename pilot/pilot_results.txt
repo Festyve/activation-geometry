@@ -1,0 +1,60 @@
+months within-list top-1, train and test: 2 / 19 0 / 15
+step 1.94028 top-two variance share 0.732
+frozen best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.000443982 0.00146469 0.000373044 0.000816339 0.0342333 0.000766491 0.00304423 0.0118404
+random median    0.000455504 0.000817161 0.000402391 0.000595004 0.0382793 0.000559398 0.00223038 0.00880866
+random p95       0.000724407 0.00122328 0.000640631 0.000927063 0.0525839 0.000872085 0.00348302 0.0138466
+random mixed >= PCA (half, base, double): [12 12 14] / 100
+full best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.000353781 0.00152951 0.000318812 0.000861554 0.0380118 0.000807934 0.00319684 0.01225
+random median    0.000447893 0.000821205 0.000421413 0.00058445 0.0387358 0.000549092 0.00218471 0.00857023
+random p95       0.000723938 0.00122522 0.000646145 0.000945597 0.0516393 0.000888399 0.00353479 0.0138424
+random mixed >= PCA (half, base, double): [ 9  9 12] / 100
+numbers within-list top-1, train and test: 2 / 19 0 / 15
+step 1.44588 top-two variance share 0.562
+frozen best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.000378899 0.00097654 0.000314716 0.000382696 0.0349482 0.000199998 0.000799828 0.00319657
+random median    0.000461445 0.000859033 0.000396867 0.000485837 0.0321697 0.000253732 0.00101271 0.00402123
+random p95       0.00070099 0.00114198 0.000629303 0.000720605 0.0426831 0.000376227 0.00150025 0.00592723
+random mixed >= PCA (half, base, double): [74 74 74] / 100
+full best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00041938 0.000902603 0.000282945 0.000440798 0.0309166 0.000230235 0.000919227 0.00364973
+random median    0.000503991 0.000893388 0.000419518 0.000561718 0.0375768 0.000293178 0.00116794 0.00459644
+random p95       0.000792756 0.00136758 0.000710144 0.000842503 0.0548439 0.000439767 0.0017524 0.00690487
+random mixed >= PCA (half, base, double): [64 64 63] / 100
+collocations within-list top-1, train and test: 23 / 24 24 / 24
+step 1.56454 top-two variance share 0.34
+frozen best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00106071 0.00362118 0.000979354 0.00106143 0.142538 0.000648654 0.00258432 0.0101867
+random median    0.0017765 0.00278836 0.00160204 0.00184458 0.127642 0.00112828 0.00450709 0.0179197
+random p95       0.00258418 0.00381972 0.00238674 0.00258978 0.165317 0.00158343 0.00631728 0.025086
+random mixed >= PCA (half, base, double): [ 99 100 100] / 100
+full best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00312016 0.00401032 0.00165866 0.00322991 0.131553 0.00197332 0.00785544 0.030847
+random median    0.00205681 0.00315963 0.00181174 0.00208963 0.134845 0.00127685 0.00508876 0.020039
+random p95       0.00295526 0.00480269 0.00249814 0.0029905 0.187405 0.00182748 0.00727965 0.0286487
+random mixed >= PCA (half, base, double): [3 3 3] / 100
+collocations, even-to-odd pair indices within-list top-1, train and test: 23 / 24 24 / 24
+step 1.97319 top-two variance share 0.552
+frozen best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00134839 0.00254555 0.00131565 0.00135738 0.160685 0.00132154 0.00528952 0.0211958
+random median    0.00168863 0.00294328 0.00136698 0.00234779 0.170308 0.00228226 0.00909315 0.0358165
+random p95       0.00260449 0.00454293 0.00205583 0.00378244 0.228483 0.00367717 0.0146544 0.0577734
+random mixed >= PCA (half, base, double): [93 92 91] / 100
+full best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00177297 0.0034188 0.00143712 0.00341877 0.188362 0.00331625 0.0131296 0.0504851
+random median    0.00179541 0.00348025 0.00155411 0.00249506 0.16926 0.00241971 0.00957944 0.0373818
+random p95       0.00331373 0.00576924 0.00240528 0.00453267 0.246926 0.0043995 0.0174504 0.066862
+random mixed >= PCA (half, base, double): [25 25 26] / 100
+collocations, pair indices reverse within-list top-1, train and test: 24 / 24 23 / 24
+step 1.90523 top-two variance share 0.538
+frozen best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.00198447 0.00339084 0.00193029 0.00250377 0.130213 0.00227272 0.00909758 0.036457
+random median    0.00168907 0.0028997 0.0014446 0.00232478 0.149998 0.00210849 0.00841995 0.0334612
+random p95       0.00274974 0.0043194 0.00220958 0.00336026 0.207367 0.00304784 0.0121734 0.0483957
+random mixed >= PCA (half, base, double): [39 39 38] / 100
+full best_orth worst_orth oblique_lb fit_on_train single mix_half mix mix_double
+PCA              0.0022466 0.00393406 0.0019564 0.00323131 0.165931 0.0029319 0.0117215 0.0467349
+random median    0.00176742 0.00341271 0.00152243 0.00256995 0.167461 0.00232862 0.00927185 0.0361108
+random p95       0.00285404 0.00510946 0.00241382 0.0043585 0.243196 0.00394049 0.015587 0.0596478
+random mixed >= PCA (half, base, double): [24 24 22] / 100

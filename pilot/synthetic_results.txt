@@ -1,0 +1,6 @@
+Synthetic test. RMS mixed curvature, 100 random rotations per case.
+case                     min orth.   max orth.   any-angle lower bound
+fixed axes               0.000000    1.000000    0.000000
+rotational symmetry      0.000000    0.000000    0.000000
+incompatible             0.707107    0.707107    0.707107
+All checks passed. No inference about pretrained models follows.
