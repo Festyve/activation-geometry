@@ -98,3 +98,7 @@ The analysis writes files beginning with scale-. Ratios contains the pooled cont
 ## Smaller memory footprint
 
 An equivalent execution path is available as `python scale_stream.py Mistral-7B-v0.3` in place of the scale.py command. It processes the two suites separately, backs the counterfactual state array with a temporary file under ROOTDIR, and converts the MLP weights to float32 on access. The same calibration and evaluation classes process the same 32-prompt batches. The temporary file is closed after each suite. Allow about 2.3 GB of temporary space for that file. To resume at a specific suite, append semantic or natural to this command. No random draws or scores depend on the order of the suites.
+
+## Exploratory checks and figure
+
+After both models are scored, run `python scale_secondary.py` for alignment and subgroup results and `python scale_chart.py` for the summary chart. These diagnostics were added after seeing Qwen2.5-7B. The alignment score matches axes by exhaustive permutation, maximizing mean squared inner product. The less-concentrated and more-concentrated groups split at the median largest component share of the raw fit in each site. Both-correct requires the clean model to prefer the labeled source answer in both prompt directions. In each bootstrap draw, resample original pairs and take the ratio using the same selected rows for both arms. This estimates within-site ratios on those subgroups. Membership and the threshold are held fixed. These checks cannot replace the full-sample comparisons.
