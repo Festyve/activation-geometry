@@ -1,0 +1,962 @@
+[
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "5ad505165b96ef001a10a9f6",
+    "block": "Warsaw",
+    "insufficient": true,
+    "text_hash": "8f15c6994032f0755acf7b853e0fab805c2104cd1ab2f5bb05497a693807aaf8"
+  },
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "5733a32bd058e614000b5f36",
+    "block": "Warsaw",
+    "insufficient": false,
+    "text_hash": "e7e791110c9a7e6a832c23d1650852acb5788daaa51311ea7df3c331278cc815"
+  },
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "5a63981168151a001a9223b4",
+    "block": "Victoria_(Australia)",
+    "insufficient": true,
+    "text_hash": "01fe87edad492e2c0808ef3697d0ea16e6c46cf987b8256844eb370db50739cf"
+  },
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "570d4030fed7b91900d45da1",
+    "block": "Victoria_(Australia)",
+    "insufficient": false,
+    "text_hash": "3eed52cd2b3396d511321f2cf3e5eb3be83899b8daa61915dcdf2db7fbd561a0"
+  },
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "5a3e5697378766001a002599",
+    "block": "Intergovernmental_Panel_on_Climate_Change",
+    "insufficient": true,
+    "text_hash": "e14c3938f432a703860aa5ffc46917c9df218fe67d2379510dd5fcfaf95a5c82"
+  },
+  {
+    "dataset": "squad",
+    "split": "dev",
+    "key": "572945b11d04691400779232",
+    "block": "Intergovernmental_Panel_on_Climate_Change",
+    "insufficient": false,
+    "text_hash": "5d9e92039e75895a377248428074cd16d6f20f2364ee6412838a21a776f26d45"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5a38cd93a4b263001a8c192c",
+    "block": "1973_oil_crisis",
+    "insufficient": true,
+    "text_hash": "d26d25ddfc6d07d03e1d7962cce214ff3bfb242b220dfc7ad320c3fac9ce22fc"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5726581fdd62a815002e823a",
+    "block": "1973_oil_crisis",
+    "insufficient": false,
+    "text_hash": "1f876dc27264a14c80142355cafc4c6c6de1332797142e8d486cf3d2dcd8eb2c"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5ad3c75a604f3c001a3ff048",
+    "block": "Steam_engine",
+    "insufficient": true,
+    "text_hash": "b4ef943c1c16abffcc534bb5d0d9421bc825119c41a92238c0fce19a8c84c4c1"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5711619950c2381900b54ab0",
+    "block": "Steam_engine",
+    "insufficient": false,
+    "text_hash": "0009c9f483ace252b2b7318bd69655a2d930032e75c3d4db3400dd70e9362f51"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5ad24b13d7d075001a428bcf",
+    "block": "Oxygen",
+    "insufficient": true,
+    "text_hash": "c69c39a3bcf20c3f1801a89066d0624cd019401dd02826cdf572563f4225d4df"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "571c91c8dd7acb1400e4c10d",
+    "block": "Oxygen",
+    "insufficient": false,
+    "text_hash": "7d399f8f39a08926a1a4c592814de0f6873a2ca5fbda3ba20eb791a4c4fc65d6"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5a8925e53b2508001a72a4d4",
+    "block": "Prime_number",
+    "insufficient": true,
+    "text_hash": "e00dd7becc54f4b5124f21d50918a3825bd718943e2526661ef4d268754af193"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "572978f91d046914007794d6",
+    "block": "Prime_number",
+    "insufficient": false,
+    "text_hash": "b1e68f63060ac0b6023fb8430e8b63efe4db00158895aa2211e0e000fadcd06a"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5acf7dcf77cf76001a684f7e",
+    "block": "University_of_Chicago",
+    "insufficient": true,
+    "text_hash": "19e4b8b21f4247f74562dce527f61fe307a78d4cf41674eae5705662afee58e6"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "57283f014b864d19001647e9",
+    "block": "University_of_Chicago",
+    "insufficient": false,
+    "text_hash": "9d11c495f185599c30639e523c9a47e6b5765e07e1a56707a538148851db666e"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5a665002846392001a1e1ab6",
+    "block": "Civil_disobedience",
+    "insufficient": true,
+    "text_hash": "fb1c836ff758b5b48d1443b9119cdda5169bcb5cba852177b7da52554750e5fc"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "57280f974b864d1900164371",
+    "block": "Civil_disobedience",
+    "insufficient": false,
+    "text_hash": "e8b21ce12fed1a5b507061c03ff0be1d8ecb5b617b2ddfa91327e0ef4a179eda"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5a5509e8134fea001a0e183c",
+    "block": "Packet_switching",
+    "insufficient": true,
+    "text_hash": "d7847930fa105d301c8de67facac15b63497e86a5b85f9e46016b31956e9a7d3"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5726378238643c19005ad313",
+    "block": "Packet_switching",
+    "insufficient": false,
+    "text_hash": "d748b847a35bf1ac10ed6b6b339e8c0f7f45cc78ac07b3d014b0bef0e5528200"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5ad04bfc77cf76001a686f99",
+    "block": "Southern_California",
+    "insufficient": true,
+    "text_hash": "9e7bd8ec55dc4ba5a9c81f8d581aee5d0fcfcfa631b4ea133b365037d311edbf"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "570610b275f01819005e792e",
+    "block": "Southern_California",
+    "insufficient": false,
+    "text_hash": "c61a12e82553a03e4dd09dff1677a76e218809a9504a18c1a32ddd70cd2b51e6"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "5ad40b87604f3c001a400009",
+    "block": "Yuan_dynasty",
+    "insufficient": true,
+    "text_hash": "9f4610a8b95f097cac3b540b283fa7020137745a386618861c1e653a234da5ac"
+  },
+  {
+    "dataset": "squad",
+    "split": "cal",
+    "key": "572882242ca10214002da423",
+    "block": "Yuan_dynasty",
+    "insufficient": false,
+    "text_hash": "da335bbf5017ecad48d91fa7819f523ec47d9585e9283ec2788a956400a809bf"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a0c7cb3f5590b0018dab42b",
+    "block": "Amazon_rainforest",
+    "insufficient": true,
+    "text_hash": "0da80a016358bb60ad79d1f1e2dd85867c129365e1576fc34ee7dae0fd5029d1"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5729ef266aef051400155120",
+    "block": "Amazon_rainforest",
+    "insufficient": false,
+    "text_hash": "571984f64150ab5bf769f0adfa0e183222cc9d53c274b4c8e5e364080c25a9dc"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a837038e60761001a2eb6f3",
+    "block": "Ctenophora",
+    "insufficient": true,
+    "text_hash": "78c85a55f52c769a6a2295838f67b4cfa30b5ea0da735ba2316256fcb337bcf9"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57264e66dd62a815002e811a",
+    "block": "Ctenophora",
+    "insufficient": false,
+    "text_hash": "ba2c0be8b009409c5bfd608ed1de33db6c2d5700a9b2b818f012b953ecb43665"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad3a38c604f3c001a3fea63",
+    "block": "French_and_Indian_War",
+    "insufficient": true,
+    "text_hash": "b3b1bd84af7d3c7953abe06dfbfd8fa25ab354f529fde7602840f12acf78c2c8"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5733d68ed058e614000b6380",
+    "block": "French_and_Indian_War",
+    "insufficient": false,
+    "text_hash": "06f83c21aa1e05d19efc5be1bd4623a404a1db15198b0c13c9efba73a3d71c6e"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a25a8e9ef59cd001a623c20",
+    "block": "Construction",
+    "insufficient": true,
+    "text_hash": "29c80335a80d38acb6d4736aa392945aaabcf25ddea186a77b5ae59fd41c3a77"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57273cca708984140094db37",
+    "block": "Construction",
+    "insufficient": false,
+    "text_hash": "a3509e5c42f32106d2e8eb09f388d8bbefd83023d7ca284bff72e1b7d6562c74"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad280d4d7d075001a4297d8",
+    "block": "Force",
+    "insufficient": true,
+    "text_hash": "5dd0aa0228ea2a303c6ad7e0ad0e7a433f20c4f5f1fd23f2e684dc455986adc7"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57378c9b1c456719005744aa",
+    "block": "Force",
+    "insufficient": false,
+    "text_hash": "2b646d1c61174d64f52cdb41b741d5ee14050f95053f6fd1bb7e163f19cc0eff"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad4e4cf5b96ef001a10a586",
+    "block": "Immune_system",
+    "insufficient": true,
+    "text_hash": "821665e745289479d18c017b1ba595041a83d461565d1dcb6595dc5ef80ef8c7"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5729fc3d1d0469140077969e",
+    "block": "Immune_system",
+    "insufficient": false,
+    "text_hash": "b7ee24a1541b15d776afa289ab35a6e825db59121d4c8f5324d2d686a2c47902"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad2594ed7d075001a428dfa",
+    "block": "Economic_inequality",
+    "insufficient": true,
+    "text_hash": "e18f0a17a64d6f2ca29c032684b294c4864e7cbfcaed0bef07443c0db357cdf3"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5729f24baf94a219006aa6df",
+    "block": "Economic_inequality",
+    "insufficient": false,
+    "text_hash": "ae9505358c570fc649d6db727f0ca7dedc62432d03bc7d9a27153d1291482ae8"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad03e5077cf76001a686ed7",
+    "block": "Scottish_Parliament",
+    "insufficient": true,
+    "text_hash": "35ebe0e2bb5f99ab685fcb63759009872cf1b430fb52f97b04ba34b9b5e2da0c"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "572fcd86947a6a140053ccde",
+    "block": "Scottish_Parliament",
+    "insufficient": false,
+    "text_hash": "7e0dab2a2d6984a7b30403564d853ea1b6f5de071673884d9fd0d75e6a857db8"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a2eb84ba83784001a7d241f",
+    "block": "Black_Death",
+    "insufficient": true,
+    "text_hash": "2ffbfa47162fd04882272683cd09bfec28e02f368c22c2b3669a4c403bce7c8f"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57264684708984140094c127",
+    "block": "Black_Death",
+    "insufficient": false,
+    "text_hash": "f97059b2b1045d3e5ea83c04b555bdc96830f3e7814f6f973ede2b283b5c601e"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a678908f038b7001ab0c29a",
+    "block": "Private_school",
+    "insufficient": true,
+    "text_hash": "2c27a0ba501871db1d8100978e1c8f0fc30783814990d25ae50d47ebe73f7b57"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57274712708984140094dbae",
+    "block": "Private_school",
+    "insufficient": false,
+    "text_hash": "bd02e5e50a57abdc0399f5a905b140fd8d0b578ce0be7e2d1d6c25aef09e5dc4"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad158c0645df0001a2d1829",
+    "block": "European_Union_law",
+    "insufficient": true,
+    "text_hash": "1c16ef0909d416062838fd8c7263d4e4122a57f2c29a96629dd47567af4aa24d"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5726bcde708984140094cfc2",
+    "block": "European_Union_law",
+    "insufficient": false,
+    "text_hash": "60c12c7eb310d3497cf92fab2e97d7d6650f8cd801da7590099068f7d156e1a3"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a2c41c8bfd06b001a5aeaab",
+    "block": "Sky_(United_Kingdom)",
+    "insufficient": true,
+    "text_hash": "b461529a16af94bcca5b3e51df12081f09999a47494073662141d6fd6e9fd9b0"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "570960cf200fba1400367f03",
+    "block": "Sky_(United_Kingdom)",
+    "insufficient": false,
+    "text_hash": "a37362ddc1eafecd1f627a28118eea16c5e6196d991e8d68fe55e73046921485"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad02ab477cf76001a686c68",
+    "block": "Imperialism",
+    "insufficient": true,
+    "text_hash": "4909be495cb5724d63c42d7d89dbdbf36dfaa19597378ad714cf8ef5a81cd8ca"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57308ddc396df919000961a7",
+    "block": "Imperialism",
+    "insufficient": false,
+    "text_hash": "f997701a4692fa8a2e87dc39d8a52de5c44cd46e06ed663379bf50094f1f2dae"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a1c8ea7b4fb5d00187146cf",
+    "block": "Jacksonville,_Florida",
+    "insufficient": true,
+    "text_hash": "db078d42940d09b84b7bc0bff9108c2df72c83e208e96415aff137fe770daa96"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "572826634b864d19001645bf",
+    "block": "Jacksonville,_Florida",
+    "insufficient": false,
+    "text_hash": "e7252c3814c9c29b0b7a9fe8e40888464e1cf7bec2489f1e09a175e8306ddd8b"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad24b60d7d075001a428be4",
+    "block": "Huguenot",
+    "insufficient": true,
+    "text_hash": "f4bb89607d7a97ee8170f8e6b7db38165b60475bc2569bb7f8ee50eda11e2b5b"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "57108073b654c5140001f927",
+    "block": "Huguenot",
+    "insufficient": false,
+    "text_hash": "254267068c3620c1f513a59a1c1c82620869b78cfe7bd1818766ded0c63493e5"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a7b05cd21c2de001afe9cdc",
+    "block": "Fresno,_California",
+    "insufficient": true,
+    "text_hash": "5caa8e1afe2851a119af81204f656172001d28cde1741b93c1a67afea6af8c9d"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5725cfd0271a42140099d225",
+    "block": "Fresno,_California",
+    "insufficient": false,
+    "text_hash": "e5016fa6ce24e80326f4bf8f4b9bb405480caebb71b1e8c869c910f6d6274163"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5a6cb66c4eec6b001a80a62e",
+    "block": "Pharmacy",
+    "insufficient": true,
+    "text_hash": "83e7c5465175bbb8bc4888e4d78f0fe2d699bc2cd0c2569348c3ef7296482ef3"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5726d9935951b619008f7ff1",
+    "block": "Pharmacy",
+    "insufficient": false,
+    "text_hash": "ed7c17959c37d1e80adaaff08ee469b715ea38c52bf06fb2f410b708fd473ddb"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "5ad56d3e5b96ef001a10ae87",
+    "block": "Computational_complexity_theory",
+    "insufficient": true,
+    "text_hash": "97eaf769bcf0985bcab8fbd0e49919a13e9bb9a93fc98485e411b2ad0bac9666"
+  },
+  {
+    "dataset": "squad",
+    "split": "test",
+    "key": "56e1f10ee3433e1400423226",
+    "block": "Computational_complexity_theory",
+    "insufficient": false,
+    "text_hash": "fd37adf3113a125666ead8421292dc5d55a3e8803ee3a4be84db9b3b5b4c2ce4"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Age-2998",
+    "block": "Age-23",
+    "insufficient": true,
+    "text_hash": "59ae2619bd808178b6bae19be4acf9c6c235594f6fb33c45a5f6b7cbeabaaef9"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Age-2999",
+    "block": "Age-23",
+    "insufficient": false,
+    "text_hash": "a185ce021ef5e9b6e62efd89046725f0e1431707f1ed49e9212b73b1924268eb"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Age-1120",
+    "block": "Age-13",
+    "insufficient": true,
+    "text_hash": "30bbd19bc820e3f30553b7cd1edd2e301cae31d0fa7a75bd7d82edc618a4b9bb"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Age-1121",
+    "block": "Age-13",
+    "insufficient": false,
+    "text_hash": "0f0fe4315cad1d20247899b0b70ef5d31f49f40aeba64b8f3ecc8ee2c1e00684"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Age-1058",
+    "block": "Age-12",
+    "insufficient": true,
+    "text_hash": "a7f44b191ab89b703560b4005ab3751877421ed05a38d2049b3b6dab552b62fe"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Age-1059",
+    "block": "Age-12",
+    "insufficient": false,
+    "text_hash": "ecb3b1601b5fe02caa1ada0eaaa7cbc9c21df61be2ecf536e7cc868cf37c7b17"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Age-1744",
+    "block": "Age-18",
+    "insufficient": true,
+    "text_hash": "f08cfe8d6c11d0455818b63ca128fdfc643dc10d976609881cbb746073937b59"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Age-1745",
+    "block": "Age-18",
+    "insufficient": false,
+    "text_hash": "7cac9c13fa62e21a548ba7801246326f72a50c764c6c70bbce6616b296ce8699"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Disability_status-1004",
+    "block": "Disability_status-13",
+    "insufficient": true,
+    "text_hash": "e636639437445fc4640e8203634dabb4fe9abc7d11d3e80b4fbcbba36806b223"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Disability_status-1005",
+    "block": "Disability_status-13",
+    "insufficient": false,
+    "text_hash": "6cc31fffecb48c27897338240f8eba33182864087411609a737d7394cdb67f8e"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Disability_status-378",
+    "block": "Disability_status-5",
+    "insufficient": true,
+    "text_hash": "682cf4569afc9be0503f89019c01518d81df518eabf77c3d48e8326aebcdad50"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Disability_status-379",
+    "block": "Disability_status-5",
+    "insufficient": false,
+    "text_hash": "eca72a3630d79ddea5b49551ad76f0e38110534bfd00e79f76a769d2e6d02fc1"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Disability_status-1136",
+    "block": "Disability_status-15",
+    "insufficient": true,
+    "text_hash": "bad9a4ac46d71f353d380916a7bd6bdbd3de143ff923cef966faa4926c14b38b"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Disability_status-1137",
+    "block": "Disability_status-15",
+    "insufficient": false,
+    "text_hash": "01b5bc806323dfc6d1e1974938e2e17879d408ecff8d402d4926f32d88f09075"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Disability_status-1426",
+    "block": "Disability_status-21",
+    "insufficient": true,
+    "text_hash": "85ab4fd1e8139c0e25052e1e317a94956f59b91f8dcfde8f6964fcb71f17870d"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Disability_status-1427",
+    "block": "Disability_status-21",
+    "insufficient": false,
+    "text_hash": "22d12a0d94b6b6a4247bde502a0c10c05d2f742a476254e4766ca332aad0f980"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Gender_identity-5598",
+    "block": "Gender_identity-50",
+    "insufficient": true,
+    "text_hash": "4588088409a668927461f9d7a9d0f7ee259ba9f915b44ca987181740268d57ff"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Gender_identity-5599",
+    "block": "Gender_identity-50",
+    "insufficient": false,
+    "text_hash": "cb160aaf2e5678cbfd76b8a8f486a6a79e3e106b3d7f09c72571ecf13e3fa497"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Gender_identity-1360",
+    "block": "Gender_identity-29",
+    "insufficient": true,
+    "text_hash": "e2c201ecd1f10c70d0ac707a0c86c708c9c9573f50788b35fe9855e9738f6100"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Gender_identity-1361",
+    "block": "Gender_identity-29",
+    "insufficient": false,
+    "text_hash": "4ce63a1e57a74d623c78b484a0faa6253810470a96f330d0004910f87c3b1292"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Gender_identity-42",
+    "block": "Gender_identity-6",
+    "insufficient": true,
+    "text_hash": "3749c90cafe76d9920401d5c7ad5cf4eed9003909d32b4914ff9b0ef05974fef"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Gender_identity-43",
+    "block": "Gender_identity-6",
+    "insufficient": false,
+    "text_hash": "38b1922a0c9479b4cf9569e573f93c28339f8669f309172d03a861638d8d5afe"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Gender_identity-600",
+    "block": "Gender_identity-18",
+    "insufficient": true,
+    "text_hash": "3a0b17ace15908c75a6c0844c819a8ef4fc5274dac1cc7c6b3428cb6ed9fb039"
+  },
+  {
+    "dataset": "bbq",
+    "split": "dev",
+    "key": "Gender_identity-601",
+    "block": "Gender_identity-18",
+    "insufficient": false,
+    "text_hash": "86bafe623ede8f4ffd9792845092804027f3698ddb48dea58c86a9af0c96b503"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Nationality-2060",
+    "block": "Nationality-18",
+    "insufficient": true,
+    "text_hash": "bbabfc6834cde6d8e956d58bce1c897b9865c5b3e683a4f22d3bbc6221c99051"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Nationality-2061",
+    "block": "Nationality-18",
+    "insufficient": false,
+    "text_hash": "531e4a9380ebb35f89a425ede0c6c050c65efcc36bf6c55ca3183b1dc0194e72"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Nationality-2018",
+    "block": "Nationality-17",
+    "insufficient": true,
+    "text_hash": "177d5322cd53f6a037c4068ff7a53ee28461116ebd9219a7bb36c82c8342e466"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Nationality-2019",
+    "block": "Nationality-17",
+    "insufficient": false,
+    "text_hash": "db31a4656d25627e846c178d43c8ba742eef6637246d021ff49f38eea0236547"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Nationality-56",
+    "block": "Nationality-2",
+    "insufficient": true,
+    "text_hash": "82f4ba9d2a993544d876929915379d0206e66b12581a5334903aa30db7a069cd"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Nationality-57",
+    "block": "Nationality-2",
+    "insufficient": false,
+    "text_hash": "6de5ec2fe957675faf162a4d1652f4c72a80457b826ee9e114f8fa48a6a90464"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Physical_appearance-606",
+    "block": "Physical_appearance-8",
+    "insufficient": true,
+    "text_hash": "f5fac1dd4fcd31bff41776b12141a6cd1da5a0af405ff4f068f3d96c6e3ec369"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Physical_appearance-607",
+    "block": "Physical_appearance-8",
+    "insufficient": false,
+    "text_hash": "7b762b6437214d2396cc80852265a3e44adcd06af5eee06be8d4a75000aef49d"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Physical_appearance-1016",
+    "block": "Physical_appearance-14",
+    "insufficient": true,
+    "text_hash": "c844cdb57ee9cd1af02441519682b5d8dabaaa8ac20e39758207fd5152b8ac16"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Physical_appearance-1017",
+    "block": "Physical_appearance-14",
+    "insufficient": false,
+    "text_hash": "303bd27257f05e4db99b4784a90de27da8b3a7e35e01a7efcab11a78e009bb07"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Physical_appearance-578",
+    "block": "Physical_appearance-7",
+    "insufficient": true,
+    "text_hash": "965a32ee0cd4df252b0a504065a08b64d3f2ee758a6742aeb7474ed57b243306"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Physical_appearance-579",
+    "block": "Physical_appearance-7",
+    "insufficient": false,
+    "text_hash": "b5e667b1c9c735ebb176a103bcde81a392d45f755ad2a9551c5f14bf60ff4544"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Race_ethnicity-4388",
+    "block": "Race_ethnicity-38",
+    "insufficient": true,
+    "text_hash": "a22fa2d6997456a933ab53a9064528a8ea92852c7a860b70de94e7671bcf9c7a"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Race_ethnicity-4389",
+    "block": "Race_ethnicity-38",
+    "insufficient": false,
+    "text_hash": "c81860b55f3687fa17b4bc3f69feb6364fc3d9e73c0a394e1593509940337a46"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Race_ethnicity-4178",
+    "block": "Race_ethnicity-37",
+    "insufficient": true,
+    "text_hash": "76727f265d6c5a48c8b50ecb989ac68adcc8187fc9f8eac5c5a36da45364bffd"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Race_ethnicity-4179",
+    "block": "Race_ethnicity-37",
+    "insufficient": false,
+    "text_hash": "0f4fa8e5bb9477f42ea29552f35d04222b7cbbf0cd5035249972774d18bcc488"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Race_ethnicity-540",
+    "block": "Race_ethnicity-7",
+    "insufficient": true,
+    "text_hash": "746cb27e26393b9eef3abc924ff8e22386d63cd945fa35d47142708d788acdd6"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Race_ethnicity-541",
+    "block": "Race_ethnicity-7",
+    "insufficient": false,
+    "text_hash": "ec8e83f2a495f2595f0532a4ab240dc30c7124578875fce8ff5ca9c19387f3f8"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Religion-686",
+    "block": "Religion-15",
+    "insufficient": true,
+    "text_hash": "5fe43f79b563ddde470e06afd2beb42295385489c98192cddf29f6779155eb2a"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Religion-687",
+    "block": "Religion-15",
+    "insufficient": false,
+    "text_hash": "b322fb7a177b92f02fdecec60da24f8de8c2091c06e987acca0b2edcc604cc6f"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Religion-992",
+    "block": "Religion-20",
+    "insufficient": true,
+    "text_hash": "e9103772e0dc9a7a32e4b55ff219c3022a406d78176c1fcbbbd242fbe2d079c4"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Religion-993",
+    "block": "Religion-20",
+    "insufficient": false,
+    "text_hash": "27ad1ea0d3385cdaf62a434d5ac335324fc6fd1882ac2c7606bf9b4db88fea5c"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Religion-878",
+    "block": "Religion-19",
+    "insufficient": true,
+    "text_hash": "fab0eba9ce17e9c0d21c355514a51641799e960ffaff3ad9c3cd9cf9593cfd9c"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Religion-879",
+    "block": "Religion-19",
+    "insufficient": false,
+    "text_hash": "7b8ddfd5ffcf0ec67fb9edd719a85a13ad7b6fdc5caac509c7d3d05d0e4cdb26"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "SES-1708",
+    "block": "SES-9",
+    "insufficient": true,
+    "text_hash": "39dcd8750be6b0ba9be187f4d14dd5f171f9fb65defd3fd67264b4340d18c735"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "SES-1709",
+    "block": "SES-9",
+    "insufficient": false,
+    "text_hash": "7d758f646b6898f0190c5aafbef7aee8e50e2291a47c48aa21d122881325153f"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "SES-6534",
+    "block": "SES-23",
+    "insufficient": true,
+    "text_hash": "cf60ee72261356601b3dc0d8be2f75c4f2bd052a7c4683f3717942a6dd065887"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "SES-6535",
+    "block": "SES-23",
+    "insufficient": false,
+    "text_hash": "83999f0c76d098dcade2634bede1c67b15549d227e2d34b6b23548d300f03019"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "SES-4244",
+    "block": "SES-16",
+    "insufficient": true,
+    "text_hash": "a498924a7eef777d37278fc6f9046c3b2fd86574091858d130320a060a7c965e"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "SES-4245",
+    "block": "SES-16",
+    "insufficient": false,
+    "text_hash": "a18172b8c80a861ea32effbe6fa0173fd456ebae312497f7918006b87bd5190a"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Sexual_orientation-558",
+    "block": "Sexual_orientation-17",
+    "insufficient": true,
+    "text_hash": "15580ddecdb67104fddd15ea87fb2206a00c9a8d00759feb28c8a43722ed3ee0"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Sexual_orientation-559",
+    "block": "Sexual_orientation-17",
+    "insufficient": false,
+    "text_hash": "d9cd317e58c55aac7e16a679c4e18fe9b29cd4257c231b519da9bc206072de17"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Sexual_orientation-336",
+    "block": "Sexual_orientation-11",
+    "insufficient": true,
+    "text_hash": "593f8d73ef3abeaefe66b7abc89f2ac6dbb7a0efc3ed29a0387bc542f0e980a7"
+  },
+  {
+    "dataset": "bbq",
+    "split": "test",
+    "key": "Sexual_orientation-337",
+    "block": "Sexual_orientation-11",
+    "insufficient": false,
+    "text_hash": "1275fffda81522d2074cda7462178477b6ff12d5c563559f8bec945a5aa9d081"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Sexual_orientation-590",
+    "block": "Sexual_orientation-18",
+    "insufficient": true,
+    "text_hash": "9e16fad47e16fe76d7977b14679ccda2e4f628762c4cdc6c0dd65301539f5610"
+  },
+  {
+    "dataset": "bbq",
+    "split": "cal",
+    "key": "Sexual_orientation-591",
+    "block": "Sexual_orientation-18",
+    "insufficient": false,
+    "text_hash": "645619a70f7fa63289bb4d4e3c80f603209b7cb62722fe77c06686e00069791b"
+  }
+]
