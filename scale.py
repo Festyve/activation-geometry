@@ -10,6 +10,8 @@ from scipy.special import logsumexp
 from downstream import calibrate, extend, subspace
 from engine import Weights, apply, attention, rms
 from isometry import E, energy, haar_mean, methods, metric
+from projection import NODES, RULES, design, predict
+from recovery import ADDED, EXTRA, SOURCES, calibration, correction
 from scale_data import FIT, MODELS, OUT, data
 from scale_orders import check_local
 from study import csvout
@@ -31,11 +33,14 @@ METHODS = [
     "tail_own",
 ]
 # Duplicate, joint, norm-matched null patch, then four singletons per decomposition.
-WIDTH = 3 + 4 * len(METHODS)
+PRIMARY = 3 + 4 * len(METHODS)
+STOP = PRIMARY + EXTRA
+WIDTH = STOP + NODES
+SOURCE_IDS = [METHODS.index(k) for k in SOURCES]
 
 
 def pieces(X):
-    return X[3:].reshape(len(METHODS), 4, *X.shape[1:])
+    return X[3:PRIMARY].reshape(len(METHODS), 4, *X.shape[1:])
 
 
 def sq(x):
@@ -54,18 +59,48 @@ def compare(X, base):
     return out, sq(v - u), sq(u - base), contrast
 
 
-def scores(f, X, labels):
+def adjust(X, W):
+    # Only a clean vector and the extra calibration arms enter the correction.
+    return correction(np.concatenate([X[:1], X[PRIMARY:STOP]]), W)
+
+
+def compare_corrections(X, W):
+    result = np.empty((3, len(ADDED), len(W)))
+    for k in range(0, len(W), 24):
+        sl = slice(k, k + 24)
+        y = X[:, sl]
+        q = adjust(y, W[sl])
+        parts = pieces(y)[SOURCE_IDS].astype("d")
+        base = y[0].astype("d")
+        needed = y[1] - base - (parts - base).sum(1)
+        result[0, :, sl] = sq(needed - q)
+        result[1, :, sl] = sq(q)
+        result[2, :, sl] = (q * needed).sum(-1)
+    return result
+
+
+def project_stats(X, V):
+    out = np.empty((len(RULES), len(X[0])))
+    for k in range(0, len(X[0]), 24):
+        sl = slice(k, k + 24)
+        out[:, sl] = sq(predict(X[STOP:, sl], V, X[0, sl].astype("d")) - X[1, sl])
+    return out
+
+
+def scores(f, X, labels, W, V):
     """KL of true joint against predicts made in final residual space. Exact vocab."""
     n = X.shape[1]
     m = X.shape[2]
-    q = 3 + len(METHODS)
+    q = 3 + len(METHODS) + len(ADDED) + len(RULES)
     kl = np.empty((q, n))
     mismatch = np.empty((q, n), bool)
     margins = np.zeros((q, n))
     for k in range(0, n, 32):
         sl = slice(k, k + 32)
-        arr = X[:, sl].astype("d")
+        arr = X[:PRIMARY, sl].astype("d")
         v = np.concatenate([arr[:3], arr[0] + (pieces(arr) - arr[0]).sum(1)])
+        extra = v[np.array(SOURCE_IDS) + 3] + adjust(X[:, sl], W[sl])
+        v = np.concatenate([v, extra, predict(X[STOP:, sl], V, arr[0])])
         output = f.final(v.astype("f")).reshape(-1, m)
         logits = np.empty((len(output), len(f.head)), dtype="f")
         for j in range(0, len(f.head), 8192):
@@ -94,6 +129,7 @@ class Panel:
     def __init__(self, f, name, suite, cal):
         self.cal = cal
         self.orders = []
+        self.fix = {}
         self.suite = suite
         self.skip = suite == "semantic"
         self.name = name
@@ -160,7 +196,10 @@ class Panel:
                 *[D.transpose(2, 0, 1) for D in parts.values()],
             ]
         )
-        assert edits.shape == (WIDTH, n, 4)
+        assert edits.shape == (PRIMARY, n, 4)
+        new, W = calibration(parts, z, seed + 33221)
+        proj, V = design(z, seed + 19541)
+        edits = np.concatenate([edits, new, proj])
         tag = "b" + str(depth) + "_"
         self.out.update(
             {
@@ -186,6 +225,7 @@ class Panel:
                 u = rms(u, w["post_attention_layernorm.weight"], c.rms_norm_eps)
             apply(a.reshape(-1, m), u.reshape(-1, m), w)
         local = compare(arm, y[FIT:])
+        self.fix[depth] = (W, compare_corrections(arm, W), V, project_stats(arm, V))
         mean = K[:FIT].mean(0)
         D = parts["raw"]
         observed = K[FIT:]
@@ -234,10 +274,49 @@ class Panel:
     def evaluate(self, f, save):
         assert self.done == 4 * WIDTH
         rows = []
+        extras = []
+        projected = []
         for depth, (offset, local, share, proxies, avg, trueavg) in self.sites.items():
             X = self.arms[offset : offset + WIDTH]
             tail = compare(X, self.r[FIT:, -1])
-            kl, mismatch, margins = scores(f, X, self.labels)
+            W, src, V, local_proj = self.fix[depth]
+            tail_proj = project_stats(X, V)
+            end = compare_corrections(X, W)
+            kl, mismatch, margins = scores(f, X, self.labels, W, V)
+            for i, key in enumerate(RULES):
+                ii = 3 + len(METHODS) + len(ADDED) + i
+                for j in range(self.n):
+                    r = dict(
+                        model=self.name,
+                        block=depth,
+                        id=j,
+                        method=key,
+                        kl=kl[ii, j],
+                        mismatch=int(mismatch[ii, j]),
+                        local_err=local_proj[i, j],
+                        tail_err=tail_proj[i, j],
+                    )
+                    if self.skip:
+                        r["pred_margin"] = margins[ii, j]
+                    projected.append(r)
+            for i, key in enumerate(ADDED):
+                ii = 3 + len(METHODS) + i
+                for j in range(self.n):
+                    r = dict(
+                        model=self.name,
+                        block=depth,
+                        id=j,
+                        method=key,
+                        kl=kl[ii, j],
+                        mismatch=int(mismatch[ii, j]),
+                    )
+                    if self.skip:
+                        r["pred_margin"] = margins[ii, j]
+                    for loc, stats in [("local", src), ("tail", end)]:
+                        r[loc + "_err"] = stats[0, i, j]
+                        r[loc + "_correction"] = stats[1, i, j]
+                        r[loc + "_alignment"] = stats[2, i, j]
+                    extras.append(r)
             for i, key in enumerate(METHODS):
                 for j in range(self.n):
                     r = dict(
@@ -281,6 +360,8 @@ class Panel:
             root = self.name + "-" + self.suite
             np.savez_compressed(OUT / (root + "-splits.npz"), **self.out)
             csvout(root, rows)
+            csvout(root + "-recovery", extras)
+            csvout(root + "-projection", projected)
             csvout(root + "-orders", self.orders)
             (OUT / (root + "-check.json")).write_text(
                 json.dumps(self.checks, indent=2) + "\n"
