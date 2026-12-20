@@ -1,8 +1,8 @@
 {
   "model": "qwen",
   "depth": 21,
-  "max_abs_margin_diff": 0.050235748291015625,
-  "fd_relative_error": 0.021317562088370323,
+  "max_abs_margin_diff": 0.0163116455078125,
+  "fd_relative_error": 0.021805550903081894,
   "greedy_match": true,
   "checked_tokens": 8
 }

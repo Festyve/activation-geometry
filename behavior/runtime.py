@@ -169,8 +169,10 @@ class Model:
     def differentiable(self, x, hist, delta):
         # MLX single-query fused attention has no VJP. Explicitly group
         # query heads by KV head, reducing to one matmul and one softmax.
+        # Large attention dot products can overflow before scaling in fp16.
+        # Use float32 activations for the entire differentiated suffix.
         b = delta.shape[0]
-        x = x + delta[:, None].astype(x.dtype)
+        x = x.astype(mx.float32) + delta[:, None].astype(mx.float32)
         for j in range(self.depth, len(self.L)):
             block = self.L[j]
             a = block.self_attn
@@ -197,7 +199,11 @@ class Model:
             return (u * self.W).sum()
 
         v = mx.broadcast_to(mx.array(base, dtype=mx.float32), (len(self.W), len(base)))
-        return array(mx.grad(loss)(v))
+        value, gradient = mx.value_and_grad(loss)(v)
+        g = array(gradient)
+        if not np.isfinite(value.item()) or not np.isfinite(g).all():
+            raise FloatingPointError("Nonfinite calibration value or gradient")
+        return g
 
     def generate(self, prefix, changes, limit):
         x, history = prefix
