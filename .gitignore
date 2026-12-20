@@ -18,3 +18,5 @@ data/
 *.zip
 
 !results/*-proofs.npz
+
+!results/*-splits.npz
