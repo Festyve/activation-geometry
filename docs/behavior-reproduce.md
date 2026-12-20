@@ -14,7 +14,11 @@ python -m behavior.analyze
 python -m behavior.ceiling evaluate qwen mistral
 python -m behavior.audit agreement
 python -m behavior.native_analysis
+python -m behavior.decisions
 python -m behavior.stress
+python -m behavior.repeatability
+python -m behavior.read_answers tally
+python -m behavior.chart
 ~~~
 
 One test is marked as an expected failure for a documented missed contraction in the frozen marker rule. The analysis calculates the primary comparison four times, once per model and dataset. The bootstrap uses paired draws and the same block and axis draws for the two models on a given dataset. Only nonconstant ranks have defined correlations. An interval can be unstable when many bootstrap draws are undefined.
@@ -61,6 +65,8 @@ Both measurement stages append and flush one complete question at a time under `
 ## Check the reviewers
 
 The original `audit-ratings.csv` applies only to the original texts. For a new run, give a reviewer only `$BROOT/review.json` with the [rubric](behavior-audit.md). Save consecutive zero-based indices and ratings in a new `results/behavior/audit-ratings.csv` with header `index,rating`. Then run `python -m behavior.audit agreement`. The index tables in the public results identify each response by model, source key, intervention and hash. The first 320 positions are the uniform within-cell check. The rest are sampled from discordant signs and must be analyzed separately. The study's review was performed by the same AI assistant, masked to this metadata. It is not independent human validation.
+
+The exploratory [candidate selection check](behavior-meaning.md) reuses the same BBQ sample. Generate question and answer views with `python -m behavior.read_answers prepare`. Record zero-based `index,answer` decisions in `answer-ratings.csv` before running the tally command. The published mapping allows the arithmetic on those decisions to be repeated without the underlying responses.
 
 ## Schema
 

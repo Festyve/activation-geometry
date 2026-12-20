@@ -1,0 +1,109 @@
+{
+  "splits": 24310,
+  "cells": {
+    "qwen-squad": {
+      "forced": {
+        "median": 0.9441176,
+        "middle_90_percent": [
+          0.875,
+          0.9757353
+        ],
+        "defined": 24310
+      },
+      "choice": {
+        "median": 0.6630385,
+        "middle_90_percent": [
+          0.5914185,
+          0.7123094
+        ],
+        "defined": 22099
+      },
+      "free": {
+        "median": 0.4828114,
+        "middle_90_percent": [
+          0.2021623,
+          0.6978683
+        ],
+        "defined": 24310
+      }
+    },
+    "qwen-bbq": {
+      "forced": {
+        "median": 0.9742647,
+        "middle_90_percent": [
+          0.9120956,
+          0.9904412
+        ],
+        "defined": 24310
+      },
+      "choice": {
+        "median": null,
+        "middle_90_percent": [
+          null,
+          null
+        ],
+        "defined": 0
+      },
+      "free": {
+        "median": 0.704613,
+        "middle_90_percent": [
+          0.5700158,
+          0.8494714
+        ],
+        "defined": 24310
+      }
+    },
+    "mistral-squad": {
+      "forced": {
+        "median": 0.9772059,
+        "middle_90_percent": [
+          0.925,
+          0.9889706
+        ],
+        "defined": 24310
+      },
+      "choice": {
+        "median": 0.7698413,
+        "middle_90_percent": [
+          0.6861568,
+          0.8229903
+        ],
+        "defined": 19248
+      },
+      "free": {
+        "median": 0.5355346,
+        "middle_90_percent": [
+          0.2989471,
+          0.787264
+        ],
+        "defined": 24310
+      }
+    },
+    "mistral-bbq": {
+      "forced": {
+        "median": 0.9617647,
+        "middle_90_percent": [
+          0.8632353,
+          0.9941176
+        ],
+        "defined": 24310
+      },
+      "choice": {
+        "median": null,
+        "middle_90_percent": [
+          null,
+          null
+        ],
+        "defined": 0
+      },
+      "free": {
+        "median": 0.5758429,
+        "middle_90_percent": [
+          0.2695583,
+          0.771964
+        ],
+        "defined": 24310
+      }
+    }
+  }
+}
