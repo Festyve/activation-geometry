@@ -162,6 +162,36 @@ def report():
                     individual=(obs[k][field] < obs[ref][field]).mean(),
                 )
             )
+    # Added after scoring. Keep all methods, prompts and sites in the planned totals.
+    sensitivity = []
+    labels = np.array([p["combination"] for p in scenarios()])
+    for k in ["raw", "motion", "matched", "tail_raw", "two", "factor"]:
+        x = obs["tail_matched"]["kl"]
+        y = obs[k]["kl"]
+
+        def relative(i):
+            return geo(x[:, i].sum(1) / y[:, i].sum(1))
+
+        for unit, groups in [
+            ("scenario", np.arange(192) // 4),
+            ("combination", labels),
+            ("version", np.arange(192) % 2),
+        ]:
+            omit = np.array([relative(groups != g) for g in np.unique(groups)])
+            only = np.array([relative(groups == g) for g in np.unique(groups)])
+            sensitivity.append(
+                dict(
+                    ref=k,
+                    unit=unit,
+                    n=len(only),
+                    minimum_without=omit.min(),
+                    maximum_without=omit.max(),
+                    minimum_only=only.min(),
+                    maximum_only=only.max(),
+                    wins=int((only < 1).sum()),
+                )
+            )
+    write("composition-sensitivity", sensitivity)
     for stem, group in [
         ("composition-ratios", ratios),
         ("composition-effects", answers),
