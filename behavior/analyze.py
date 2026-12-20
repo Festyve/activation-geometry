@@ -163,8 +163,9 @@ def stability(pred, answers, seed, draws=DRAWS):
     batches = []
     for start in range(0, draws, 250):
         n = min(draws - start, 250)
-        w = rng.multinomial(18, [1 / 18] * 18, size=n) / 18
-        outcome = [np.einsum("db,b...->d...", w, x) for x in answers]
+        # Retain exact ties for discrete effects. Normalize after summation.
+        w = rng.multinomial(18, [1 / 18] * 18, size=n)
+        outcome = [np.einsum("db,b...->d...", w, x) / 18 for x in answers]
         axes = rng.integers(0, K, size=(n, K))
         batches.append(metrics(pred, outcome, axes))
     output = {}

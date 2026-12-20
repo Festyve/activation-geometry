@@ -41,8 +41,9 @@ def summarize(values, p):
     boot = []
     for start in range(0, DRAWS, 250):
         n = min(250, DRAWS - start)
-        w = rng.multinomial(18, [1 / 18] * 18, size=n) / 18
-        draws = np.einsum("db,b...->d...", w, y)
+        # Retain exact ties for discrete effects. Normalize after summation.
+        w = rng.multinomial(18, [1 / 18] * 18, size=n)
+        draws = np.einsum("db,b...->d...", w, y) / 18
         boot.append(panel_stats(draws, p, rng.integers(0, K, (n, K))))
     out = {}
     for k, v in result.items():
