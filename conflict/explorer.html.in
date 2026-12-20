@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When steering edits interfere · Decision explorer</title>
+<style>
+:root{--ink:#132b42;--teal:#007669;--light:#e4f1ee;--muted:#496070;--line:#d0dedf}
+*{box-sizing:border-box}body{background:#fafbf8;color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0}main{max-width:1000px;padding:42px 4%;margin:auto}header{border-top:5px solid var(--teal);padding-top:20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h1{font-size:clamp(30px,5vw,48px);margin:14px 0}h2{margin:0 0 10px;font-size:25px}p{max-width:80ch;margin:10px 0 19px}small,.note{font-size:14px;color:var(--muted)}b,strong{font-weight:650}section{border-top:1px solid var(--line);padding:24px 0 17px}a{color:#006b62;text-underline-offset:3px}label{font-weight:650;font-size:15px;display:block}select,input{accent-color:var(--teal);font:inherit;color:inherit}select{background:white;border:1px solid #b2c5ca;border-radius:6px;padding:7px;max-width:100%}input{width:100%;margin:8px 0}.row{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;margin-bottom:16px}.row>*{flex:1;min-width:min(265px,100%)}.tag{font-size:13px;color:var(--teal);font-weight:700;letter-spacing:.09em;text-transform:uppercase}.meter{background:#e1eae9;border-radius:4px;overflow:hidden;height:13px}.meter>div{height:100%;background:#718598}.metric{display:grid;grid-template-columns:185px 1fr 75px;gap:10px;align-items:center;padding:5px 0;font-size:15px}.metric:first-child .meter>div{background:var(--teal)}.metric:first-child{font-weight:700}.metric:last-child .meter>div{background:#ad8562}.metric>span:last-child{text-align:right;font-variant-numeric:tabular-nums}.scroll{overflow-x:auto}table{font-size:15px;width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{border-bottom:1px solid var(--line);padding:9px;white-space:nowrap}th:first-child,td:first-child{text-align:left}th{font-size:14px}tr:hover,tbody tr:nth-child(2){background:var(--light)}.callout{padding:15px 18px;background:var(--light);border-left:3px solid var(--teal);margin:15px 0 20px}footer{border-top:1px solid var(--line);padding-top:20px}#pair{font-size:17px;font-weight:600}output{color:var(--teal)}@media(max-width:560px){.metric{grid-template-columns:135px 1fr 55px;gap:5px;font-size:13px}main{padding-top:18px}td,th{padding:7px 5px;font-size:13px}}
+</style>
+<main>
+<header><div class="tag">Activation geometry &nbsp; / &nbsp; December 2026 &nbsp; / &nbsp; Pilot study</div>
+<h1>When steering edits interfere</h1>
+<p>What happens when two independently built edits have to share a single activation change? Each edit favors one category in eight binary word choices. The task is to keep the choices it wins alone when a second edit is added.</p>
+<div class="callout"><b>The forecast missed the target on both models.</b> We aimed to catch 40% of failures by inspecting the riskiest quarter. An independent blend did much better at retaining original wins than our pair repair, with greater drift on unrelated text.</div>
+<div class="row"><label>Model &nbsp; <select id="model"><option>Qwen2.5-0.5B</option><option>SmolLM2-1.7B</option></select></label><span class="note">24 held-out contrasts · 276 pairs · 192 distinct prompts<br>New answer words · Post-block 18 · Base models</span></div>
+</header>
+<section>
+<h2>Which failures would you find?</h2>
+<p class="note">A review checks whether a particular partner breaks a target's choices. Reversing the roles gives a separate review. Adjust the fraction of the 552 directed pairs inspected.</p>
+<label>Review budget &nbsp; <output id="amount"></output><input id="budget" type="range" min="1" max="100" value="25" step="1"></label>
+<div id="bars"></div><p class="note" id="screen"></p>
+</section>
+<section>
+<h2>Which choices survive?</h2>
+<p class="note">All rows use the same pair norm. Both win is the chance of success on two separately sampled questions, one per concept. Lost counts previously successful decisions that now fail. KL measures change in unrelated next-token predictions in nats. Lower KL means less drift.</p>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Both win</th><th>Lost</th><th>Net saved</th><th>KL</th></tr></thead><tbody id="methods"></tbody></table></div>
+<p id="tradeoff" class="note"></p>
+</section>
+<section>
+<h2>Inspect one direction</h2>
+<p class="note">The term before the slash is the preferred category. The same pair edit is used on both sets of questions. Rows below refer to the target's eight questions only.</p>
+<div class="row"><label>Target preference<br><select id="target"></select></label><label>Added preference<br><select id="partner"></select></label></div>
+<div id="pair"></div>
+<div class="scroll"><table><thead><tr><th>Method</th><th>Wins of 8</th><th>Original wins lost</th><th>New wins</th></tr></thead><tbody id="detail"></tbody></table></div>
+</section>
+<section>
+<h2>Why the answer words matter</h2>
+<p>In a follow-up, we kept test outcomes fixed and changed two parts of calibration independently. One was the words offered as choices. The other was the output tokens used to compute the derivative. The table gives rank correlation with the observed drop in the target margin, averaged over two vocabularies.</p>
+<div class="scroll"><table><thead><tr><th>Vocabulary shared with evaluation</th><th>Qwen</th><th>SmolLM</th></tr></thead><tbody><tr><td>Neither</td><td>0.407</td><td>0.343</td></tr><tr><td>Only the output tokens scored</td><td>0.717</td><td>0.622</td></tr><tr><td>Only the choices in the prompt</td><td>0.394</td><td>0.343</td></tr><tr><td>Both</td><td>0.774</td><td>0.769</td></tr></tbody></table></div>
+<p class="note">This is a retrospective diagnostic. Matched output tokens give the forecast access to evaluation vocabulary. In a further test with 96 additional words, pooling the two calibration lists captured 35.8% and 35.1% of failures at a 25% budget.</p>
+</section>
+<footer><b>Scope</b><p class="note">Hand-built word associations and forced choices. The 4,416 directed observations per model repeat questions across partners. They are highly dependent. No unrestricted generation, user study or commercial deployment was tested. This file works offline. The links open GitHub.</p><a href="https://github.com/Festyve/activation-geometry/blob/main/docs/interference.md">Research note</a> &nbsp; · &nbsp; <a href="https://github.com/Festyve/activation-geometry/tree/main/results/interference">Raw results and intervals</a> &nbsp; · &nbsp; <a href="https://github.com/Festyve/activation-geometry/blob/main/docs/interference-lock.md">Frozen protocol</a></footer>
+</main>
+<script>
+const dataset=__DATA__;
+const el=id=>document.getElementById(id),sum=a=>a.reduce((t,x)=>t+x,0),pct=x=>(100*x).toFixed(1)+'%';
+const names={sum:'Addition',solo:'Pair repair',equal_angle:'Equal angle',independent:'Independent 10% step',blend:'Independent blend',gradient:'Gradient replacement'};
+const risk={solo_drop:'Endpoint gradient',clean_drop:'Clean gradient',relative_norm:'Length ratio',cosine:'Cosine',unembedding:'Output rows',logit_gram:'Logit Gram'};
+let d;
+function fraction(s,h,p){
+  const order=s.map((x,i)=>i).sort((a,b)=>s[b]-s[a]);
+  let left=s.length*p, found=0;
+  for(let k=0;k<s.length&&left>0;){
+    let end=k+1,lost=h[order[k]];
+    while(end<s.length&&s[order[end]]===s[order[k]])lost+=h[order[end++]];
+    found+=lost*Math.min(1,left/(end-k));left-=end-k;k=end;
+  }
+  return found/sum(h);
+}
+function screenRisk(){
+  let f=+el('budget').value/100,h=d.losses.sum;
+  el('amount').textContent=Math.round(100*f)+'%';
+  const meters=Object.entries(risk).map(([key,label])=>[label,fraction(d.scores[key],h,f)]);
+  meters.push(['Random review',f]);
+  el('bars').innerHTML=meters.map(([k,x])=>'<div class="metric"><span>'+k+'</span><div class="meter"><div style="width:'+pct(x)+'"></div></div><span>'+pct(x)+'</span></div>').join('');
+  el('screen').textContent='The endpoint forecast catches '+pct(meters[0][1])+' of '+sum(h)+' losses. Scores are fixed. The budget splits ties and fractional reviews proportionally.';
+}
+function tr(values){return '<tr>'+values.map(x=>'<td>'+x+'</td>').join('')+'</tr>'}
+function controls(){
+  const prev=sum(d.losses.sum);
+  el('methods').innerHTML=Object.entries(names).map(([k,label])=>{
+    let h=d.wins[k],both=sum(h.map((x,i)=>x*h[d.rev[i]]/64))/h.length,lost=sum(d.losses[k]);
+    return tr([label,pct(both),lost,prev-lost,d.side[k].toFixed(3)])
+  }).join('');
+  el('tradeoff').textContent='The reference is '+sum(d.clean).toLocaleString('en-US')+' original singleton wins counted across partners. An intervention can win more overall while breaking more original choices.';
+}
+function options(exclude){return d.names.map((v,i)=>i===exclude?'':'<option value="'+i+'">'+v+'</option>').join('')}
+function showDetail(){
+  const t=+el('target').value,p=+el('partner').value;
+  const n=d.i.findIndex((x,i)=>x===t&&d.j[i]===p);
+  if(n<0)return;
+  el('pair').textContent='The target alone wins '+d.clean[n]+' of 8. Addition loses '+d.losses.sum[n]+' of those wins.';
+  el('detail').innerHTML=Object.entries(names).map(([k,label])=>tr([label,d.wins[k][n],d.losses[k][n],d.wins[k][n]-d.clean[n]+d.losses[k][n]])).join('');
+}
+function targetChange(){let t=+el('target').value;el('partner').innerHTML=options(t);el('partner').value=t===0?1:0;showDetail()}
+function render(){d=dataset[el('model').value];screenRisk();controls();el('target').innerHTML=options(-1);el('target').value=0;targetChange()}
+el('budget').oninput=screenRisk;el('model').onchange=render;el('target').onchange=targetChange;el('partner').onchange=showDetail;render();
+</script>
+</html>

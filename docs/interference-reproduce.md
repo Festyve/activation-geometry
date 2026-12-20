@@ -12,6 +12,7 @@ python -m conflict.cross
 python -m conflict.fresh
 python -m unittest conflict.test_audit
 python -m conflict.figure
+python -m conflict.explorer docs/steering-interference.html
 ```
 
 The four analysis programs read the released [per-direction scores, prompt margins and text outcomes](../results/interference). They rewrite the summary CSVs. The tests independently enumerate the two-question outcomes, check ranks against literal repetition, test ties, check vocabulary splits and compare forecasts from the separate runs. One bootstrap convention treats a concept draw as adding all incident directed pairs, weighted by the other endpoint multiplicity. Sampling uses 5,000 draws of 24 concepts with replacement. Self-pairs are always excluded. Each draw recomputes the top quarter. Ties at the budget boundary get fractional weight. The interval columns are percentile limits. Omission columns report extrema over all 24 single-concept deletions. The hand-written categories, text, models and fitted edits are fixed. These intervals measure sensitivity to the composition of this small panel and give no population guarantee.
