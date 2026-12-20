@@ -61,7 +61,11 @@ python scale_secondary.py
 python scale_certificate.py --solve
 python binary.py
 python binary_summary.py
+python composition_data.py
+python composition.py
+python composition_analysis.py
 python scale_chart.py
+python binary_chart.py
 python scale_report.py
 ```
 
@@ -116,7 +120,7 @@ This study used `python scale_stream.py Mistral-7B-v0.3` in place of the scale.p
 
 ## Exploratory checks and figure
 
-After both models are scored, run `python scale_secondary.py` for alignment and subgroup results and `python scale_chart.py` for the summary chart. These diagnostics were added after seeing Qwen2.5-7B. The alignment score matches axes by exhaustive permutation, maximizing mean squared inner product. The less-concentrated and more-concentrated groups split at the median largest component share of the raw fit in each site. Both-correct requires the clean model to prefer the labeled source answer in both prompt directions. In each bootstrap draw, resample original pairs and take the ratio using the same selected rows for both arms. This estimates within-site ratios on those subgroups. Membership and the threshold are held fixed. These checks cannot replace the full-sample comparisons.
+After both models are scored, run `python scale_secondary.py` for alignment and subgroup results and `python scale_chart.py` for the summary chart. The decisions table records disagreements with the actual edited choice and top token. This decision check was added after seeing both semantic panels. These diagnostics were added after seeing Qwen2.5-7B. The alignment score matches axes by exhaustive permutation, maximizing mean squared inner product. The less-concentrated and more-concentrated groups split at the median largest component share of the raw fit in each site. Both-correct requires the clean model to prefer the labeled source answer in both prompt directions. In each bootstrap draw, resample original pairs and take the ratio using the same selected rows for both arms. This estimates within-site ratios on those subgroups. Membership and the threshold are held fixed. These checks cannot replace the full-sample comparisons.
 
 ## Checking the training objectives
 
@@ -128,7 +132,7 @@ Read the [post hoc plan](binary-plan.md) and [binary theorem](binary.md). Run `p
 
 The finite test uses 27 inputs per sign and step, sharing repeated totals and components across tests. These include the clean input, target and four target components, six pair totals, three rotated totals and twelve rotated components. The local implementation checks against direct evaluation on synthetic data and checks the positive full-step target against the original single-precision results. It uses double precision inside the measured local blocks. Neither check certifies the accuracy of predictions obtained by extrapolating a small-step formula. Run `python binary_summary.py` to analyze Mistral-7B-v0.3-binary.csv and regenerate scale-binary-steps.csv, including the number of negative estimates and the empirical rate of convergence. Here 'both' averages the scalar losses at the two signs, and a row with method and block set to 'all' pools the sums across the three methods and four depths. The initial 7B panels and all their KL estimates are unchanged.
 
-Use the pinned plotting and ReportLab dependencies in requirements.txt for `python scale_chart.py` and `python scale_report.py`. These regenerate the PNG and PDF without downloading the models.
+Use the pinned plotting and ReportLab dependencies in requirements.txt for `python scale_chart.py` and `python scale_report.py`. Use `python binary_chart.py` for the supplementary figure. These build the PNGs and PDF without downloading the models.
 
 ## Two questions per record
 
